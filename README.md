@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nazarene Library
 
-## Getting Started
+Sistema de estudos de teologia na tradição da Igreja do Nazareno: disciplinas, materiais de leitura próprios baseados nas fontes, banco de questões de múltipla escolha (geradas por IA e revisadas pelo administrador) e simulados com nota, correção comentada, revisão de erros e estatísticas por tema.
 
-First, run the development server:
+Stack: Next.js 16 (App Router) + TypeScript, Tailwind CSS 4, PostgreSQL + Prisma, login com JWT em cookie httpOnly, API do Claude para gerar questões.
+
+## Rodar localmente
+
+Pré-requisitos: Node 20+ e Docker (ou um PostgreSQL local).
 
 ```bash
+# 1. Banco de dados
+docker compose up -d
+
+# 2. Variáveis de ambiente
+cp .env.example .env
+# edite .env: JWT_SECRET (openssl rand -base64 32), ADMIN_EMAIL, ADMIN_PASSWORD
+# e, para gerar questões com IA, ANTHROPIC_API_KEY
+
+# 3. Dependências, tabelas e dados iniciais
+npm install
+npx prisma migrate dev
+npm run db:seed
+
+# 4. Servidor
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra http://localhost:3000 e entre com o e-mail e a senha de admin do `.env`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O seed cria seu usuário administrador, as disciplinas e temas iniciais (Artigos de Fé, Teologia Wesleyana, Teologia Sistemática, Bíblia, Governo e vida da Igreja), as fontes, dois materiais de exemplo e algumas questões publicadas. Rodar o seed de novo não duplica conteúdo.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Como usar
 
-## Learn More
+**Como aluno**
+- **Disciplinas**: temas, materiais de leitura e progresso.
+- **Leitura**: texto com as referências das fontes na margem; marque como lido.
+- **Simulados**: escolha temas e quantidade. Sem tempo limite; dá para pausar e continuar. No fim: nota, correção comentada com a fonte e acertos por tema.
+- **Revisar erros**: refaz as questões que você errou da última vez.
+- **Estatísticas**: acerto por tema e histórico de notas.
 
-To learn more about Next.js, take a look at the following resources:
+**Como administrador**
+- **Disciplinas e temas**: crie, renomeie, ordene e exclua.
+- **Fontes**: cadastre os livros e cole os trechos. Para importar vários de uma vez, comece cada trecho com uma linha `## Referência`.
+- **Materiais**: textos em Markdown. Marque as referências com ¹ ² ³ e liste-as no campo de referências (`Título | detalhe`, uma por linha).
+- **Banco de questões**: escreva questões à mão ou clique em **Gerar questões com IA**, escolha o tema e os trechos. As questões geradas entram como rascunho; revise, edite e publique. Só questões publicadas aparecem nos simulados.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Geração de questões
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Usa o modelo `claude-opus-5-5` com saída estruturada (4 alternativas, uma correta, comentário e referência do trecho). O fallback automático do servidor fica ligado para o caso de recusa. Sem `ANTHROPIC_API_KEY` o resto do sistema funciona normalmente e a geração fica desligada.
 
-## Deploy on Vercel
+## Marca
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Cores e fonte (Lato) seguem o Manual da Marca da Igreja do Nazareno. O logotipo, o selo e o nome "Igreja do Nazareno" são marcas registradas e não são usados no app; antes de abrir para o público, peça permissão à Secretaria Geral.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Roadmap
+
+1. **MVP (este)**: login, disciplinas, fontes, materiais, banco de questões com IA, simulados e estatísticas.
+2. Plano de estudos montado pelo aluno, metas e lembretes.
+3. Abrir para outras pessoas: cadastro, recuperação de senha, limites de uso.
+4. Cursos.

@@ -1,0 +1,151 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  ALUNO
+}
+
+enum QuestionStatus {
+  RASCUNHO
+  PUBLICADA
+  DESCARTADA
+}
+
+enum QuestionOrigin {
+  IA
+  MANUAL
+}
+
+model User {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  role         Role      @default(ALUNO)
+  createdAt    DateTime  @default(now())
+  exams        Exam[]
+  reads        ReadingProgress[]
+}
+
+model Discipline {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  order       Int      @default(0)
+  topics      Topic[]
+  createdAt   DateTime @default(now())
+}
+
+model Topic {
+  id           String     @id @default(cuid())
+  name         String
+  order        Int        @default(0)
+  disciplineId String
+  discipline   Discipline @relation(fields: [disciplineId], references: [id], onDelete: Cascade)
+  materials    Material[]
+  questions    Question[]
+}
+
+model Source {
+  id        String    @id @default(cuid())
+  title     String
+  author    String?
+  kind      String    @default("livro")
+  excerpts  Excerpt[]
+  createdAt DateTime  @default(now())
+}
+
+model Excerpt {
+  id        String     @id @default(cuid())
+  sourceId  String
+  source    Source     @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  reference String
+  text      String
+  questions Question[]
+  createdAt DateTime   @default(now())
+}
+
+model Material {
+  id          String            @id @default(cuid())
+  topicId     String
+  topic       Topic             @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  title       String
+  content     String
+  references  String?
+  order       Int               @default(0)
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+  progress    ReadingProgress[]
+}
+
+model ReadingProgress {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  materialId String
+  material   Material @relation(fields: [materialId], references: [id], onDelete: Cascade)
+  doneAt     DateTime @default(now())
+
+  @@unique([userId, materialId])
+}
+
+model Question {
+  id           String         @id @default(cuid())
+  topicId      String
+  topic        Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  statement    String
+  explanation  String
+  status       QuestionStatus @default(RASCUNHO)
+  origin       QuestionOrigin @default(MANUAL)
+  excerptId    String?
+  excerpt      Excerpt?       @relation(fields: [excerptId], references: [id], onDelete: SetNull)
+  sourceRef    String?
+  alternatives Alternative[]
+  answers      ExamAnswer[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+}
+
+model Alternative {
+  id          String       @id @default(cuid())
+  questionId  String
+  question    Question     @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  text        String
+  isCorrect   Boolean      @default(false)
+  explanation String?
+  order       Int          @default(0)
+  answers     ExamAnswer[]
+}
+
+model Exam {
+  id         String       @id @default(cuid())
+  userId     String
+  user       User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title      String
+  createdAt  DateTime     @default(now())
+  finishedAt DateTime?
+  correct    Int?
+  total      Int
+  answers    ExamAnswer[]
+}
+
+model ExamAnswer {
+  id            String       @id @default(cuid())
+  examId        String
+  exam          Exam         @relation(fields: [examId], references: [id], onDelete: Cascade)
+  questionId    String
+  question      Question     @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  alternativeId String?
+  alternative   Alternative? @relation(fields: [alternativeId], references: [id], onDelete: SetNull)
+  isCorrect     Boolean?
+  order         Int
+
+  @@unique([examId, questionId])
+}
