@@ -173,10 +173,12 @@ async function main() {
   const password = process.env.ADMIN_PASSWORD ?? "";
   if (!email || password.length < 8) throw new Error("Defina ADMIN_EMAIL e ADMIN_PASSWORD (8+ caracteres) no .env");
 
+  // Rodar o seed de novo atualiza a senha do admin para a que está no .env.
+  const passwordHash = await bcrypt.hash(password, 12);
   await db.user.upsert({
     where: { email },
-    update: {},
-    create: { email, name: process.env.ADMIN_NAME || "Administrador", role: "ADMIN", passwordHash: await bcrypt.hash(password, 12) },
+    update: { passwordHash, role: "ADMIN" },
+    create: { email, name: process.env.ADMIN_NAME || "Administrador", role: "ADMIN", passwordHash },
   });
   console.log(`Usuário admin: ${email}`);
 
