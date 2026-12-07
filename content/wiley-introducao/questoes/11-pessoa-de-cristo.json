@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XI",
+  "questoes": [
+    {
+      "enunciado": "Qual heresia ensinava que Jesus só parecia humano?",
+      "alternativas": [
+        "Docetismo",
+        "Monotelismo",
+        "Ebionismo",
+        "Nestorianismo"
+      ],
+      "correta": 0,
+      "comentario": "O docetismo negava a humanidade real de Jesus. O ebionismo dizia que ele era só um homem especial; o nestorianismo quase separava as naturezas em duas pessoas; o monotelismo afirmava uma só vontade."
+    },
+    {
+      "enunciado": "O que o Concílio de Calcedônia afirmou sobre Cristo?",
+      "alternativas": [
+        "Duas pessoas unidas por vontade comum",
+        "Uma só pessoa em duas naturezas, sem confusão, sem mudança, sem divisão e sem separação",
+        "Que Jesus foi adotado como Filho no batismo",
+        "Uma natureza resultante da mistura do divino e do humano"
+      ],
+      "correta": 1,
+      "comentario": "Calcedônia é a declaração autorizada: verdadeiro Deus e verdadeiro homem, uma pessoa em duas naturezas. O Artigo II nazareno afirma o mesmo."
+    },
+    {
+      "enunciado": "Qual erro ensinava que as naturezas de Cristo se misturavam numa só?",
+      "alternativas": [
+        "Arianismo",
+        "Socinianismo",
+        "Nestorianismo",
+        "Eutiquianismo ou monofisismo"
+      ],
+      "correta": 3,
+      "comentario": "O eutiquianismo (monofisismo) fundia as naturezas. O nestorianismo fazia o erro oposto, separando-as quase como duas pessoas."
+    },
+    {
+      "enunciado": "Por que a humanidade real de Cristo é importante para a nossa salvação, segundo o capítulo?",
+      "alternativas": [
+        "Porque, tentado em tudo mas sem pecado, ele é um Sumo Sacerdote que se compadece de nós",
+        "Porque prova que ele pecou como nós",
+        "Porque torna a cruz apenas simbólica",
+        "Porque mostra que ele não era Deus"
+      ],
+      "correta": 0,
+      "comentario": "Jesus teve corpo e alma humanos, sentiu fome, cansaço e tristeza, e foi tentado sem pecar. Seus sofrimentos reais o tornam um Sumo Sacerdote que se compadece de nós."
+    },
+    {
+      "enunciado": "Qual heresia afirmava que Jesus não tinha uma mente humana completa?",
+      "alternativas": [
+        "Adocionismo",
+        "Apolinarianismo",
+        "Docetismo",
+        "Ebionismo"
+      ],
+      "correta": 1,
+      "comentario": "O apolinarianismo negava a mente humana completa de Jesus. A fé ortodoxa afirma que ele é plenamente humano, com corpo e alma humanos."
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { db } from "@/lib/db";
 import { EmptyState, Notice, PageHeader } from "@/components/ui";
 import type { QuestionStatus } from "@prisma/client";
 
+const LIMIT = 200;
+
 const TABS: { status: QuestionStatus; label: string }[] = [
   { status: "RASCUNHO", label: "Rascunhos" },
   { status: "PUBLICADA", label: "Publicadas" },
@@ -22,11 +24,12 @@ export default async function AdminQuestoesPage({
       where: { status, ...(sp.tema ? { topicId: sp.tema } : {}) },
       orderBy: { createdAt: status === "RASCUNHO" ? "asc" : "desc" },
       include: { topic: true },
-      take: 200,
+      take: LIMIT,
     }),
     db.discipline.findMany({ orderBy: { order: "asc" }, include: { topics: { orderBy: { order: "asc" } } } }),
   ]);
   const countOf = (s: QuestionStatus) => counts.find((c) => c.status === s)?._count ?? 0;
+  const truncated = !sp.tema && countOf(status) > questions.length;
 
   return (
     <>
@@ -73,6 +76,8 @@ export default async function AdminQuestoesPage({
         </form>
       </div>
 
+      {truncated && <Notice>Mostrando {questions.length} de {countOf(status)} questões. Filtre por tema para ver as demais.</Notice>}
+
       {questions.length === 0 ? (
         <EmptyState text="Nenhuma questão aqui." />
       ) : (
@@ -84,7 +89,7 @@ export default async function AdminQuestoesPage({
                   <span className="text-[17px] leading-6 font-bold group-hover:text-roxo-700">{q.statement}</span>
                   <span className="text-[15px] leading-[22px] text-cinza-800">{q.topic.name}</span>
                 </span>
-                <span className="text-[15px] text-cinza-800">{q.origin === "IA" ? "Gerada pela IA" : "Escrita à mão"}</span>
+                <span className="text-[15px] text-cinza-800">{q.code ? "Banco de questões" : q.origin === "IA" ? "Gerada pela IA" : "Escrita à mão"}</span>
                 <span className="link text-[15px] md:text-right">{q.status === "RASCUNHO" ? "Revisar" : "Editar"}</span>
               </Link>
             </li>

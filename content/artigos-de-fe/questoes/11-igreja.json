@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, XI (Manual 2023, ¶11)",
+  "questoes": [
+    {
+      "enunciado": "Como o Artigo XI define a Igreja?",
+      "alternativas": [
+        "O conjunto dos templos de uma denominação",
+        "Apenas a igreja invisível, sem expressão histórica",
+        "A comunidade que confessa Jesus como Senhor, o povo da aliança renovado em Cristo, o Corpo de Cristo reunido pelo Espírito por meio da Palavra",
+        "A instituição criada pelos apóstolos para administrar sacramentos"
+      ],
+      "correta": 2,
+      "comentario": "O artigo define a Igreja como comunidade que confessa Jesus como Senhor, povo da aliança renovado em Cristo e Corpo de Cristo reunido pelo Espírito por meio da Palavra."
+    },
+    {
+      "enunciado": "Qual é a missão da Igreja segundo o Artigo XI?",
+      "alternativas": [
+        "Administrar o governo civil",
+        "Garantir a prosperidade material dos membros",
+        "Participar do ministério de redenção e reconciliação de Cristo, fazendo discípulos",
+        "Preservar a cultura cristã ocidental"
+      ],
+      "correta": 2,
+      "comentario": "A missão é participar, no poder do Espírito, do ministério de redenção e reconciliação de Cristo, fazendo discípulos por meio de evangelismo, ensino, compaixão, promoção da justiça e testemunho do Reino."
+    },
+    {
+      "enunciado": "Qual destes NÃO está entre os meios pelos quais a Igreja faz discípulos, segundo o Artigo XI?",
+      "alternativas": [
+        "Promoção da justiça",
+        "Compaixão",
+        "Imposição política da fé",
+        "Evangelismo"
+      ],
+      "correta": 2,
+      "comentario": "O artigo cita evangelismo, ensino, compaixão, promoção da justiça e testemunho do Reino. Impor a fé por meios políticos não faz parte dessa missão."
+    },
+    {
+      "enunciado": "Segundo o Artigo XI, em quais âmbitos a Igreja expressa sua vida?",
+      "alternativas": [
+        "Apenas no culto dominical",
+        "Exclusivamente no testemunho individual",
+        "Na unidade e comunhão do Espírito, na adoração e na obediência com prestação de contas mútua",
+        "Somente nas decisões das assembleias"
+      ],
+      "correta": 2,
+      "comentario": "Deus chama a Igreja a viver em unidade e comunhão do Espírito, em adoração (Palavra, sacramentos e ministério) e em obediência, com viver santo e prestação de contas mútua."
+    },
+    {
+      "enunciado": "Como o Artigo XI descreve a existência histórica da Igreja?",
+      "alternativas": [
+        "Como uma só congregação mundial",
+        "Como uma única estrutura imutável desde os apóstolos",
+        "Como congregações locais e corpo universal, organizada de formas culturalmente condicionadas",
+        "Como realidade apenas espiritual, sem organização"
+      ],
+      "correta": 2,
+      "comentario": "A Igreja é realidade histórica, organizada de formas culturalmente condicionadas. Existe como congregações locais e como corpo universal, e vive sob o governo de Deus aguardando a volta de Cristo."
+    }
+  ]
+}

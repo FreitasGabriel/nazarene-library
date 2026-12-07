@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. I",
+  "questoes": [
+    {
+      "enunciado": "Por que Wiley afirma que a sinceridade não basta no estudo da doutrina?",
+      "alternativas": [
+        "Porque crer sinceramente numa coisa falsa continua sendo perigoso: o que cremos molda o que fazemos e nos tornamos",
+        "Porque somente teólogos profissionais podem ser sinceros",
+        "Porque a doutrina não tem relação com a vida prática",
+        "Porque a sinceridade é um sentimento sem importância para Deus"
+      ],
+      "correta": 0,
+      "comentario": "Wiley abre o livro afirmando que ideias viram atos, atos viram hábitos e hábitos formam o caráter. Por isso a sinceridade é importante, mas não substitui o conhecimento da verdade."
+    },
+    {
+      "enunciado": "Como Wiley define a teologia cristã?",
+      "alternativas": [
+        "A história das denominações protestantes",
+        "A filosofia da religião em geral",
+        "O estudo sistemático das grandes realidades da fé cristã",
+        "A coleção das opiniões pessoais dos teólogos"
+      ],
+      "correta": 2,
+      "comentario": "A definição traz duas palavras-chave: sistemático (organiza as verdades de modo coerente) e realidades (trata do que Deus revelou, não de opiniões soltas)."
+    },
+    {
+      "enunciado": "Segundo o livro, quais requisitos o estudo da teologia exige além da inteligência?",
+      "alternativas": [
+        "Pertencer ao clero ordenado",
+        "Diploma em filosofia",
+        "Conhecimento de grego e hebraico, apenas",
+        "Mente desperta, coração sedento e vontade obediente"
+      ],
+      "correta": 3,
+      "comentario": "Wiley lembra que a teologia pede fé pessoal, humildade, oração e disposição de praticar o que se aprende: mente desperta, coração sedento e vontade obediente."
+    },
+    {
+      "enunciado": "Qual divisão da teologia estuda como a Igreja entendeu e formulou a fé ao longo dos séculos?",
+      "alternativas": [
+        "Teologia natural",
+        "Teologia histórica",
+        "Teologia prática",
+        "Teologia exegética"
+      ],
+      "correta": 1,
+      "comentario": "A teologia histórica acompanha o desenvolvimento das doutrinas na Igreja. A exegética estuda o texto bíblico, a natural trata do que se conhece de Deus pela criação e a prática aplica a fé ao ministério."
+    },
+    {
+      "enunciado": "Como o livro relaciona teologia e religião?",
+      "alternativas": [
+        "São a mesma coisa",
+        "A religião é a vida de comunhão com Deus; a teologia é a reflexão sobre essa vida",
+        "A religião é a reflexão; a teologia é a prática",
+        "A teologia substitui a religião"
+      ],
+      "correta": 1,
+      "comentario": "Para Wiley, a religião é a vida de comunhão com Deus, e a teologia reflete sobre essa vida. A teologia também recebe seu conteúdo da revelação e nasce dentro da Igreja, servindo a ela."
+    }
+  ]
+}

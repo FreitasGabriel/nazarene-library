@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XV",
+  "questoes": [
+    {
+      "enunciado": "Como a leitura arminiana, adotada pelos nazarenos, entende a predestinação?",
+      "alternativas": [
+        "Todos serão salvos, independentemente da resposta",
+        "Ninguém é eleito, pois Deus não conhece o futuro",
+        "Deus escolheu incondicionalmente quem será salvo, e a graça é irresistível",
+        "Deus predestinou um caminho de salvação em Cristo e elege os que creem, conhecendo de antemão sua resposta"
+      ],
+      "correta": 3,
+      "comentario": "Na visão arminiana a eleição é em Cristo e condicional à fé, e a graça pode ser resistida. A eleição incondicional e a graça irresistível pertencem à leitura calvinista."
+    },
+    {
+      "enunciado": "O que a graça preveniente NÃO faz, segundo o capítulo?",
+      "alternativas": [
+        "Forçar a pessoa a se converter",
+        "Restaurar a capacidade de responder a Deus",
+        "Agir antes de qualquer decisão humana",
+        "Alcançar todas as pessoas"
+      ],
+      "correta": 0,
+      "comentario": "A graça preveniente vem antes, alcança todos e restaura a capacidade de responder. Ela torna possível dizer sim, mas não força ninguém."
+    },
+    {
+      "enunciado": "Como o capítulo define a fé salvadora?",
+      "alternativas": [
+        "A aceitação intelectual dos credos",
+        "Uma obra meritória que paga pela salvação",
+        "A confiança pessoal em Cristo como Salvador, que se apropria das promessas de Deus",
+        "Um sentimento sem relação com Cristo"
+      ],
+      "correta": 2,
+      "comentario": "A fé salvadora é confiança pessoal em Cristo. Ela é possível pela graça, mas é um ato real da pessoa."
+    },
+    {
+      "enunciado": "O que é o estado de penitência mencionado no capítulo?",
+      "alternativas": [
+        "A disciplina aplicada a ministros",
+        "Uma punição imposta pela igreja",
+        "O período após a morte antes do juízo",
+        "O tempo em que alguém, já despertado, busca a Deus"
+      ],
+      "correta": 3,
+      "comentario": "Estado de penitência é o tempo em que a pessoa, despertada pelo Espírito, busca a Deus. Nele aparecem o elemento divino (o Espírito convence e capacita) e o humano (a pessoa responde)."
+    },
+    {
+      "enunciado": "Como o capítulo descreve a conversão?",
+      "alternativas": [
+        "Apenas a mudança de denominação",
+        "Um processo que só termina na morte",
+        "Somente o abandono de maus hábitos",
+        "A volta completa da pessoa para Deus: arrependimento e fé acontecendo juntos"
+      ],
+      "correta": 3,
+      "comentario": "A conversão une arrependimento (afastar-se do pecado) e fé (voltar-se para Cristo). Os dois acontecem juntos."
+    }
+  ]
+}

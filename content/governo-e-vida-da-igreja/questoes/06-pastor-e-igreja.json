@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Relação pastor e igreja (¶117–136)",
+  "questoes": [
+    {
+      "enunciado": "Quando ocorre a primeira revisão regular da relação igreja–pastor (¶133)?",
+      "alternativas": [
+        "Somente depois de dez anos",
+        "Nos 60 dias antes de completar dois anos; depois, a cada quatro anos",
+        "Todo ano",
+        "Somente se a igreja pedir"
+      ],
+      "correta": 1,
+      "comentario": "A primeira revisão é aos dois anos; as seguintes, a cada quatro anos. A Junta busca consenso com o superintendente, sem voto formal."
+    },
+    {
+      "enunciado": "Numa revisão regular, o que acontece se a Junta não levar a questão à igreja?",
+      "alternativas": [
+        "A relação pastoral continua",
+        "O superintendente nomeia outro pastor",
+        "O pastor é automaticamente removido",
+        "A igreja vota de qualquer forma"
+      ],
+      "correta": 0,
+      "comentario": "Se a Junta não levar a questão à igreja, a relação continua. Se levar (por dois terços), a igreja precisa de dois terços para que a relação continue."
+    },
+    {
+      "enunciado": "Em quais igrejas o superintendente distrital pode nomear o pastor em vez de haver chamada (¶119)?",
+      "alternativas": [
+        "Qualquer igreja, a critério do superintendente",
+        "Nenhuma: a chamada é sempre obrigatória",
+        "Igrejas com menos de 5 anos de organizadas, com menos de 35 membros votantes ou que recebem ajuda financeira do distrito",
+        "Apenas igrejas com mais de 500 membros"
+      ],
+      "correta": 2,
+      "comentario": "A nomeação, por um ou dois anos, é possível em igrejas novas, pequenas ou que dependem de ajuda distrital."
+    },
+    {
+      "enunciado": "Em quanto tempo o ministro chamado deve aceitar a chamada (¶117.1)?",
+      "alternativas": [
+        "No mesmo dia",
+        "Em até 15 dias",
+        "Em até 90 dias",
+        "Em até um ano"
+      ],
+      "correta": 1,
+      "comentario": "O ministro aceita a chamada em até 15 dias. A igreja informa a remuneração proposta e assume as despesas de mudança."
+    },
+    {
+      "enunciado": "Com quanta antecedência o pastor deve entregar a renúncia por escrito à Junta (¶122)?",
+      "alternativas": [
+        "Pelo menos seis meses",
+        "Pelo menos 30 dias",
+        "Pelo menos uma semana",
+        "Não precisa de antecedência"
+      ],
+      "correta": 1,
+      "comentario": "O pastor conversa com o superintendente, entrega a renúncia com pelo menos 30 dias de antecedência, com cópia ao superintendente, e deixa a lista de membros atualizada."
+    }
+  ]
+}

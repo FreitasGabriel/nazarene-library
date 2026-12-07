@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte III, Mordomia, Oficiais, Regras de Ordem e Emenda (¶32–35)",
+  "questoes": [
+    {
+      "enunciado": "Onde o membro deve entregar o dízimo, segundo o ¶32.1?",
+      "alternativas": [
+        "Na igreja local de que é membro, como obrigação mínima, somado a ofertas voluntárias",
+        "Diretamente ao distrito",
+        "Em qualquer ministério que preferir",
+        "Apenas em projetos missionários"
+      ],
+      "correta": 0,
+      "comentario": "O dízimo na Casa do Tesouro é entregue na igreja local de que se é membro e tem prioridade sobre outras formas de contribuição."
+    },
+    {
+      "enunciado": "Qual é uma exigência para os oficiais da igreja local, segundo o ¶33?",
+      "alternativas": [
+        "Ser ministro licenciado",
+        "Ter formação teológica superior",
+        "Ser membro há pelo menos dez anos",
+        "Professar a experiência da inteira santificação, com vida que testemunhe a graça"
+      ],
+      "correta": 3,
+      "comentario": "Os oficiais devem ser membros ativos, professar a inteira santificação, estar de acordo com as doutrinas e o governo, ser fiéis na frequência, no serviço e nos dízimos, e estar envolvidos na missão."
+    },
+    {
+      "enunciado": "Que regras parlamentares as reuniões da igreja seguem (¶34)?",
+      "alternativas": [
+        "O regimento do congresso nacional de cada país",
+        "As Regras de Ordem de Robert, na última edição revisada",
+        "Regras criadas por cada pastor",
+        "O direito canônico"
+      ],
+      "correta": 1,
+      "comentario": "As reuniões seguem as leis aplicáveis, o Manual e, nos procedimentos parlamentares, as Regras de Ordem de Robert."
+    },
+    {
+      "enunciado": "Como o Pacto de Conduta Cristã pode ser emendado (¶35)?",
+      "alternativas": [
+        "Por maioria simples de qualquer assembleia distrital",
+        "Por decisão da Junta de Superintendentes Gerais",
+        "Da mesma forma que a Constituição, com ratificação das assembleias distritais",
+        "Por dois terços dos votos dos membros presentes numa Assembleia Geral, sem ratificação distrital"
+      ],
+      "correta": 3,
+      "comentario": "Diferentemente da Constituição, o Pacto de Conduta Cristã muda com dois terços da Assembleia Geral, sem ratificação distrital. Isso permite atualizar a orientação ética para novos contextos."
+    },
+    {
+      "enunciado": "Qual princípio fundamenta a mordomia cristã no ¶32?",
+      "alternativas": [
+        "A mordomia vale apenas para o dinheiro",
+        "A igreja é dona dos bens de seus membros",
+        "Deus é dono de tudo, e nós somos seus mordomos, prestando contas a ele",
+        "Cada pessoa é dona absoluta de seus bens"
+      ],
+      "correta": 2,
+      "comentario": "Deus é dono de tudo; somos mordomos da vida e dos bens e prestaremos contas a ele. Por isso trazemos fielmente dízimos e ofertas."
+    }
+  ]
+}

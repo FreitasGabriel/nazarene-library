@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte VIII, Sacramentos (¶700–702)",
+  "questoes": [
+    {
+      "enunciado": "Quem é convidado à Ceia do Senhor no ritual do ¶700?",
+      "alternativas": [
+        "Somente os inteiramente santificados",
+        "Os verdadeiramente arrependidos, que abandonaram o pecado e creem em Cristo",
+        "Somente os membros da igreja local",
+        "Somente os ministros ordenados"
+      ],
+      "correta": 1,
+      "comentario": "O convite do ritual se dirige aos que estão verdadeiramente arrependidos, abandonaram o pecado e creem em Cristo para a salvação."
+    },
+    {
+      "enunciado": "Com qual credo o candidato confessa a fé no ritual de batismo de crentes (¶701)?",
+      "alternativas": [
+        "Confissão de Westminster",
+        "Credo Atanasiano",
+        "Credo Apostólico",
+        "Declaração de Fé Convencionada"
+      ],
+      "correta": 2,
+      "comentario": "No ritual, o candidato confessa a fé com o Credo Apostólico e assume o compromisso de obediência."
+    },
+    {
+      "enunciado": "Com base em quê a criança é acolhida na comunidade da fé no batismo infantil (¶702)?",
+      "alternativas": [
+        "Com base no mérito dos pais",
+        "Com base no batismo, que a regenera automaticamente",
+        "Com base na graça preveniente, antecipando sua confissão pessoal de fé no futuro",
+        "Com base na fé dos padrinhos, que a salva"
+      ],
+      "correta": 2,
+      "comentario": "O batismo infantil é sinal e selo da nova aliança. A criança é acolhida pela graça preveniente, e os pais e a congregação se comprometem a educá-la na fé."
+    },
+    {
+      "enunciado": "O que a congregação confessa no ritual da Ceia do Senhor?",
+      "alternativas": [
+        "Somos salvos pela Ceia",
+        "Cristo morreu, Cristo ressuscitou, Cristo virá novamente",
+        "O pão e o vinho tornaram-se corpo e sangue",
+        "Cremos em um só batismo para remissão de pecados"
+      ],
+      "correta": 1,
+      "comentario": "A congregação proclama o mistério da fé: Cristo morreu, Cristo ressuscitou, Cristo virá novamente."
+    },
+    {
+      "enunciado": "Como os nazarenos entendem os sacramentos, segundo o estudo dos rituais?",
+      "alternativas": [
+        "Como ritos opcionais sem instituição de Cristo",
+        "Como meros símbolos sem graça",
+        "Como atos que salvam automaticamente",
+        "Como meios da graça pelos quais o Espírito alimenta a fé de quem participa com fé"
+      ],
+      "correta": 3,
+      "comentario": "Os sacramentos não são automáticos nem meros símbolos: são meios da graça pelos quais o Espírito alimenta a fé."
+    }
+  ]
+}

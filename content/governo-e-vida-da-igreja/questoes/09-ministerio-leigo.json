@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Ministério leigo e ministro local (¶503, ¶523)",
+  "questoes": [
+    {
+      "enunciado": "Qual é a tarefa do pastor em relação ao ministério de todos os crentes (¶124.3)?",
+      "alternativas": [
+        "Delegar a pregação aos leigos",
+        "Limitar o serviço dos leigos",
+        "Equipar os santos para o ministério",
+        "Fazer todo o ministério sozinho"
+      ],
+      "correta": 2,
+      "comentario": "Todos os cristãos devem se considerar ministros de Cristo (¶503). O pastor não faz o ministério sozinho: equipa os santos."
+    },
+    {
+      "enunciado": "Para quem é indicado o certificado de ministro leigo?",
+      "alternativas": [
+        "Para quem quer ser ordenado presbítero no próximo ano",
+        "Somente para professores de escola dominical",
+        "Para quem sente chamado a um ministério específico, como plantar igrejas ou pastorado bivocacional, sem chamado à ordenação no momento",
+        "Para ministros de outras denominações"
+      ],
+      "correta": 2,
+      "comentario": "O ministro leigo serve em funções como plantador de igrejas, pastor bivocacional, professor ou evangelista leigo, sem chamado à ordenação no momento. Quem sente chamado para pregar segue o caminho do ministro local (¶523)."
+    },
+    {
+      "enunciado": "O que é exigido para renovar anualmente o certificado de ministro leigo?",
+      "alternativas": [
+        "Ser ordenado diácono",
+        "Nada; é vitalício",
+        "Concluir pelo menos duas disciplinas do programa de ministério leigo e apresentar relatório à Junta",
+        "Ser eleito pela Assembleia Distrital"
+      ],
+      "correta": 2,
+      "comentario": "A renovação é anual e exige pelo menos duas disciplinas concluídas no programa de ministério leigo e relatório à Junta."
+    },
+    {
+      "enunciado": "Qual é a sequência do caminho para a ordenação?",
+      "alternativas": [
+        "Ministro leigo, presbítero, ministro local",
+        "Eleição pela igreja local direto para presbítero",
+        "Ministro local, recomendação da Junta, ministro licenciado pelo distrito, ordenação eleita pela Assembleia Distrital",
+        "Ordenação, ministro licenciado, ministro local"
+      ],
+      "correta": 2,
+      "comentario": "O candidato começa como ministro local (licença da Junta), é recomendado à Assembleia Distrital, torna-se ministro licenciado após exame da Junta de Credenciais e depois é eleito para a ordenação."
+    },
+    {
+      "enunciado": "Quem aprova a licença de ministro local (¶523)?",
+      "alternativas": [
+        "O superintendente geral sozinho",
+        "A Assembleia Geral",
+        "A Junta Internacional de Educação",
+        "A Junta da Igreja, por recomendação do pastor"
+      ],
+      "correta": 3,
+      "comentario": "A Junta da Igreja aprova, por recomendação do pastor (com aprovação do superintendente se o pastor não for ordenado). A licença vale por um ano."
+    }
+  ]
+}

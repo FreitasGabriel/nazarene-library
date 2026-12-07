@@ -1,0 +1,61 @@
+{
+  "fonte": "Artigos de Fé, XIII (Manual 2023, ¶13)",
+  "questoes": [
+    {
+      "enunciado": "Como Cristo está presente na Ceia do Senhor, segundo o Artigo XIII?",
+      "alternativas": [
+        "Presente apenas se o ministro for ordenado há muitos anos",
+        "Não está presente; a Ceia é só lembrança",
+        "Presente pelo Espírito",
+        "Fisicamente, pela transformação do pão e do vinho"
+      ],
+      "correta": 2,
+      "comentario": "A Ceia é meio de graça em que Cristo está presente pelo Espírito. O artigo a apresenta como encontro real com Cristo, e não como mera lembrança."
+    },
+    {
+      "enunciado": "Com que frequência o Artigo XIII convida os que têm fé em Cristo a participar da Ceia?",
+      "alternativas": [
+        "Somente quando houver um bispo presente",
+        "Apenas na Páscoa",
+        "Tão frequentemente quanto possível",
+        "Uma vez por ano"
+      ],
+      "correta": 2,
+      "comentario": "Os que têm fé em Cristo e amor pelos santos são convidados a participar tão frequentemente quanto possível. O Manual pede que o pastor a celebre ao menos uma vez por trimestre."
+    },
+    {
+      "enunciado": "Segundo o Manual, com que frequência mínima o pastor deve celebrar a Ceia do Senhor?",
+      "alternativas": [
+        "Ao menos uma vez por trimestre",
+        "Somente quando a Junta decidir",
+        "Toda semana, obrigatoriamente",
+        "Ao menos uma vez por ano"
+      ],
+      "correta": 0,
+      "comentario": "O Manual pede que o pastor celebre a Ceia ao menos uma vez por trimestre, embora o artigo incentive a participação tão frequente quanto possível.",
+      "fonte": "Artigos de Fé, XIII; Manual 2023"
+    },
+    {
+      "enunciado": "O que a Ceia do Senhor proclama, segundo o Artigo XIII?",
+      "alternativas": [
+        "A aliança de Deus com Abraão somente",
+        "A fundação da Igreja do Nazareno",
+        "Apenas o nascimento de Cristo",
+        "A vida, os sofrimentos, a morte sacrificial, a ressurreição de Cristo e a esperança de sua volta"
+      ],
+      "correta": 3,
+      "comentario": "A Ceia proclama toda a obra de Cristo: vida, sofrimentos, morte sacrificial, ressurreição e esperança de sua volta. Proclamamos a morte do Senhor até que ele venha."
+    },
+    {
+      "enunciado": "Quem é convidado a participar da Ceia segundo o Artigo XIII?",
+      "alternativas": [
+        "Somente os inteiramente santificados",
+        "Somente os membros da igreja local",
+        "Os que têm fé em Cristo e amor pelos santos",
+        "Qualquer pessoa, independentemente da fé"
+      ],
+      "correta": 2,
+      "comentario": "Todos são convidados a participar pela fé em Cristo. O artigo fala dos que têm fé em Cristo e amor pelos santos, sem restringir à membresia local."
+    }
+  ]
+}

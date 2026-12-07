@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Reuniões da igreja (¶115–116)",
+  "questoes": [
+    {
+      "enunciado": "Quando deve acontecer a reunião anual da igreja (¶115.7)?",
+      "alternativas": [
+        "Dentro dos 90 dias antes da Assembleia Distrital",
+        "Logo depois da Assembleia Geral",
+        "Em qualquer data escolhida pelo tesoureiro",
+        "Sempre no primeiro domingo do ano"
+      ],
+      "correta": 0,
+      "comentario": "A reunião anual ocorre nos 90 dias anteriores à Assembleia Distrital, com aviso de pelo menos duas semanas."
+    },
+    {
+      "enunciado": "É permitido voto por ausência na reunião da igreja (¶115.2)?",
+      "alternativas": [
+        "Sim, por procuração assinada",
+        "Não; mas reuniões e votações eletrônicas são possíveis por processo aprovado pela Junta Consultiva",
+        "Sim, por carta ao secretário",
+        "Sim, desde que o pastor autorize"
+      ],
+      "correta": 1,
+      "comentario": "Não existe voto por ausência. Reuniões e votações eletrônicas são possíveis por processo aprovado pela Junta Consultiva."
+    },
+    {
+      "enunciado": "Como é formada a Comissão de Recomendações da reunião anual (¶115.10)?",
+      "alternativas": [
+        "Por 12 membros eleitos pela igreja",
+        "Pelo superintendente distrital e seus assessores",
+        "De 3 a 7 membros, incluindo o pastor, que a preside; nomeada pelo pastor e aprovada pela Junta",
+        "Por todos os membros da Junta"
+      ],
+      "correta": 2,
+      "comentario": "A Comissão de Recomendações tem de 3 a 7 membros, é presidida pelo pastor e propõe nomes que cumpram as qualificações do ¶33."
+    },
+    {
+      "enunciado": "Quem preside a reunião da igreja (¶115.5)?",
+      "alternativas": [
+        "O pastor, como presidente ex officio, ou o superintendente distrital ou geral, ou alguém que eles nomearem",
+        "O tesoureiro",
+        "O membro mais antigo",
+        "Um leigo eleito na hora"
+      ],
+      "correta": 0,
+      "comentario": "O pastor é o presidente ex officio. O secretário da Junta secretaria a reunião."
+    },
+    {
+      "enunciado": "Qual é a duração normal do mandato dos oficiais eleitos na reunião anual (¶115.11)?",
+      "alternativas": [
+        "Um ano, com possibilidade de dois anos onde a lei permitir e com aprovação do superintendente",
+        "Seis meses",
+        "Mandato vitalício",
+        "Quatro anos"
+      ],
+      "correta": 0,
+      "comentario": "Em regra o mandato é de um ano. A igreja pode aprovar mandatos de dois anos ou renovação parcial da Junta, com aprovação escrita do superintendente distrital e voto da maioria."
+    }
+  ]
+}

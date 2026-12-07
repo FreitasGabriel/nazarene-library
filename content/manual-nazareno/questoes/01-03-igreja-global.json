@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte I, Declaração Histórica e organograma",
+  "questoes": [
+    {
+      "enunciado": "Quais foram os dois princípios da internacionalização adotada pela Assembleia Geral em 1980?",
+      "alternativas": [
+        "Centralizar todas as decisões nos Estados Unidos e traduzir o Manual",
+        "Ser uma comunidade mundial que aceita os diferentes contextos culturais e manter o compromisso comum de espalhar a santidade bíblica",
+        "Abandonar os Artigos de Fé em favor de credos locais",
+        "Separar a igreja em denominações nacionais independentes"
+      ],
+      "correta": 1,
+      "comentario": "A internacionalização uniu respeito aos contextos culturais e um núcleo comum não negociável: espalhar a santidade bíblica. A Assembleia também afirmou a uniformidade teológica em torno dos Artigos de Fé."
+    },
+    {
+      "enunciado": "Quais são as três frentes históricas do ministério internacional nazareno?",
+      "alternativas": [
+        "Política, economia e cultura",
+        "Música, arte e esporte",
+        "Evangelismo, compaixão e educação",
+        "Construção, saúde e comércio"
+      ],
+      "correta": 2,
+      "comentario": "O Manual destaca o evangelismo (Missões Nazarenas Internacionais), a compaixão (orfanatos, clínicas, Ministérios Nazarenos de Compaixão) e a educação (cerca de 50 instituições)."
+    },
+    {
+      "enunciado": "Quem foi a primeira mulher eleita superintendente geral da Igreja do Nazareno?",
+      "alternativas": [
+        "Nina G. Gunter, em 2005",
+        "Carla D. Sunberg, em 2017",
+        "Phoebe Palmer, em 1867",
+        "Anna S. Hanscome, em 1892"
+      ],
+      "correta": 0,
+      "comentario": "Nina G. Gunter foi eleita em 2005 e Carla D. Sunberg em 2017. Desde o início a igreja apoia o direito das mulheres a todas as funções de liderança ministerial."
+    },
+    {
+      "enunciado": "Qual órgão é a autoridade doutrinária e legislativa máxima da Igreja do Nazareno?",
+      "alternativas": [
+        "A Assembleia Geral",
+        "O superintendente distrital",
+        "A Junta da igreja local",
+        "A assembleia distrital"
+      ],
+      "correta": 0,
+      "comentario": "O organograma mostra três níveis: igreja local, assembleia distrital e Assembleia Geral. A Assembleia Geral é a autoridade doutrinária e legislativa máxima."
+    },
+    {
+      "enunciado": "Que mentalidade a Assembleia de 1980 pediu que fosse superada?",
+      "alternativas": [
+        "A mentalidade colonial de doadores e receptores",
+        "A formação teológica dos ministros",
+        "O uso dos Artigos de Fé",
+        "A ênfase na santidade"
+      ],
+      "correta": 0,
+      "comentario": "A mentalidade colonial de doadores e receptores deveria dar lugar ao reconhecimento da igualdade de todos na comunidade mundial."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. X",
+  "questoes": [
+    {
+      "enunciado": "Por que o estado de prova em que o ser humano foi criado era necessário?",
+      "alternativas": [
+        "Porque Deus queria que o ser humano caísse",
+        "Porque Satanás exigiu esse direito",
+        "Porque o ser humano foi criado mau",
+        "Porque sem a possibilidade de escolher não haveria amor nem obediência verdadeiros"
+      ],
+      "correta": 3,
+      "comentario": "O ser humano foi criado livre. Sem possibilidade real de escolha, não haveria amor nem obediência verdadeiros."
+    },
+    {
+      "enunciado": "Como Wiley descreve a natureza da depravação herdada?",
+      "alternativas": [
+        "Uma substância má presente no corpo físico",
+        "Apenas o mau exemplo dos pais",
+        "Privação da imagem moral e a corrupção que dela resulta, não uma substância má no corpo",
+        "Uma doença genética comum"
+      ],
+      "correta": 2,
+      "comentario": "A depravação é a falta da imagem moral (santidade original) e a corrupção resultante. Não é uma coisa física no corpo."
+    },
+    {
+      "enunciado": "Por que é importante distinguir depravação de fraqueza?",
+      "alternativas": [
+        "Porque a depravação não tem remédio",
+        "Porque as fraquezas são pecados voluntários",
+        "Porque a corrupção moral pode ser purificada nesta vida, enquanto as fraquezas e limitações permanecem até a glorificação",
+        "Porque as fraquezas são piores que a depravação"
+      ],
+      "correta": 2,
+      "comentario": "Essa distinção é a base da inteira santificação: Deus purifica o coração do pecado original nesta vida, mas limitações e fraquezas humanas continuam até a glorificação."
+    },
+    {
+      "enunciado": "Qual a diferença entre culpa e pena como consequências do pecado?",
+      "alternativas": [
+        "Não há diferença",
+        "Culpa é um sentimento; pena é o remorso",
+        "Culpa vem só do pecado original; pena só do pecado pessoal",
+        "Culpa é a responsabilidade pessoal diante de Deus; pena é a morte espiritual, física e eterna sem redenção"
+      ],
+      "correta": 3,
+      "comentario": "A culpa é a responsabilidade diante de Deus pelo pecado; a pena é a consequência: morte espiritual, física e eterna, se não houver redenção."
+    },
+    {
+      "enunciado": "Onde o pecado começou, segundo o capítulo?",
+      "alternativas": [
+        "Na matéria, que é má em si mesma",
+        "Em Deus, como parte do plano da criação",
+        "Num ser espiritual criado bom que se rebelou: Satanás",
+        "Somente na escolha de Eva"
+      ],
+      "correta": 2,
+      "comentario": "O pecado não começou com Deus nem é necessidade da criação. Surgiu primeiro na rebelião de Satanás e entrou no mundo pela livre escolha de Adão e Eva."
+    }
+  ]
+}

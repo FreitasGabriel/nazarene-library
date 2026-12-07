@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 8",
+  "questoes": [
+    {
+      "enunciado": "Como Wesley se referia à perfeição cristã em relação ao metodismo?",
+      "alternativas": [
+        "Como doutrina secundária",
+        "Como ideia emprestada dos calvinistas",
+        "Como algo reservado aos ministros",
+        "Como o grande depósito confiado aos metodistas"
+      ],
+      "correta": 3,
+      "comentario": "Wesley dizia que a perfeição cristã era o grande depósito confiado aos metodistas, e que Deus os levantou principalmente para propagá-la. A Igreja do Nazareno herdou essa ênfase."
+    },
+    {
+      "enunciado": "Por que até quem é inteiramente santificado precisa do sangue de Cristo e ora perdoa as nossas dívidas?",
+      "alternativas": [
+        "Porque a inteira santificação não purifica o coração",
+        "Porque ignorância, erros de julgamento e fraquezas continuam",
+        "Porque continua pecando voluntariamente",
+        "Porque a oração é só uma formalidade"
+      ],
+      "correta": 1,
+      "comentario": "A perfeição cristã não é absoluta: erros, enganos e fraquezas permanecem. Por isso o santificado continua dependendo de Cristo."
+    },
+    {
+      "enunciado": "Como Wesley une os aspectos instantâneo e gradual da inteira santificação?",
+      "alternativas": [
+        "Há processo antes, purificação instantânea pela fé e crescimento contínuo depois",
+        "O aspecto instantâneo acontece apenas na morte",
+        "Só existe o aspecto instantâneo, sem crescimento depois",
+        "Só existe o aspecto gradual"
+      ],
+      "correta": 0,
+      "comentario": "Depois do novo nascimento o crente cresce e se arrepende do pecado que permanece; a purificação do coração é recebida pela fé, num instante; e o amor continua amadurecendo para sempre."
+    },
+    {
+      "enunciado": "Quando Wesley pregava que se deve esperar a inteira santificação?",
+      "alternativas": [
+        "Agora, pela fé",
+        "Apenas no céu",
+        "Apenas na hora da morte",
+        "Somente após anos de ministério"
+      ],
+      "correta": 0,
+      "comentario": "Wesley pregava que a inteira santificação deve ser esperada agora, pela fé, e não apenas na hora da morte."
+    },
+    {
+      "enunciado": "Quais dois riscos a doutrina da santidade corre, segundo o capítulo?",
+      "alternativas": [
+        "A ênfase na graça e a ênfase no amor",
+        "O batismo infantil e a Ceia frequente",
+        "O legalismo (reduzi-la a regras externas) e o esquecimento (deixar de pregá-la)",
+        "O excesso de oração e o excesso de estudo"
+      ],
+      "correta": 2,
+      "comentario": "O caminho wesleyano é anunciar o amor perfeito como promessa possível e alegre, sem reduzi-lo a regras e sem silenciá-lo."
+    }
+  ]
+}

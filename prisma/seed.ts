@@ -1,6 +1,7 @@
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
 import { importContent } from "./content";
+import { importQuestions } from "./questions";
 
 const db = new PrismaClient();
 
@@ -192,6 +193,10 @@ async function main() {
   // Materiais em content/ (Wiley & Culbertson, Manual, Artigos de Fé). Só cria o que falta.
   const s = await importContent(db);
   console.log(`Materiais de content/: ${s.criados} criado(s), ${s.mantidos} já existiam.`);
+
+  // Banco de questões em content/<pasta>/questoes/. Só cria o que falta.
+  const q = await importQuestions(db);
+  console.log(`Banco de questões: ${q.criadas} criada(s), ${q.mantidas} já existiam.`);
 }
 
 async function seedExamples() {

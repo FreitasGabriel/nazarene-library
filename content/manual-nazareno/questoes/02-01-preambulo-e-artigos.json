@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte II, Preâmbulo e Artigos de Fé (¶1–16)",
+  "questoes": [
+    {
+      "enunciado": "O que o Preâmbulo da Constituição destaca como herança a ser preservada?",
+      "alternativas": [
+        "A doutrina e a experiência da inteira santificação como segunda obra da graça",
+        "A liturgia da Igreja da Inglaterra",
+        "O batismo exclusivamente por imersão",
+        "A forma de governo episcopal"
+      ],
+      "correta": 0,
+      "comentario": "O Preâmbulo explica que a Constituição preserva a herança recebida de Deus, especialmente a inteira santificação como segunda obra da graça, e coopera com outros ramos da Igreja."
+    },
+    {
+      "enunciado": "Quais são os três blocos da Constituição da Igreja do Nazareno?",
+      "alternativas": [
+        "Preâmbulo, apêndice e declarações morais",
+        "Ministério, educação e missões",
+        "História, rituais e finanças",
+        "Artigos de Fé; A Igreja (com a Declaração de Fé e o Pacto de Caráter Cristão); Artigos de Organização e Governo com emendas"
+      ],
+      "correta": 3,
+      "comentario": "A Constituição reúne os Artigos de Fé (¶1–16), a parte sobre A Igreja (¶17–21) e os Artigos de Organização e Governo com as emendas (¶22–27)."
+    },
+    {
+      "enunciado": "Como pode ser modificado o conteúdo da Constituição?",
+      "alternativas": [
+        "Por decisão da Junta de Superintendentes Gerais",
+        "Por voto de qualquer igreja local",
+        "Não pode ser modificado",
+        "Por aprovação da Assembleia Geral e ratificação pelas assembleias distritais"
+      ],
+      "correta": 3,
+      "comentario": "Por ser constitucional, o conteúdo só muda por processo especial: aprovação pela Assembleia Geral e ratificação pelas assembleias distritais."
+    },
+    {
+      "enunciado": "Qual é a situação das referências bíblicas que acompanham cada Artigo de Fé?",
+      "alternativas": [
+        "Fazem parte do texto constitucional desde 1908",
+        "Foram retiradas em 2023",
+        "São escolhidas por cada distrito",
+        "Foram incluídas em 1976, mas não fazem parte do texto constitucional"
+      ],
+      "correta": 3,
+      "comentario": "O Manual informa que as referências bíblicas foram acrescentadas em 1976 e não fazem parte do texto constitucional dos artigos."
+    },
+    {
+      "enunciado": "Qual Artigo de Fé foi revisado pela Assembleia Geral de 2023?",
+      "alternativas": [
+        "Artigo XII, Batismo",
+        "Artigo XV, Segunda vinda de Cristo",
+        "Artigo IV, Escrituras Sagradas",
+        "Artigo X, Santidade cristã"
+      ],
+      "correta": 1,
+      "comentario": "Em 2023 o Artigo XV foi revisado para destacar que Cristo estabelecerá plenamente o reino, que Deus renovará a criação e que não haverá mais sofrimento, injustiça nem morte."
+    }
+  ]
+}

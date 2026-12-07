@@ -1,0 +1,61 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XIX",
+  "questoes": [
+    {
+      "enunciado": "O que Wiley quer dizer com lei da liberdade na ética cristã?",
+      "alternativas": [
+        "Cada pessoa define sua própria lei",
+        "A lei só vale para quem não é cristão",
+        "O cristão obedece não por medo, mas porque foi libertado para amar",
+        "O cristão está livre de qualquer lei moral"
+      ],
+      "correta": 2,
+      "comentario": "A lei da liberdade não abole a obediência: ela muda sua motivação. O cristão obedece movido pelo amor, e não pelo medo."
+    },
+    {
+      "enunciado": "Quais são os três grupos de deveres apresentados no capítulo?",
+      "alternativas": [
+        "Para com a igreja, o pastor e o distrito",
+        "Para com Deus, para consigo mesmo e para com o próximo",
+        "Para com os anjos, os homens e a natureza",
+        "Para com o Estado, a escola e o trabalho"
+      ],
+      "correta": 1,
+      "comentario": "Wiley organiza a ética em deveres para com Deus (fé, reverência, oração, adoração), para consigo mesmo (corpo, mente, vida espiritual) e para com o próximo (amor fraterno, direitos, família, Estado)."
+    },
+    {
+      "enunciado": "Qual destes é apresentado como dever para consigo mesmo?",
+      "alternativas": [
+        "Cumprir os deveres entre esposos",
+        "Cultivar a mente, pois estudar e pensar bem é parte da mordomia",
+        "Respeitar a autoridade civil",
+        "Evitar a calúnia contra o próximo"
+      ],
+      "correta": 1,
+      "comentario": "Os deveres para consigo mesmo incluem a santidade do corpo, o cultivo da mente e o desenvolvimento da vida espiritual. Os demais itens são deveres para com o próximo."
+    },
+    {
+      "enunciado": "Qual papel a consciência tem na ética cristã, segundo Wiley?",
+      "alternativas": [
+        "Não tem papel algum",
+        "Deve ser educada pela Palavra para regular a conduta",
+        "É infalível e dispensa a Bíblia",
+        "Substitui a lei do amor"
+      ],
+      "correta": 1,
+      "comentario": "A consciência regula a conduta, mas precisa ser educada pela Palavra. Ela não é autoridade independente da Escritura."
+    },
+    {
+      "enunciado": "Como o Manual traduz em compromissos práticos a ética deste capítulo?",
+      "alternativas": [
+        "Pelo regimento da Assembleia Geral",
+        "Pelos Artigos de Fé I a IV",
+        "Pelos rituais de ordenação",
+        "Pelo Pacto de Caráter Cristão e pelo Pacto de Conduta Cristã"
+      ],
+      "correta": 3,
+      "comentario": "O Pacto de Caráter Cristão (fazer o bem, evitar o mal, permanecer em comunhão) e o Pacto de Conduta Cristã (vida cristã, santidade, sexualidade, mordomia) aplicam essa ética.",
+      "fonte": "Wiley & Culbertson, cap. XIX; Manual 2023, Pactos"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XX",
+  "questoes": [
+    {
+      "enunciado": "Quais são as quatro características clássicas da Igreja?",
+      "alternativas": [
+        "Visível, invisível, militante e triunfante",
+        "Local, distrital, regional e geral",
+        "Pura, rica, forte e unida",
+        "Una, santa, universal e apostólica"
+      ],
+      "correta": 3,
+      "comentario": "As características clássicas, presentes no Credo Niceno, são: una, santa, universal (católica no sentido original) e apostólica."
+    },
+    {
+      "enunciado": "Como o capítulo define um sacramento?",
+      "alternativas": [
+        "Uma cerimônia que salva automaticamente",
+        "Uma tradição criada pelos concílios",
+        "Qualquer ritual praticado pela igreja",
+        "Um sinal visível de uma graça invisível, instituído por Cristo"
+      ],
+      "correta": 3,
+      "comentario": "Sacramento é sinal visível de uma graça invisível, instituído por Cristo. Os protestantes reconhecem dois: o batismo e a Ceia do Senhor."
+    },
+    {
+      "enunciado": "Como a tradição wesleyana entende a presença de Cristo na Ceia, segundo Wiley?",
+      "alternativas": [
+        "Cristo está presente apenas para o ministro",
+        "Não há presença alguma: é mera lembrança",
+        "Os elementos se transformam no corpo e sangue físicos",
+        "Cristo está presente espiritualmente e alimenta a fé dos que participam"
+      ],
+      "correta": 3,
+      "comentario": "A Ceia não é mera lembrança nem transformação dos elementos. Cristo está presente espiritualmente, como também afirma o Artigo XIII."
+    },
+    {
+      "enunciado": "Qual é a função da Igreja, segundo o capítulo?",
+      "alternativas": [
+        "Preservar costumes culturais",
+        "Acumular bens",
+        "Adorar, edificar os crentes e evangelizar o mundo",
+        "Governar o Estado"
+      ],
+      "correta": 2,
+      "comentario": "Wiley resume a função da Igreja em adorar, edificar os crentes e evangelizar o mundo."
+    },
+    {
+      "enunciado": "Como Wiley descreve o batismo?",
+      "alternativas": [
+        "Como costume opcional sem instituição de Cristo",
+        "Como rito reservado apenas a adultos por imersão",
+        "Como sinal e selo da nova aliança e da fé em Cristo",
+        "Como o ato que regenera automaticamente"
+      ],
+      "correta": 2,
+      "comentario": "O batismo foi instituído na Grande Comissão e é sinal e selo da nova aliança. A tradição wesleyana aceita aspersão, efusão ou imersão, e batiza crentes e crianças a pedido dos pais."
+    }
+  ]
+}

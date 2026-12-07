@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. V",
+  "questoes": [
+    {
+      "enunciado": "Qual argumento afirma que a ordem e o propósito do mundo apontam para uma inteligência que planeja?",
+      "alternativas": [
+        "Teleológico",
+        "Moral",
+        "Ontológico",
+        "Cosmológico"
+      ],
+      "correta": 0,
+      "comentario": "O argumento teleológico parte do propósito e da ordem. O cosmológico parte da causa do universo, o ontológico da ideia de um ser perfeito e o moral da consciência e do senso de dever."
+    },
+    {
+      "enunciado": "Qual é o papel dos argumentos racionais sobre a existência de Deus, segundo Wiley?",
+      "alternativas": [
+        "Confirmam a fé, mas não a criam",
+        "São inúteis e devem ser evitados",
+        "Substituem a revelação",
+        "Produzem a fé salvadora"
+      ],
+      "correta": 0,
+      "comentario": "A ideia de Deus é intuitiva e a Bíblia não tenta provar sua existência. Os argumentos racionais confirmam a fé, mas não a geram."
+    },
+    {
+      "enunciado": "Como a Bíblia trata a existência de Deus, segundo o capítulo?",
+      "alternativas": [
+        "Não tenta prová-la: começa afirmando que no princípio, Deus",
+        "Deixa a questão em aberto",
+        "Só a trata no Novo Testamento",
+        "Apresenta provas filosóficas logo no início"
+      ],
+      "correta": 0,
+      "comentario": "As Escrituras pressupõem a existência de Deus. Gênesis começa afirmando que no princípio Deus criou."
+    },
+    {
+      "enunciado": "Quais são as quatro afirmações do conceito cristão de Deus apresentadas no capítulo?",
+      "alternativas": [
+        "Deus é natureza, energia, destino e tempo",
+        "Deus é Pai, Rei, Juiz e Pastor",
+        "Deus é Espírito, e como Espírito é vida, luz e amor",
+        "Deus é poder, lei, juízo e ira"
+      ],
+      "correta": 2,
+      "comentario": "Deus é Espírito e, como Espírito, é vida, luz e amor. Essas ideias ecoam o Artigo I, que fala de um Deus que é amor santo e luz."
+    },
+    {
+      "enunciado": "Qual argumento sustenta que a consciência e o senso de dever apontam para um Legislador moral?",
+      "alternativas": [
+        "Teleológico",
+        "Moral",
+        "Histórico",
+        "Religioso"
+      ],
+      "correta": 1,
+      "comentario": "O argumento moral parte da consciência humana. O histórico se apoia na crença universal em Deus, e o religioso na experiência de comunhão com Deus."
+    }
+  ]
+}

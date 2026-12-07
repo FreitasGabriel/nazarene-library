@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte IV, Governo Distrital (¶200–241)",
+  "questoes": [
+    {
+      "enunciado": "Com que frequência se reúne a assembleia distrital?",
+      "alternativas": [
+        "A cada dois anos",
+        "Mensalmente",
+        "Anualmente",
+        "A cada quatro anos"
+      ],
+      "correta": 2,
+      "comentario": "A assembleia distrital se reúne anualmente, presidida por um superintendente geral ou por um presbítero que ele nomear."
+    },
+    {
+      "enunciado": "Qual é a duração do primeiro mandato do superintendente distrital (¶208)?",
+      "alternativas": [
+        "Um ano",
+        "Quatro anos",
+        "Dois anos de assembleia",
+        "Mandato vitalício"
+      ],
+      "correta": 2,
+      "comentario": "O superintendente distrital é um presbítero eleito pela assembleia (ou nomeado pelo superintendente geral), com primeiro mandato de dois anos de assembleia e possibilidade de reeleição."
+    },
+    {
+      "enunciado": "Qual junta distrital é o principal órgão de apoio ao superintendente entre as assembleias?",
+      "alternativas": [
+        "Junta de Estudos Ministeriais",
+        "Junta de Propriedades",
+        "Junta de Credenciais Ministeriais",
+        "Junta Consultiva"
+      ],
+      "correta": 3,
+      "comentario": "A Junta Consultiva apoia o superintendente entre as assembleias. A de Credenciais examina candidatos ao ministério, e a de Estudos acompanha sua formação."
+    },
+    {
+      "enunciado": "Qual destas funções é da assembleia distrital?",
+      "alternativas": [
+        "Eleger candidatos à ordenação e eleger delegados à Assembleia Geral",
+        "Aprovar emendas à Constituição sozinha",
+        "Eleger os superintendentes gerais",
+        "Escrever os Artigos de Fé"
+      ],
+      "correta": 0,
+      "comentario": "A assembleia distrital recebe relatórios, elege oficiais e juntas, elege candidatos à ordenação, concede licenças e elege delegados à Assembleia Geral."
+    },
+    {
+      "enunciado": "Por que o distrito é chamado de elo entre a igreja local e a igreja geral?",
+      "alternativas": [
+        "Porque é a autoridade doutrinária máxima",
+        "Porque substitui a igreja local",
+        "Porque administra as finanças de todas as igrejas",
+        "Porque nele o ministro é licenciado e ordenado, novas igrejas nascem e as igrejas locais encontram apoio e prestação de contas"
+      ],
+      "correta": 3,
+      "comentario": "O distrito conecta a igreja local à geral: licencia e ordena ministros, organiza novas igrejas e oferece apoio e prestação de contas."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 9",
+  "questoes": [
+    {
+      "enunciado": "O que é a glorificação no caminho da salvação de Wesley?",
+      "alternativas": [
+        "A etapa final, em que o crente é libertado do poder, da presença e das consequências do pecado",
+        "Outro nome para a justificação",
+        "Uma experiência reservada a poucos nesta vida",
+        "A primeira etapa da salvação"
+      ],
+      "correta": 0,
+      "comentario": "A glorificação completa a via salutis: liberta o crente também das consequências do pecado, como morte, dor e limitação."
+    },
+    {
+      "enunciado": "Para onde vai a alma do crente na morte, segundo Wesley?",
+      "alternativas": [
+        "Ao purgatório, para ser purificada",
+        "Ao paraíso, na presença de Cristo, aguardando a ressurreição",
+        "A um sono inconsciente",
+        "Diretamente ao céu final, sem estado intermediário"
+      ],
+      "correta": 1,
+      "comentario": "Wesley distinguia o paraíso (estado intermediário) do céu final e rejeitava o purgatório: a purificação do coração vem pela graça, nesta vida ou no momento da morte."
+    },
+    {
+      "enunciado": "Qual ideia surpreendente faz parte da escatologia de Wesley?",
+      "alternativas": [
+        "A ausência de juízo final",
+        "A salvação de todos sem exceção",
+        "A libertação geral: a criação inteira, inclusive os animais, será restaurada",
+        "A destruição definitiva da criação material"
+      ],
+      "correta": 2,
+      "comentario": "No sermão A libertação geral, Wesley ensina que toda a criação será restaurada (Romanos 8.19-22). A esperança não é fugir do mundo, mas ver o mundo renovado."
+    },
+    {
+      "enunciado": "Como a esperança da glória se relaciona com a santificação, segundo o capítulo?",
+      "alternativas": [
+        "Dá sentido a ela: quem espera ver a Deus purifica-se, assim como ele é puro",
+        "Torna a santificação desnecessária",
+        "Não tem relação com ela",
+        "Substitui a santificação"
+      ],
+      "correta": 0,
+      "comentario": "Com base em 1 João 3.2-3, a esperança de ver a Deus motiva a pureza. O que Deus começa na graça preveniente ele termina na glória."
+    },
+    {
+      "enunciado": "Para Wesley, como o crente deve encarar o juízo final?",
+      "alternativas": [
+        "Como algo que não lhe diz respeito",
+        "Como evento simbólico sem realidade",
+        "Com medo constante de condenação",
+        "Não como motivo de pavor, mas como chamado à fidelidade e à vigilância hoje"
+      ],
+      "correta": 3,
+      "comentario": "No sermão O grande julgamento, Wesley descreve o juízo universal. Para o crente, ele chama à fidelidade e à vigilância, sem medo paralisante."
+    }
+  ]
+}

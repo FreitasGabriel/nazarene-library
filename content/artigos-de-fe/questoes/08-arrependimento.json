@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, VIII (Manual 2023, ¶8)",
+  "questoes": [
+    {
+      "enunciado": "Como o Artigo VIII define o arrependimento?",
+      "alternativas": [
+        "Uma mudança sincera e completa da mente quanto ao pecado, com senso de culpa e afastamento voluntário dele",
+        "Uma penitência que paga pelos pecados cometidos",
+        "A confissão dos pecados a um ministro",
+        "Um sentimento de tristeza pelo pecado, sem mudança de conduta"
+      ],
+      "correta": 0,
+      "comentario": "O arrependimento é uma mudança sincera e completa da mente quanto ao pecado, com senso de culpa pessoal e afastamento voluntário. Não é só remorso: leva a uma mudança de direção."
+    },
+    {
+      "enunciado": "O que o Artigo VIII ensina sobre a possibilidade de cair da graça?",
+      "alternativas": [
+        "É impossível para quem foi verdadeiramente salvo",
+        "Só os não batizados podem cair",
+        "Cair da graça não tem consequências eternas",
+        "Todos podem cair da graça e apostatar; sem arrependimento, ficarão eternamente perdidos"
+      ],
+      "correta": 3,
+      "comentario": "A tradição wesleyana não ensina uma vez salvo, sempre salvo. O artigo afirma que todos podem cair da graça e que, sem arrependimento, a perda é eterna."
+    },
+    {
+      "enunciado": "Segundo o Artigo VIII, os regenerados:",
+      "alternativas": [
+        "Não precisam mais se arrepender de nada",
+        "Continuam pecando voluntariamente todos os dias",
+        "Não precisam voltar a pecar, pois podem viver em comunhão contínua com Deus pelo poder do Espírito",
+        "Estão livres de toda tentação"
+      ],
+      "correta": 2,
+      "comentario": "O artigo ensina que os regenerados não precisam voltar a pecar: pela graça e pelo poder do Espírito podem viver em comunhão contínua com Deus, sem pecado voluntário."
+    },
+    {
+      "enunciado": "Quem dá ao pecador a ajuda para se arrepender, segundo o Artigo VIII?",
+      "alternativas": [
+        "A lei moral, por si mesma",
+        "O próprio pecador, pela força de vontade",
+        "O Espírito de Deus, que concede a penitência do coração e a esperança da misericórdia",
+        "A Igreja, por meio dos sacramentos"
+      ],
+      "correta": 2,
+      "comentario": "O Espírito dá a todos os que querem se arrepender a ajuda gratuita da penitência do coração e a esperança da misericórdia. Até o arrependimento é fruto da graça."
+    },
+    {
+      "enunciado": "De quem o arrependimento é exigido, segundo o Artigo VIII?",
+      "alternativas": [
+        "De todos os que pecaram por ato ou propósito",
+        "Somente dos que cometeram pecados graves",
+        "Somente dos que já foram membros da Igreja",
+        "Das crianças na idade da inocência"
+      ],
+      "correta": 0,
+      "comentario": "O arrependimento é exigido de todos os que se tornaram pecadores por ato ou propósito, isto é, das pessoas moralmente responsáveis que pecaram."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, II (Manual 2023, ¶2)",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Artigo II, como se relacionam as naturezas divina e humana em Jesus Cristo?",
+      "alternativas": [
+        "A natureza divina absorveu a humana",
+        "A natureza humana era apenas aparente",
+        "Duas naturezas perfeitas e completas unidas em uma só pessoa",
+        "Duas pessoas distintas que agem em harmonia"
+      ],
+      "correta": 2,
+      "comentario": "O artigo afirma duas naturezas perfeitas e completas, divina e humana, unidas em uma só pessoa: verdadeiro Deus e verdadeiro homem. É a fé definida no Concílio de Calcedônia (451)."
+    },
+    {
+      "enunciado": "Qual concílio definiu a fé em Cristo como uma pessoa em duas naturezas, retomada pelo Artigo II?",
+      "alternativas": [
+        "Constantinopla (381)",
+        "Niceia (325)",
+        "Calcedônia (451)",
+        "Trento (1545)"
+      ],
+      "correta": 2,
+      "comentario": "A fórmula de duas naturezas em uma só pessoa foi definida em Calcedônia, em 451. Niceia (325) afirmou a plena divindade do Filho; Constantinopla (381) tratou do Espírito Santo."
+    },
+    {
+      "enunciado": "O que o Artigo II afirma sobre a ressurreição de Cristo?",
+      "alternativas": [
+        "Foi uma experiência vivida pelos discípulos na memória",
+        "Ele ressuscitou de fato, retomando seu corpo e tudo o que pertence à natureza humana perfeita",
+        "Foi apenas espiritual, sem o corpo",
+        "Ela será completada apenas na segunda vinda"
+      ],
+      "correta": 1,
+      "comentario": "O artigo ensina uma ressurreição real e corporal: Cristo retomou seu corpo e tudo o que pertence à natureza humana perfeita. Essa ressurreição garante a ressurreição futura dos crentes."
+    },
+    {
+      "enunciado": "Segundo o Artigo II, o que Cristo faz hoje no céu?",
+      "alternativas": [
+        "Prepara um novo sacrifício",
+        "Aguarda sem agir até a segunda vinda",
+        "Delegou sua obra totalmente à Igreja",
+        "Intercede por nós"
+      ],
+      "correta": 3,
+      "comentario": "Depois de subir ao céu, Cristo intercede por nós. Sua obra continua: ele é o nosso Sumo Sacerdote, como mostra Hebreus 7.22-28."
+    },
+    {
+      "enunciado": "Por que é importante que Cristo seja plenamente Deus e plenamente humano?",
+      "alternativas": [
+        "Porque assim ele pôde evitar o sofrimento da cruz",
+        "Porque só alguém plenamente Deus revela o Pai e vence o pecado, e só alguém plenamente humano nos representa",
+        "Porque sua humanidade serve apenas de exemplo moral",
+        "Porque a divindade dele começou na ressurreição"
+      ],
+      "correta": 1,
+      "comentario": "Como Deus, Cristo revela o Pai e vence o pecado; como homem, ele nos representa e se compadece de nós. Se faltasse qualquer uma das naturezas, a obra da salvação ficaria incompleta."
+    }
+  ]
+}

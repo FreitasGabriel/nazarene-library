@@ -1,0 +1,61 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XIV",
+  "questoes": [
+    {
+      "enunciado": "Qual a diferença entre o fruto e os dons do Espírito, segundo o capítulo?",
+      "alternativas": [
+        "Os dons são o sinal principal da presença do Espírito",
+        "O fruto é o caráter de Cristo formado no crente e sinal principal da presença do Espírito; os dons são capacidades para edificar a Igreja e servir",
+        "São a mesma coisa",
+        "O fruto é para líderes e os dons para todos"
+      ],
+      "correta": 1,
+      "comentario": "O fruto (amor, alegria, paz...) é o caráter de Cristo e o sinal principal da presença do Espírito. Os dons servem à edificação da Igreja."
+    },
+    {
+      "enunciado": "O que marca o início da dispensação do Espírito?",
+      "alternativas": [
+        "O Pentecostes, quando o Espírito é derramado sobre toda a Igreja",
+        "O batismo de Jesus",
+        "A Reforma Protestante",
+        "A criação do mundo"
+      ],
+      "correta": 0,
+      "comentario": "No Antigo Testamento o Espírito capacitava pessoas específicas. No Pentecostes ele é derramado sobre toda a Igreja, e começa a era do Espírito."
+    },
+    {
+      "enunciado": "Qual obra o Espírito realiza no mundo, segundo o capítulo?",
+      "alternativas": [
+        "Concede salvação automática a todos",
+        "Age apenas dentro dos templos",
+        "Convence do pecado, da justiça e do juízo, e restringe o mal",
+        "Substitui o governo civil"
+      ],
+      "correta": 2,
+      "comentario": "No mundo o Espírito convence do pecado, da justiça e do juízo, e restringe o mal. Na Igreja forma o corpo de Cristo, vivifica o culto, guia e santifica."
+    },
+    {
+      "enunciado": "Como o Espírito agiu no regime preparatório do Antigo Testamento?",
+      "alternativas": [
+        "Não agiu de nenhuma forma",
+        "Agiu somente no templo de Jerusalém",
+        "Foi derramado sobre todo o povo de Israel",
+        "Agiu na criação, capacitou juízes, profetas e artesãos, e foi prometido para os últimos dias"
+      ],
+      "correta": 3,
+      "comentario": "A revelação do Espírito é progressiva. No Antigo Testamento ele age na criação, capacita pessoas para tarefas específicas e é prometido para os últimos dias."
+    },
+    {
+      "enunciado": "Segundo o Manual (¶926), citado no capítulo, qual é a evidência do batismo com o Espírito Santo?",
+      "alternativas": [
+        "Realizar milagres",
+        "A pureza de coração e o fruto do Espírito",
+        "Profetizar",
+        "Falar em línguas"
+      ],
+      "correta": 1,
+      "comentario": "O Manual esclarece que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito, e não falar em línguas.",
+      "fonte": "Wiley & Culbertson, cap. XIV; Manual 2023, ¶926"
+    }
+  ]
+}

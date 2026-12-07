@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. VIII",
+  "questoes": [
+    {
+      "enunciado": "O que a fé cristã afirma sobre a criação, contra as teorias materialista e panteísta?",
+      "alternativas": [
+        "A matéria é eterna e sempre existiu",
+        "Deus criou livremente, a partir do nada, por sua palavra",
+        "O mundo é uma extensão da substância de Deus",
+        "Deus apenas organizou uma matéria que já existia sem ele"
+      ],
+      "correta": 1,
+      "comentario": "Wiley rejeita teorias que deixam Deus de fora (materialismo) ou o confundem com o mundo (emanação/panteísmo). A fé cristã afirma a criação livre, a partir do nada."
+    },
+    {
+      "enunciado": "Qual teoria sobre a origem do universo afirma que o mundo seria uma extensão da própria substância de Deus?",
+      "alternativas": [
+        "Materialista",
+        "Emanação ou panteísta",
+        "Criação contínua",
+        "Criação a partir do nada"
+      ],
+      "correta": 1,
+      "comentario": "A teoria da emanação, ou panteísta, confunde Deus com o mundo. A materialista torna a matéria eterna; a criação contínua dissolve a distinção entre criar e preservar."
+    },
+    {
+      "enunciado": "Como o capítulo descreve a criação em relação à Trindade?",
+      "alternativas": [
+        "Só o Pai participou da criação",
+        "O Espírito criou o mundo material e o Pai o espiritual",
+        "O Pai cria por meio do Filho, no poder do Espírito",
+        "O Filho foi a primeira coisa criada"
+      ],
+      "correta": 2,
+      "comentario": "A criação é obra do Deus trino: o Pai cria por meio do Filho (o Logos, João 1), no poder do Espírito."
+    },
+    {
+      "enunciado": "Qual a diferença entre conservação e governo na relação contínua de Deus com o mundo?",
+      "alternativas": [
+        "São sinônimos",
+        "Conservação é manter o universo existindo; governo é conduzir tudo para seus propósitos, respeitando a liberdade das criaturas morais",
+        "Conservação é o juízo final; governo é a criação",
+        "Governo elimina a liberdade das criaturas"
+      ],
+      "correta": 1,
+      "comentario": "Wiley distingue conservação (manter o universo existindo), preservação (cuidar das criaturas) e governo ou providência (conduzir tudo a seus propósitos sem anular a liberdade)."
+    },
+    {
+      "enunciado": "Como o capítulo apresenta Satanás?",
+      "alternativas": [
+        "Como ser criado que caiu e se opõe a Deus, mas não é igual a ele",
+        "Como um anjo que nunca pecou",
+        "Como um deus eterno do mal, igual a Deus",
+        "Como apenas um símbolo sem existência real"
+      ],
+      "correta": 0,
+      "comentario": "Satanás é criatura, não um princípio eterno do mal. Ele caiu e se opõe a Deus, mas não é igual a ele. Os anjos fiéis servem a Deus e aos herdeiros da salvação."
+    }
+  ]
+}

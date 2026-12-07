@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Junta da Igreja (¶137–145)",
+  "questoes": [
+    {
+      "enunciado": "Com que frequência mínima a Junta da Igreja deve se reunir (¶138)?",
+      "alternativas": [
+        "Apenas quando houver crise",
+        "Uma vez por ano",
+        "Pelo menos a cada dois meses",
+        "Toda semana"
+      ],
+      "correta": 2,
+      "comentario": "A Junta assume no início do ano eclesiástico e se reúne pelo menos a cada dois meses, podendo também reunir-se e votar eletronicamente."
+    },
+    {
+      "enunciado": "Qual destas pessoas NÃO pode ser membro da Junta da Igreja?",
+      "alternativas": [
+        "O presidente da JNI",
+        "Um mordomo eleito",
+        "Um empregado pago da igreja local",
+        "O presidente do DNI"
+      ],
+      "correta": 2,
+      "comentario": "Empregados pagos da igreja local não podem ser membros da Junta. A Junta tem no máximo 25 membros regulares."
+    },
+    {
+      "enunciado": "O que deve fazer um membro da Junta que tem interesse pessoal num assunto em votação (¶138.1)?",
+      "alternativas": [
+        "Pedir que o assunto seja adiado indefinidamente",
+        "Declarar o conflito de interesses e não votar",
+        "Presidir a votação",
+        "Votar normalmente"
+      ],
+      "correta": 1,
+      "comentario": "Quem tiver interesse pessoal, ou sua família direta, deve declarar o conflito e não votar."
+    },
+    {
+      "enunciado": "Quantas pessoas, no mínimo, devem contar e registrar as ofertas (¶139.22)?",
+      "alternativas": [
+        "Toda a Junta",
+        "Uma",
+        "Duas",
+        "Cinco"
+      ],
+      "correta": 2,
+      "comentario": "O Manual pede uma comissão de pelo menos duas pessoas para contar o dinheiro. Isso protege quem serve e honra quem oferta."
+    },
+    {
+      "enunciado": "Segundo o ¶132.1, qual é o primeiro passo para resolver uma diferença com o pastor?",
+      "alternativas": [
+        "Conversar face a face com o pastor",
+        "Comentar com os demais membros",
+        "Escrever ao superintendente geral",
+        "Levar o caso diretamente à Junta"
+      ],
+      "correta": 0,
+      "comentario": "Aplicando Mateus 18: primeiro conversa face a face; depois, um ou dois membros maduros; só então a Junta, buscando reconciliação."
+    }
+  ]
+}

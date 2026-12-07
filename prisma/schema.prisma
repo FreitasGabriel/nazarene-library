@@ -98,6 +98,9 @@ model ReadingProgress {
 
 model Question {
   id           String         @id @default(cuid())
+  /// Código estável das questões do banco versionado em content/<pasta>/questoes/ (ex.: "artigos-de-fe/01-deus-trino#1").
+  /// Questões criadas no admin ficam sem código.
+  code         String?        @unique
   topicId      String
   topic        Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
   statement    String

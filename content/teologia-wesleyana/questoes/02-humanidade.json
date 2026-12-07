@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 2",
+  "questoes": [
+    {
+      "enunciado": "Quais são os três aspectos da imagem de Deus no ser humano, segundo Wesley?",
+      "alternativas": [
+        "Absoluta, relativa e moral",
+        "Pessoal, social e eclesial",
+        "Natural, política e moral",
+        "Física, mental e espiritual"
+      ],
+      "correta": 2,
+      "comentario": "A imagem natural (entendimento, vontade, liberdade), a política (governar e cuidar da criação) e a moral (justiça e santidade). A moral foi perdida na queda e é restaurada pela salvação."
+    },
+    {
+      "enunciado": "Qual aspecto da imagem de Deus foi perdido na queda e é restaurado pela salvação?",
+      "alternativas": [
+        "A imagem moral",
+        "A imagem natural",
+        "Nenhum foi perdido",
+        "A imagem política"
+      ],
+      "correta": 0,
+      "comentario": "A imagem natural ficou desfigurada, a política foi distorcida em domínio egoísta, e a moral (justiça e santidade) foi perdida."
+    },
+    {
+      "enunciado": "Como a graça preveniente permite a Wesley afirmar ao mesmo tempo a depravação total e a responsabilidade humana?",
+      "alternativas": [
+        "Porque torna a salvação automática",
+        "Porque nega que a queda tenha afetado a vontade",
+        "Porque só os eleitos a recebem",
+        "Porque é dada a todos e restaura parcialmente a liberdade de dizer sim ou não a Deus"
+      ],
+      "correta": 3,
+      "comentario": "Sem graça, ninguém se volta para Deus. A graça preveniente, dada a todos, devolve a capacidade de responder. Assim Wesley evita o pelagianismo e o determinismo."
+    },
+    {
+      "enunciado": "Como Wesley define o pecado propriamente dito?",
+      "alternativas": [
+        "Qualquer falha, erro ou ignorância",
+        "Toda limitação do corpo",
+        "Transgressão voluntária de uma lei conhecida",
+        "A simples existência da natureza humana"
+      ],
+      "correta": 2,
+      "comentario": "Wesley distingue o pecado propriamente dito das falhas involuntárias (ignorância, erros, enfermidades). Essa distinção é essencial para entender a perfeição cristã."
+    },
+    {
+      "enunciado": "Por que Wesley via o pecado original como um dos primeiros pontos que distinguem o cristianismo do paganismo?",
+      "alternativas": [
+        "Porque o pecado original é invenção medieval",
+        "Porque os pagãos não pecavam",
+        "Porque o cristianismo ensina que o ser humano é bom por natureza",
+        "Porque sem conhecer a doença ninguém entende o remédio"
+      ],
+      "correta": 3,
+      "comentario": "Para Wesley o pecado é culpa (precisa de perdão) e corrupção (precisa de cura). Sem reconhecer a doença, não se entende o remédio que Cristo oferece."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte III, Santidade da Vida Humana (¶30–30.6)",
+  "questoes": [
+    {
+      "enunciado": "Qual é a posição do Manual sobre a pesquisa com células-tronco (¶30.3)?",
+      "alternativas": [
+        "Proíbe qualquer pesquisa com células-tronco",
+        "Considera o tema irrelevante para a fé",
+        "Incentiva fontes que não destroem embriões (adultas, cordão umbilical, placenta) e se opõe ao uso de embriões humanos",
+        "Apoia o uso de embriões humanos sem restrição"
+      ],
+      "correta": 2,
+      "comentario": "A igreja incentiva pesquisas com células-tronco de fontes que não destroem embriões e se opõe ao uso de embriões, por considerar o embrião uma pessoa feita à imagem de Deus."
+    },
+    {
+      "enunciado": "O que o Manual afirma sobre a permissão para morrer (¶30.6)?",
+      "alternativas": [
+        "É o mesmo que eutanásia e deve ser rejeitado",
+        "A decisão cabe apenas ao pastor",
+        "É obrigatório manter todos os meios artificiais sempre",
+        "Quando a morte é iminente, não iniciar ou retirar meios artificiais de suporte à vida é aceitável"
+      ],
+      "correta": 3,
+      "comentario": "Nada na fé cristã exige adiar artificialmente o processo de morrer quando a morte é iminente. Isso é diferente da eutanásia e do suicídio assistido (¶30.5), que são rejeitados."
+    },
+    {
+      "enunciado": "Além de se opor ao aborto por conveniência, o que inclui a oposição responsável descrita no ¶30.1?",
+      "alternativas": [
+        "Apenas protestos públicos",
+        "Apoio concreto a mães e crianças e oferta do perdão de Deus a quem já passou por um aborto",
+        "Nada além da posição oficial",
+        "Exclusão de membros que passaram por um aborto"
+      ],
+      "correta": 1,
+      "comentario": "O ¶30.1 une convicção e compaixão: aconselhamento, casas de acolhimento, adoção e a oferta do perdão e do cuidado a quem já passou por um aborto."
+    },
+    {
+      "enunciado": "Por que o Manual rejeita a eutanásia e o suicídio assistido (¶30.5)?",
+      "alternativas": [
+        "Porque a lei civil proíbe em todos os países",
+        "Porque a medicina não tem valor",
+        "Porque o sofrimento é sempre vontade de Deus",
+        "Porque Deus é o Senhor da vida e somos mordomos dela"
+      ],
+      "correta": 3,
+      "comentario": "A razão é teológica: Deus é o Senhor da vida, e nós somos mordomos dela."
+    },
+    {
+      "enunciado": "Quando o Manual apoia a engenharia e a terapia genética (¶30.2)?",
+      "alternativas": [
+        "Quando buscam prevenir e curar doenças, sem promover eugenia, injustiça ou desprezo pela dignidade humana",
+        "Apenas para melhorar características estéticas",
+        "Sempre, sem qualquer limite",
+        "Nunca, em nenhuma circunstância"
+      ],
+      "correta": 0,
+      "comentario": "A terapia genética é apoiada para prevenir e curar doenças, e rejeitada quando promove eugenia, injustiça ou desprezo pela dignidade humana."
+    }
+  ]
+}

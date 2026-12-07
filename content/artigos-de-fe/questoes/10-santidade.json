@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, X (Manual 2023, ¶10–10.1)",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Artigo X, a inteira santificação é:",
+      "alternativas": [
+        "Um processo gradual que só se completa na morte",
+        "Uma conquista alcançada pelo esforço disciplinado do crente",
+        "Um ato de Deus, subsequente à regeneração, que liberta do pecado original e leva à inteira devoção a Deus",
+        "Outro nome para a justificação"
+      ],
+      "correta": 2,
+      "comentario": "O artigo descreve a inteira santificação como ato de Deus posterior à regeneração, que liberta do pecado original e conduz à obediência do amor perfeito. Não é obra humana nem se confunde com a justificação."
+    },
+    {
+      "enunciado": "Como a inteira santificação é recebida, segundo o Artigo X?",
+      "alternativas": [
+        "Gradualmente, pelas obras de caridade",
+        "Apenas na hora da morte",
+        "Instantaneamente, pela fé, precedida pela inteira consagração",
+        "Automaticamente, no batismo nas águas"
+      ],
+      "correta": 2,
+      "comentario": "Ela é provida pelo sangue de Jesus, realizada instantaneamente pela fé e precedida pela inteira consagração. O Espírito testifica dela."
+    },
+    {
+      "enunciado": "Qual a diferença entre coração puro e caráter maduro no ¶10.1?",
+      "alternativas": [
+        "O coração puro é obra humana; o caráter maduro é obra de Deus",
+        "São a mesma coisa",
+        "O caráter maduro vem primeiro e o coração puro depois de anos",
+        "O coração puro vem num instante; o caráter maduro vem do crescimento na graça"
+      ],
+      "correta": 3,
+      "comentario": "A pureza de coração é concedida num instante na inteira santificação. O caráter maduro exige crescimento na graça, cultivado intencionalmente pelos meios de graça."
+    },
+    {
+      "enunciado": "Qual é a ordem das etapas da santificação descritas no Artigo X?",
+      "alternativas": [
+        "Santificação inicial, inteira santificação, obra contínua de aperfeiçoamento e glorificação",
+        "Batismo, confirmação e santificação",
+        "Glorificação, santificação inicial e inteira santificação",
+        "Inteira santificação, regeneração e justificação"
+      ],
+      "correta": 0,
+      "comentario": "A santificação começa na regeneração (santificação inicial), segue com a inteira santificação, continua com o aperfeiçoamento pelo Espírito e se completa na glorificação."
+    },
+    {
+      "enunciado": "Qual destes NÃO é um dos nomes dados à inteira santificação no Artigo X?",
+      "alternativas": [
+        "Eleição incondicional",
+        "Perfeito amor",
+        "Plenitude da bênção",
+        "Perfeição cristã"
+      ],
+      "correta": 0,
+      "comentario": "O artigo lista perfeição cristã, perfeito amor, pureza de coração, batismo com o Espírito, plenitude da bênção e santidade cristã. Eleição incondicional é um conceito calvinista, alheio à doutrina."
+    }
+  ]
+}

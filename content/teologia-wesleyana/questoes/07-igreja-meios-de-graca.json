@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 7",
+  "questoes": [
+    {
+      "enunciado": "Qual grupo metodista reunia cerca de 12 pessoas com um líder, para prestação de contas semanal?",
+      "alternativas": [
+        "A classe",
+        "A conferência",
+        "A sociedade",
+        "O bando"
+      ],
+      "correta": 0,
+      "comentario": "A classe era a porta de entrada, com cerca de 12 pessoas e um líder. A sociedade reunia todos os metodistas de uma localidade, e os bandos eram menores, para confissão mútua."
+    },
+    {
+      "enunciado": "Quais são as três coisas pedidas pelas Regras Gerais das sociedades metodistas?",
+      "alternativas": [
+        "Crer, batizar-se e congregar",
+        "Estudar, ensinar e pregar",
+        "Orar, jejuar e dizimar",
+        "Não fazer o mal, fazer o bem e usar as ordenanças de Deus"
+      ],
+      "correta": 3,
+      "comentario": "As Regras Gerais pediam não fazer o mal, fazer o bem e usar as ordenanças de Deus. O Pacto de Caráter Cristão nazareno segue de perto esse modelo."
+    },
+    {
+      "enunciado": "Qual destes é um meio de graça instituído, isto é, ordenado por Cristo?",
+      "alternativas": [
+        "As regras pessoais",
+        "A Ceia do Senhor",
+        "As vigílias",
+        "A reunião de classe"
+      ],
+      "correta": 1,
+      "comentario": "Os instituídos são oração, leitura da Escritura, Ceia do Senhor, jejum e conferência cristã. Reuniões de classe, vigílias e regras pessoais são meios prudenciais."
+    },
+    {
+      "enunciado": "Quais dois erros Wesley combateu quanto aos meios de graça?",
+      "alternativas": [
+        "Formar pequenos grupos e pregar ao ar livre",
+        "Batizar crianças e celebrar a Ceia",
+        "Confiar nos meios como se salvassem por si e o quietismo, que mandava esperar em Deus sem usar meio algum",
+        "Usar a Bíblia e orar demais"
+      ],
+      "correta": 2,
+      "comentario": "Os meios não têm poder em si, mas Deus prometeu agir por eles. Wesley rejeitou tanto a confiança mecânica nos meios quanto o quietismo."
+    },
+    {
+      "enunciado": "Por que Wesley chamava a Ceia do Senhor de ordenança que converte?",
+      "alternativas": [
+        "Porque só convertidos podem participar",
+        "Porque substitui o arrependimento",
+        "Porque pode despertar e justificar quem a recebe com sincera busca",
+        "Porque salva automaticamente quem participa"
+      ],
+      "correta": 2,
+      "comentario": "Para Wesley a Ceia pode despertar e justificar quem a recebe buscando a Deus. Ele defendia a comunhão constante e comungava, em média, a cada quatro ou cinco dias."
+    }
+  ]
+}
