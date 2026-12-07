@@ -7,7 +7,18 @@ import { db } from "@/lib/db";
 import { parseMaterial, plural, readingMinutes, splitTitle } from "@/lib/titles";
 import { disciplineTones } from "@/lib/tones";
 import { Breadcrumb, Cover, TaggedBox } from "@/components/ui";
+import { ManualRef, ManualRefsProvider } from "@/components/manual-ref";
+import { manualExcerptsFor } from "@/lib/manual";
+import { splitManualRefs } from "@/lib/manual-refs";
+import { remarkManualRefs } from "@/lib/remark-manual-refs";
 import { toggleRead } from "./actions";
+
+/** Texto simples com as referências ao Manual clicáveis. */
+function WithManualRefs({ text }: { text: string }) {
+  return splitManualRefs(text).map((s, i) =>
+    typeof s === "string" ? s : <ManualRef key={i} spec={s.spec} label={s.label} />,
+  );
+}
 
 /** Referências: uma por linha, no formato "Título | detalhe". */
 function parseRefs(text: string | null) {
@@ -51,8 +62,10 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
   const info = parseMaterial(material.title, material.topic);
   const [light, bold] = splitTitle(info.title);
   const questions = material.topic._count.questions;
+  const excerpts = manualExcerptsFor(material.content, material.references);
 
   return (
+    <ManualRefsProvider excerpts={excerpts}>
     <article>
       <Breadcrumb
         items={[
@@ -74,7 +87,16 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
 
       <div className="grid gap-14 items-start xl:grid-cols-[minmax(0,1fr)_312px] xl:gap-20">
         <div className="prose-leitura min-w-0 max-w-[68ch] text-[18px] md:text-[19px] leading-[1.75]">
-          <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ h2: ({ children }) => <h2><span>{children}</span></h2> }}>
+          <ReactMarkdown
+            remarkPlugins={[remarkGfm, remarkManualRefs]}
+            components={{
+              h2: ({ children }) => <h2><span>{children}</span></h2>,
+              span: ({ node, children, ...props }) => {
+                const spec = node?.properties?.dataManualRef;
+                return typeof spec === "string" ? <ManualRef spec={spec} label={String(children)} /> : <span {...props}>{children}</span>;
+              },
+            }}
+          >
             {material.content}
           </ReactMarkdown>
         </div>
@@ -85,8 +107,8 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
                 <li key={i} id={`r${i + 1}`} className="flex gap-3">
                   <span className="w-5 shrink-0 font-titulo font-semibold text-lg leading-6 text-roxo-700">{i + 1}</span>
                   <div className="flex flex-col gap-1 min-w-0">
-                    <span className="text-base leading-6 font-bold">{r.title}</span>
-                    {r.detail && <span className="text-[15px] leading-[22px] text-cinza-800">{r.detail}</span>}
+                    <span className="text-base leading-6 font-bold"><WithManualRefs text={r.title} /></span>
+                    {r.detail && <span className="text-[15px] leading-[22px] text-cinza-800"><WithManualRefs text={r.detail} /></span>}
                   </div>
                 </li>
               ))}
@@ -116,5 +138,6 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
         )}
       </footer>
     </article>
+    </ManualRefsProvider>
   );
 }
