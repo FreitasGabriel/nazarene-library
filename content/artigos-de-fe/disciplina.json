@@ -1,0 +1,23 @@
+{
+  "name": "Artigos de Fé",
+  "description": "Os 16 Artigos de Fé do Manual da Igreja do Nazareno",
+  "order": 1,
+  "topics": [
+    "I. O Deus Trino",
+    "II. Jesus Cristo",
+    "III. O Espírito Santo",
+    "IV. As Escrituras Sagradas",
+    "V. Pecado original e pessoal",
+    "VI. Expiação",
+    "VII. Graça preveniente",
+    "VIII. Arrependimento",
+    "IX. Justificação, regeneração e adoção",
+    "X. Santidade cristã e inteira santificação",
+    "XI. A Igreja",
+    "XII. Batismo",
+    "XIII. A Ceia do Senhor",
+    "XIV. Cura divina",
+    "XV. Segunda vinda de Cristo",
+    "XVI. Ressurreição, juízo e destino"
+  ]
+}

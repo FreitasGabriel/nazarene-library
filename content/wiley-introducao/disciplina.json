@@ -1,0 +1,14 @@
+{
+  "name": "Introdução à Teologia Cristã (Wiley & Culbertson)",
+  "description": "Estudo guiado das sete partes e 22 capítulos do livro de H. Orton Wiley e Paul T. Culbertson",
+  "order": 6,
+  "topics": [
+    "Parte I. Introdução",
+    "Parte II. A doutrina de Deus",
+    "Parte III. A doutrina do homem e o problema do pecado",
+    "Parte IV. A doutrina de Jesus Cristo",
+    "Parte V. As doutrinas da salvação",
+    "Parte VI. A ética cristã e as instituições",
+    "Parte VII. A doutrina das últimas coisas"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Manual da Igreja do Nazareno",
+  "description": "Estudo das partes do Manual 2023 (em vigor desde janeiro de 2024): história, Constituição, Pacto de Conduta Cristã, governo, ministério e rituais",
+  "order": 7,
+  "topics": [
+    "Parte I. Declaração Histórica",
+    "Parte II. Constituição da Igreja",
+    "Parte III. O Pacto de Conduta Cristã",
+    "Parte IV. Governo da Igreja",
+    "Parte V. Ensino superior",
+    "Parte VI. Ministério e serviço cristão",
+    "Parte VII. Administração judicial",
+    "Parte VIII. Sacramentos e rituais",
+    "Parte IX. Organizações auxiliares",
+    "Parte XI. Apêndice e declarações"
+  ]
+}
