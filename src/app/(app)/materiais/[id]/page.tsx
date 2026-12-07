@@ -4,7 +4,9 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { Breadcrumb } from "@/components/ui";
+import { parseMaterial, plural, readingMinutes, splitTitle } from "@/lib/titles";
+import { disciplineTones } from "@/lib/tones";
+import { Breadcrumb, Cover, TaggedBox } from "@/components/ui";
 import { toggleRead } from "./actions";
 
 /** Referências: uma por linha, no formato "Título | detalhe". */
@@ -28,7 +30,6 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
       topic: {
         include: {
           discipline: true,
-          materials: { orderBy: { order: "asc" }, select: { id: true, title: true } },
           _count: { select: { questions: { where: { status: "PUBLICADA" } } } },
         },
       },
@@ -36,14 +37,20 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
   });
   if (!material) notFound();
 
-  const read = await db.readingProgress.findUnique({
-    where: { userId_materialId: { userId: user.id, materialId: material.id } },
-  });
-  const siblings = material.topic.materials;
-  const index = siblings.findIndex((m) => m.id === material.id);
-  const next = siblings[index + 1];
+  const [read, tones, siblings] = await Promise.all([
+    db.readingProgress.findUnique({ where: { userId_materialId: { userId: user.id, materialId: material.id } } }),
+    disciplineTones(),
+    db.material.findMany({
+      where: { topic: { disciplineId: material.topic.disciplineId } },
+      orderBy: [{ topic: { order: "asc" } }, { order: "asc" }],
+      select: { id: true, title: true, topic: { select: { name: true, order: true } } },
+    }),
+  ]);
+  const next = siblings[siblings.findIndex((m) => m.id === material.id) + 1];
   const refs = parseRefs(material.references);
-  const minutes = Math.max(1, Math.round(material.content.split(/\s+/).length / 200));
+  const info = parseMaterial(material.title, material.topic);
+  const [light, bold] = splitTitle(info.title);
+  const questions = material.topic._count.questions;
 
   return (
     <article>
@@ -54,46 +61,57 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
           { label: material.topic.name },
         ]}
       />
-      <p className="text-[15px] text-cinza-800 mb-3">
-        Material {index + 1} de {siblings.length} · {minutes} min de leitura
-      </p>
-      <h1 className="text-4xl md:text-5xl font-black leading-tight mb-10 max-w-[18ch]">{material.title}</h1>
+      <header className="flex flex-col gap-7 sm:flex-row sm:items-center sm:gap-10 mb-12">
+        <Cover label={info.label} number={info.number} tone={tones.get(material.topic.disciplineId)} />
+        <div className="flex flex-col gap-3 min-w-0">
+          <h1 className="font-titulo text-[34px] leading-[42px] md:text-[44px] md:leading-[54px] max-w-[22ch]">
+            {light && <span className="font-light">{light} </span>}
+            <span className="inline-block font-semibold">{bold}</span>
+          </h1>
+          <p className="text-base text-cinza-800">{info.kicker}, {readingMinutes(material.content)} min de leitura</p>
+        </div>
+      </header>
 
-      <div className="flex flex-wrap gap-x-14 gap-y-8 items-start">
-        <div className="prose-leitura flex-[999_1_480px] min-w-0 max-w-[66ch] text-[18px] md:text-[19px] leading-[1.75]">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>{material.content}</ReactMarkdown>
+      <div className="grid gap-14 items-start xl:grid-cols-[minmax(0,1fr)_312px] xl:gap-20">
+        <div className="prose-leitura min-w-0 max-w-[68ch] text-[18px] md:text-[19px] leading-[1.75]">
+          <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ h2: ({ children }) => <h2><span>{children}</span></h2> }}>
+            {material.content}
+          </ReactMarkdown>
         </div>
         {refs.length > 0 && (
-          <aside aria-label="Referências nas fontes" className="flex-[1_1_240px] flex flex-col gap-5">
-            {refs.map((r, i) => (
-              <div key={i} id={`r${i + 1}`} className="flex gap-3">
-                <span className="font-bold text-roxo-700 text-[15px]">{i + 1}</span>
-                <div className="flex flex-col gap-1">
-                  <span className="text-[15px] font-bold">{r.title}</span>
-                  {r.detail && <span className="text-sm text-cinza-800 leading-normal">{r.detail}</span>}
-                </div>
-              </div>
-            ))}
-          </aside>
+          <TaggedBox as="aside" tag="Referências" className="max-w-[68ch]">
+            <ol className="flex flex-col gap-6">
+              {refs.map((r, i) => (
+                <li key={i} id={`r${i + 1}`} className="flex gap-3">
+                  <span className="w-5 shrink-0 font-titulo font-semibold text-lg leading-6 text-roxo-700">{i + 1}</span>
+                  <div className="flex flex-col gap-1 min-w-0">
+                    <span className="text-base leading-6 font-bold">{r.title}</span>
+                    {r.detail && <span className="text-[15px] leading-[22px] text-cinza-800">{r.detail}</span>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </TaggedBox>
         )}
       </div>
 
-      <footer className="mt-14 pt-7 border-t border-cinza-200 flex flex-wrap gap-4 items-center justify-between">
-        <div className="flex flex-wrap gap-3">
+      <footer className="mt-14 pt-8 border-t border-cinza-300 flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
           <form action={toggleRead.bind(null, material.id)}>
-            <button type="submit" className={`btn ${read ? "btn-outline" : "btn-primary"}`}>
-              {read ? "Lido · desmarcar" : "Marcar como lido"}
+            <button type="submit" className={`btn w-full ${read ? "btn-outline" : "btn-primary"}`}>
+              {read ? "Lido (desmarcar)" : "Marcar como lido"}
             </button>
           </form>
-          {material.topic._count.questions > 0 && (
+          {questions > 0 && (
             <Link href={`/simulados/novo?tema=${material.topicId}`} className="btn btn-outline">
-              Praticar este tema · {material.topic._count.questions} questões
+              Praticar este tema ({plural(questions, "questão", "questões")})
             </Link>
           )}
         </div>
         {next && (
-          <Link href={`/materiais/${next.id}`} className="text-[15px] text-roxo-700 font-bold">
-            Próximo: {next.title}
+          <Link href={`/materiais/${next.id}`} className="group flex flex-col gap-0.5 no-underline md:text-right md:max-w-[320px]">
+            <span className="text-[15px] text-cinza-800">Próximo estudo</span>
+            <span className="font-titulo font-semibold text-xl leading-[26px] text-roxo-700 group-hover:underline">{parseMaterial(next.title, next.topic).short}</span>
           </Link>
         )}
       </footer>

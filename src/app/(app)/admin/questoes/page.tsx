@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { db } from "@/lib/db";
-import { PageHeader } from "@/components/ui";
+import { EmptyState, Notice, PageHeader } from "@/components/ui";
 import type { QuestionStatus } from "@prisma/client";
 
 const TABS: { status: QuestionStatus; label: string }[] = [
-  { status: "RASCUNHO", label: "Para revisar" },
+  { status: "RASCUNHO", label: "Rascunhos" },
   { status: "PUBLICADA", label: "Publicadas" },
   { status: "DESCARTADA", label: "Descartadas" },
 ];
@@ -33,38 +33,35 @@ export default async function AdminQuestoesPage({
       <PageHeader
         light="Banco de"
         bold="questões"
-        subtitle="Administração"
         action={
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-col gap-3 sm:flex-row">
             <Link href="/admin/questoes/nova" className="btn btn-outline">Escrever questão</Link>
-            <Link href="/admin/questoes/gerar" className="btn btn-primary">Gerar questões com IA</Link>
+            <Link href="/admin/questoes/gerar" className="btn btn-primary">Gerar com IA</Link>
           </div>
         }
       />
 
       {sp.geradas && (
-        <p role="status" className="card p-4 mb-6 border-azul-500 bg-azul-50 text-azul-900 font-bold">
-          {sp.geradas} questões geradas. Revise cada uma antes de publicar.
-        </p>
+        <Notice>{sp.geradas === "1" ? "1 questão gerada. Revise antes de publicar." : `${sp.geradas} questões geradas. Revise cada uma antes de publicar.`}</Notice>
       )}
 
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-cinza-200 mb-6">
-        <nav aria-label="Situação" className="flex gap-1">
+      <div className="flex flex-col gap-5 xl:flex-row xl:items-center xl:justify-between mb-8">
+        <nav aria-label="Situação" className="flex max-sm:flex-col">
           {TABS.map((t) => (
             <Link
               key={t.status}
               href={`?status=${t.status}${sp.tema ? `&tema=${sp.tema}` : ""}`}
               aria-current={t.status === status ? "page" : undefined}
-              className={`px-4 py-3 text-[15px] border-b-3 no-underline ${t.status === status ? "border-roxo-700 font-bold text-roxo-900" : "border-transparent text-cinza-800"}`}
+              className={`flex items-center min-h-[50px] px-5 text-[15px] no-underline border sm:[&+a]:-ml-px max-sm:[&+a]:-mt-px ${t.status === status ? "relative bg-cinza-800 border-cinza-800 font-bold text-white" : "border-cinza-300 text-cinza-900 hover:bg-papel"}`}
             >
-              {t.label} · {countOf(t.status)}
+              {t.label} ({countOf(t.status)})
             </Link>
           ))}
         </nav>
-        <form className="flex gap-2 pb-2">
+        <form className="flex gap-3">
           <input type="hidden" name="status" value={status} />
           <label htmlFor="tema" className="sr-only">Filtrar por tema</label>
-          <select id="tema" name="tema" defaultValue={sp.tema ?? ""} className="field w-auto">
+          <select id="tema" name="tema" defaultValue={sp.tema ?? ""} className="field min-w-0 xl:w-65">
             <option value="">Todos os temas</option>
             {disciplines.map((d) => (
               <optgroup key={d.id} label={d.name}>
@@ -77,14 +74,18 @@ export default async function AdminQuestoesPage({
       </div>
 
       {questions.length === 0 ? (
-        <p className="card p-6 text-cinza-800">Nenhuma questão aqui.</p>
+        <EmptyState text="Nenhuma questão aqui." />
       ) : (
-        <ul className="flex flex-col gap-2">
+        <ul className="border-t border-cinza-300">
           {questions.map((q) => (
-            <li key={q.id}>
-              <Link href={`/admin/questoes/${q.id}`} className="card px-5 py-4 flex flex-col gap-1 no-underline text-cinza-900 hover:border-roxo-500">
-                <span className="text-sm text-cinza-800">{q.topic.name} · {q.origin === "IA" ? "gerada pela IA" : "escrita à mão"}</span>
-                <span className="font-bold leading-snug">{q.statement}</span>
+            <li key={q.id} className="border-b border-cinza-200">
+              <Link href={`/admin/questoes/${q.id}`} className="group grid gap-x-8 gap-y-1 py-5 no-underline text-cinza-900 md:grid-cols-[1fr_130px_60px] md:items-center">
+                <span className="flex flex-col gap-1 min-w-0">
+                  <span className="text-[17px] leading-6 font-bold group-hover:text-roxo-700">{q.statement}</span>
+                  <span className="text-[15px] leading-[22px] text-cinza-800">{q.topic.name}</span>
+                </span>
+                <span className="text-[15px] text-cinza-800">{q.origin === "IA" ? "Gerada pela IA" : "Escrita à mão"}</span>
+                <span className="link text-[15px] md:text-right">{q.status === "RASCUNHO" ? "Revisar" : "Editar"}</span>
               </Link>
             </li>
           ))}

@@ -53,7 +53,14 @@ Usa o modelo `claude-opus-5-5` com saída estruturada (4 alternativas, uma corre
 
 ## Marca
 
-Cores e fonte (Lato) seguem o Manual da Marca da Igreja do Nazareno. O logotipo, o selo e o nome "Igreja do Nazareno" são marcas registradas e não são usados no app; antes de abrir para o público, peça permissão à Secretaria Geral.
+Cores, degradês e composição seguem o Manual da Marca da Igreja do Nazareno. Os textos usam Lato e os títulos usam Jost, no lugar da Brandon Grotesque, que é paga.
+
+O logotipo é marca registrada e **não vai para o repositório**. Para mostrá-lo na sua máquina, coloque estes arquivos em `public/marca/` (a pasta está no `.gitignore`):
+
+- `logo-1-branco.svg`: logo 1, em branco
+- `mapa-cinza.svg`: mapa pontilhado de fundo
+
+Sem eles o app funciona normalmente e mostra só o nome. Antes de abrir para o público, peça permissão de uso da marca à Secretaria Geral.
 
 ## Roadmap
 

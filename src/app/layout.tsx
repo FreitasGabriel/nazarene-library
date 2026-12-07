@@ -1,11 +1,18 @@
 import type { Metadata } from "next";
-import { Lato } from "next/font/google";
+import { Jost, Lato } from "next/font/google";
 import "./globals.css";
 
 const lato = Lato({
   subsets: ["latin"],
-  weight: ["300", "400", "700", "900"],
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
   variable: "--font-lato",
+});
+
+// Substitui a Brandon Grotesque do Manual da Marca, que é paga.
+const jost = Jost({
+  subsets: ["latin"],
+  variable: "--font-jost",
 });
 
 export const metadata: Metadata = {
@@ -15,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR" className={lato.variable}>
+    <html lang="pt-BR" className={`${lato.variable} ${jost.variable}`}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   );
