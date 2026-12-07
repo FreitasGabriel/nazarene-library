@@ -32,6 +32,17 @@ O seed cria seu usuário administrador, as disciplinas e temas iniciais (Artigos
 
 Se o banco já existe, importe só os materiais com `npm run content:import` (veja `content/README.md`).
 
+### Texto do Manual nas referências
+
+Nos materiais, cada referência ao Manual (`¶30.5`, `¶9–9.3`, `Artigo IX`) abre, ao clicar, o texto exato do parágrafo. Esse texto não fica no repositório (o Manual tem direitos autorais e o repositório é público): gere-o a partir do seu PDF do Manual 2023 em português.
+
+```bash
+brew install poppler   # fornece o pdftotext (uma vez só)
+npm run manual:extrair -- "/caminho/para/PT-BR-2023-manual.pdf"
+```
+
+Isso grava `data/manual-2023.json` (ignorado pelo git). Sem o arquivo, as referências aparecem como texto comum.
+
 ## Como usar
 
 **Como aluno**

@@ -174,3 +174,42 @@ body {
 .prose-leitura table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 0 0 1.75rem; font-size: 0.9em; line-height: 1.5; }
 .prose-leitura th, .prose-leitura td { text-align: left; vertical-align: top; padding: 0.75rem 1rem 0.75rem 0; border-bottom: 1px solid var(--color-cinza-200); }
 .prose-leitura th { font-weight: 700; border-bottom: 3px solid var(--color-cinza-800); }
+
+/* Referências ao Manual (¶30, Artigo IX): abrem o texto do parágrafo num painel. */
+.manual-ref {
+  display: inline;
+  padding: 0 0.1em;
+  margin: 0 -0.1em;
+  font: inherit;
+  color: var(--color-roxo-700);
+  font-weight: 700;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.manual-ref:hover { background: var(--color-roxo-50); text-decoration-style: solid; }
+
+.manual-dialog {
+  margin: auto;
+  width: min(640px, calc(100vw - 2rem));
+  max-height: min(80vh, 720px);
+  padding: 0;
+  border: 0;
+  border-top: 4px solid var(--color-roxo-700);
+  border-radius: 6px;
+  background: white;
+  box-shadow: 0 24px 60px rgb(51 41 64 / 0.28);
+  overflow: hidden;
+}
+.manual-dialog::backdrop { background: rgb(51 41 64 / 0.45); }
+/* No celular, abre como uma folha que sobe da parte de baixo da tela. */
+@media (max-width: 639px) {
+  .manual-dialog {
+    margin: auto 0 0;
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 85vh;
+    border-radius: 14px 14px 0 0;
+  }
+}
