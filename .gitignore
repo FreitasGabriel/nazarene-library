@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# logo e arte do Manual da Marca: marca registrada, ficam só na máquina local
+/public/marca/

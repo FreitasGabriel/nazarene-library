@@ -29,7 +29,7 @@ export default async function AdminQuestaoPage({ params }: { params: Promise<{ i
       />
       {question?.status === "DESCARTADA" && (
         <form action={deleteQuestion.bind(null, question.id)} className="mt-6">
-          <button type="submit" className="text-sm text-vermelho-700 underline cursor-pointer">Excluir definitivamente</button>
+          <button type="submit" className="link-perigo text-[15px]">Excluir definitivamente</button>
         </form>
       )}
     </>

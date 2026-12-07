@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
+import { plural } from "@/lib/titles";
 import { answerQuestion } from "../actions";
 
 const LETTERS = "ABCDEFGH";
@@ -39,11 +40,13 @@ export default async function ExamPage({
   const answered = exam.answers.filter((a) => a.alternativeId).length;
 
   return (
-    <div className="max-w-2xl mx-auto flex flex-col gap-6">
-      <header className="flex flex-col gap-3">
-        <div className="flex items-center justify-between">
-          <span className="text-[15px] font-bold">Questão {position + 1} de {exam.total}</span>
-          <span className="text-sm text-cinza-800">{answered} respondidas</span>
+    <div className="max-w-[760px] mx-auto flex flex-col gap-9">
+      <header className="flex flex-col gap-3.5">
+        <div className="flex items-baseline justify-between gap-4">
+          <h1 className="font-titulo uppercase tracking-[0.03em] text-2xl leading-[30px]">
+            <span className="font-light">Questão</span> <span className="font-semibold">{position + 1} de {exam.total}</span>
+          </h1>
+          <span className="text-[15px] text-cinza-800">{plural(answered, "respondida", "respondidas")}</span>
         </div>
         <div
           role="progressbar"
@@ -51,58 +54,46 @@ export default async function ExamPage({
           aria-valuemin={1}
           aria-valuemax={exam.total}
           aria-label="Progresso do simulado"
-          className="flex gap-1"
+          className={`flex ${exam.total > 20 ? "gap-px" : "gap-1"}`}
         >
           {exam.answers.map((a) => (
-            <div
-              key={a.order}
-              className={`h-1.5 flex-1 rounded ${
-                a.order === position ? "bg-roxo-700" : a.alternativeId ? "bg-roxo-300" : "bg-cinza-200"
-              }`}
-            />
+            <div key={a.order} className={`h-1.5 flex-1 ${a.order === position ? "bg-roxo-700" : a.alternativeId ? "bg-roxo-300" : "bg-cinza-200"}`} />
           ))}
         </div>
       </header>
 
-      <form action={answerQuestion.bind(null, exam.id, position)} className="flex flex-col gap-6">
-        <p className="text-sm text-cinza-800">
-          {question.topic.discipline.name} · {question.topic.name}
-        </p>
-        <fieldset className="flex flex-col gap-5">
-          <legend className="text-xl md:text-2xl font-bold leading-snug mb-5">{question.statement}</legend>
-          <div className="flex flex-col gap-2.5">
-            {question.alternatives.map((alt, i) => (
-              <label
-                key={alt.id}
-                className="group flex gap-4 items-start rounded-xl border-2 border-cinza-200 bg-white p-4 cursor-pointer has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-50 has-[:focus-visible]:outline has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-roxo-700"
-              >
-                <input
-                  type="radio"
-                  name="alternative"
-                  value={alt.id}
-                  defaultChecked={answer.alternativeId === alt.id}
-                  className="sr-only"
-                />
-                <span className="flex-none size-7 rounded-full grid place-items-center text-sm font-bold bg-cinza-100 group-has-[:checked]:bg-roxo-700 group-has-[:checked]:text-white">
-                  {LETTERS[i]}
-                </span>
-                <span className="text-base leading-normal">{alt.text}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+      <form key={position} action={answerQuestion.bind(null, exam.id, position)} className="flex flex-col gap-9">
+        <div>
+          <p className="text-[15px] leading-[22px] text-cinza-800 mb-2">{question.topic.discipline.name}, {question.topic.name}</p>
+          <fieldset>
+            <legend className="font-titulo font-medium text-[26px] leading-[35px] md:text-[32px] md:leading-[43px] mb-8">{question.statement}</legend>
+            <div className="flex flex-col gap-3">
+              {question.alternatives.map((alt, i) => (
+                <label
+                  key={alt.id}
+                  className="group flex items-center gap-5 min-h-16 border border-cinza-300 bg-white px-5 py-4 cursor-pointer hover:border-roxo-700 has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-700 has-[:checked]:text-white has-[:checked]:shadow-[inset_0_0_0_3px_white] has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-roxo-700"
+                >
+                  <input type="radio" name="alternative" value={alt.id} defaultChecked={answer.alternativeId === alt.id} className="sr-only" />
+                  <span className="w-6 shrink-0 font-titulo font-semibold text-xl leading-7 text-roxo-700 group-has-[:checked]:text-white">{LETTERS[i]}</span>
+                  <span className="text-[17px] leading-7">{alt.text}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        </div>
 
-        <div className="flex flex-wrap gap-3 pt-2 border-t border-cinza-200">
-          <button type="submit" name="intent" value="pause" className="btn text-roxo-700 px-2">Pausar e sair</button>
-          <div className="flex-1" />
-          {position > 0 && (
-            <button type="submit" name="intent" value="prev" className="btn btn-outline">Anterior</button>
-          )}
-          {isLast ? (
-            <button type="submit" name="intent" value="finish" className="btn btn-primary">Finalizar e ver nota</button>
-          ) : (
-            <button type="submit" name="intent" value="next" className="btn btn-primary">Próxima</button>
-          )}
+        <div className="flex flex-col-reverse gap-5 pt-7 border-t border-cinza-300 sm:flex-row sm:items-center sm:justify-between">
+          <button type="submit" name="intent" value="pause" className="link font-bold text-[15px] min-h-11">Pausar e sair</button>
+          <div className="flex gap-4 max-sm:*:flex-1">
+            {position > 0 && (
+              <button type="submit" name="intent" value="prev" className="btn btn-outline">Anterior</button>
+            )}
+            {isLast ? (
+              <button type="submit" name="intent" value="finish" className="btn btn-primary">Finalizar e ver nota</button>
+            ) : (
+              <button type="submit" name="intent" value="next" className="btn btn-primary">Próxima</button>
+            )}
+          </div>
         </div>
       </form>
     </div>
