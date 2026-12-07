@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XIII",
+  "questoes": [
+    {
+      "enunciado": "Qual é a causa originadora da expiação, segundo Wiley?",
+      "alternativas": [
+        "A ira do Pai, que precisava ser convencida a amar",
+        "A exigência de Satanás por um resgate",
+        "O amor de Deus: a cruz é o meio que o amor santo providenciou",
+        "O mérito humano acumulado"
+      ],
+      "correta": 2,
+      "comentario": "A expiação nasce do amor de Deus. A cruz não convence o Pai a amar; é o meio que o amor santo providenciou para reconciliar a humanidade."
+    },
+    {
+      "enunciado": "Qual teoria da expiação entende que a cruz mostra a seriedade da lei moral de Deus e permite que ele perdoe mantendo a ordem moral do universo?",
+      "alternativas": [
+        "Satisfação penal",
+        "Governamental",
+        "Influência moral",
+        "Satisfação da honra (Anselmo)"
+      ],
+      "correta": 1,
+      "comentario": "A teoria governamental enfatiza a ordem moral do universo. A satisfação penal vê Cristo sofrendo a pena exata dos pecadores; a de Anselmo fala de satisfação à honra de Deus; a de Abelardo enfatiza o amor que move o coração."
+    },
+    {
+      "enunciado": "Qual destes é um benefício incondicional da expiação, segundo o capítulo?",
+      "alternativas": [
+        "A regeneração",
+        "O perdão dos pecados pessoais",
+        "A salvação das crianças que morrem antes da idade da responsabilidade",
+        "A inteira santificação"
+      ],
+      "correta": 2,
+      "comentario": "Os benefícios incondicionais incluem a continuidade da raça, a restauração de todos à possibilidade de salvação (graça preveniente) e a salvação das crianças. Perdão, regeneração e santificação são condicionais: recebidos por arrependimento e fé."
+    },
+    {
+      "enunciado": "Por que a tradição arminiano-wesleyana tende a evitar certas formas da teoria da satisfação penal?",
+      "alternativas": [
+        "Porque dependem dos sacramentos",
+        "Porque levariam à expiação limitada ou a uma salvação automática",
+        "Porque ensinam que Cristo não sofreu",
+        "Porque negam a morte de Cristo"
+      ],
+      "correta": 1,
+      "comentario": "Se Cristo pagasse a pena exata de pessoas específicas, a expiação seria limitada a elas ou a salvação seria automática. Wiley valoriza elementos de várias teorias, mas evita essas consequências."
+    },
+    {
+      "enunciado": "O que significa dizer que a expiação de Cristo é vicária?",
+      "alternativas": [
+        "Que foi apenas um exemplo de coragem",
+        "Que só tem efeito para os vigários da Igreja",
+        "Que precisa ser repetida em cada geração",
+        "Que Cristo sofreu em nosso favor e em nosso lugar"
+      ],
+      "correta": 3,
+      "comentario": "Natureza vicária quer dizer que Cristo sofreu por nós e em nosso lugar, como o Cordeiro de Deus prefigurado nos sacrifícios e em Isaías 53."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XVIII",
+  "questoes": [
+    {
+      "enunciado": "Quais são os dois lados da inteira santificação, segundo Wiley?",
+      "alternativas": [
+        "Justificação e adoção",
+        "Batismo e Ceia",
+        "Arrependimento e penitência",
+        "Purificação do pecado e consagração positiva a Deus"
+      ],
+      "correta": 3,
+      "comentario": "O lado negativo é a purificação da depravação herdada (algo é removido); o lado positivo é a consagração e o enchimento do Espírito e do amor (algo é dado)."
+    },
+    {
+      "enunciado": "Qual destas afirmações sobre a perfeição cristã está correta?",
+      "alternativas": [
+        "É amor perfeito, um coração inteiramente voltado a amar a Deus e ao próximo",
+        "É ausência de erros e tentações",
+        "É um estado do qual não se pode cair",
+        "É perfeição absoluta, igual à de Deus"
+      ],
+      "correta": 0,
+      "comentario": "Wiley define a perfeição cristã como amor perfeito. Ela não é perfeição absoluta, angelical ou adâmica, não elimina erros, enfermidades ou tentações e não é um estado do qual não se pode cair."
+    },
+    {
+      "enunciado": "Qual é a relação entre pureza e maturidade na perfeição cristã?",
+      "alternativas": [
+        "A maturidade é instantânea e a pureza é gradual",
+        "São sinônimos",
+        "Não são a mesma coisa: um coração pode ser puro e ainda imaturo",
+        "A pureza só vem depois da maturidade completa"
+      ],
+      "correta": 2,
+      "comentario": "A pureza vem num instante; a maturidade vem com o crescimento na graça. É o mesmo ensino do Artigo X.1."
+    },
+    {
+      "enunciado": "Na inteira santificação, qual é o papel humano e qual é o papel divino?",
+      "alternativas": [
+        "Não há papel humano algum",
+        "O ser humano purifica-se e Deus aprova",
+        "Deus consagra e o ser humano purifica",
+        "O ser humano consagra-se e crê; Deus purifica e enche"
+      ],
+      "correta": 3,
+      "comentario": "A consagração e a fé precedem, mas é Deus quem santifica: ele purifica o coração e o enche com seu Espírito e com amor."
+    },
+    {
+      "enunciado": "Quando a perfeição cristã pode ser recebida, segundo o capítulo?",
+      "alternativas": [
+        "Nesta vida, pela fé, agora",
+        "Somente após a ressurreição",
+        "Somente após anos de ministério",
+        "Somente na hora da morte"
+      ],
+      "correta": 0,
+      "comentario": "A perfeição cristã é uma experiência atual, para esta vida, recebida pela fé, e não apenas na hora da morte."
+    }
+  ]
+}

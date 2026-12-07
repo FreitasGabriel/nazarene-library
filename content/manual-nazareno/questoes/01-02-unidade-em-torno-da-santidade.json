@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte I, Declaração Histórica",
+  "questoes": [
+    {
+      "enunciado": "Qual data é tida como o nascimento oficial da denominação unida?",
+      "alternativas": [
+        "13 de outubro de 1908, em Pilot Point (Texas)",
+        "Outubro de 1895, em Los Angeles",
+        "1919, na Quinta Assembleia Geral",
+        "1784, na organização da Igreja Metodista Episcopal"
+      ],
+      "correta": 0,
+      "comentario": "Na Segunda Assembleia Geral, em Pilot Point, em 13 de outubro de 1908, a união com a Igreja de Cristo de Santidade foi aprovada por unanimidade."
+    },
+    {
+      "enunciado": "Por que a palavra Pentecostal foi retirada do nome da igreja em 1919?",
+      "alternativas": [
+        "Porque a igreja deixou de crer no Espírito Santo",
+        "Porque a igreja se uniu aos metodistas",
+        "Por exigência do governo americano",
+        "Porque tinha ganhado novos significados ligados ao movimento de línguas"
+      ],
+      "correta": 3,
+      "comentario": "Para os fundadores, pentecostal era sinônimo de santidade. Como a palavra passou a ser associada ao movimento de línguas, a Quinta Assembleia Geral mudou o nome para Igreja do Nazareno."
+    },
+    {
+      "enunciado": "Que equilíbrio de governo foi desenhado na união de Chicago, em 1907?",
+      "alternativas": [
+        "Entre igrejas urbanas e rurais",
+        "Entre superintendência e direitos da congregação local",
+        "Entre bispos e papas",
+        "Entre Estado e Igreja"
+      ],
+      "correta": 1,
+      "comentario": "Em Chicago, a Associação de Igrejas Pentecostais e a Igreja do Nazareno criaram um governo que equilibra superintendência e direitos da igreja local. Bresee e Reynolds foram eleitos superintendentes gerais."
+    },
+    {
+      "enunciado": "Quem organizou a Igreja do Nazareno em Los Angeles, em 1895?",
+      "alternativas": [
+        "C. B. Jernigan e Mary Lee Cagle",
+        "George Sharpe e J. O. McClurkan",
+        "Phineas F. Bresee e Joseph P. Widney",
+        "John e Charles Wesley"
+      ],
+      "correta": 2,
+      "comentario": "Bresee e Widney, com cerca de 100 pessoas, organizaram a Igreja do Nazareno em Los Angeles, com a convicção de que cristãos santificados devem seguir Cristo e pregar aos pobres."
+    },
+    {
+      "enunciado": "Quem foi a primeira mulher ordenada na família nazarena, em 1892?",
+      "alternativas": [
+        "Mary Lee Cagle",
+        "Anna S. Hanscome",
+        "Nina G. Gunter",
+        "Phoebe Palmer"
+      ],
+      "correta": 1,
+      "comentario": "Anna S. Hanscome foi ordenada em 1892 na Nova Inglaterra. Nina G. Gunter seria, em 2005, a primeira mulher eleita superintendente geral."
+    }
+  ]
+}

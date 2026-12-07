@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. IV",
+  "questoes": [
+    {
+      "enunciado": "O que significa a palavra cânon aplicada à Bíblia?",
+      "alternativas": [
+        "Comentário autorizado das Escrituras",
+        "Régua ou medida: a lista dos livros reconhecidos como Escritura inspirada",
+        "Tradução oficial da Bíblia",
+        "Lei eclesiástica criada por um concílio"
+      ],
+      "correta": 1,
+      "comentario": "Cânon significa régua ou medida. Indica a lista dos livros reconhecidos como Escritura inspirada e, por isso, regra de fé e prática da Igreja."
+    },
+    {
+      "enunciado": "Qual foi o papel dos concílios na formação do cânon do Novo Testamento?",
+      "alternativas": [
+        "Escreveram novos livros para completar a Bíblia",
+        "Reconheceram oficialmente os livros que as igrejas já usavam",
+        "Criaram o cânon escolhendo livros por votação",
+        "Retiraram livros que as igrejas usavam"
+      ],
+      "correta": 1,
+      "comentario": "Os concílios não criaram o cânon: reconheceram oficialmente o que as igrejas já liam como Escritura. Desde o século II já existiam listas de livros reconhecidos."
+    },
+    {
+      "enunciado": "Em quais divisões a Bíblia hebraica organiza seus livros?",
+      "alternativas": [
+        "Evangelhos, Cartas e Apocalipse",
+        "História, Poesia e Sabedoria apenas",
+        "Pentateuco e Apócrifos",
+        "Lei, Profetas e Escritos"
+      ],
+      "correta": 3,
+      "comentario": "A Bíblia hebraica divide seus livros em Lei, Profetas e Escritos, divisão que o próprio Jesus menciona como Lei, Profetas e Salmos."
+    },
+    {
+      "enunciado": "Como o livro descreve a relação entre o Antigo e o Novo Testamentos?",
+      "alternativas": [
+        "O Novo Testamento anula o Antigo",
+        "Como dois livros sem relação",
+        "Como promessa e cumprimento: o Novo está oculto no Antigo, e o Antigo é revelado no Novo",
+        "O Antigo Testamento é superior ao Novo"
+      ],
+      "correta": 2,
+      "comentario": "Os dois Testamentos se relacionam como promessa e cumprimento. Juntos formam a única norma de fé."
+    },
+    {
+      "enunciado": "Qual é a posição protestante, apresentada no capítulo, sobre os livros apócrifos?",
+      "alternativas": [
+        "Não são aceitos como inspirados, embora tenham valor histórico",
+        "São inspirados apenas no Novo Testamento",
+        "São inspirados e têm a mesma autoridade dos demais",
+        "Devem ser destruídos"
+      ],
+      "correta": 0,
+      "comentario": "Os protestantes não aceitam os apócrifos como Escritura inspirada, mas reconhecem seu valor histórico. Por isso o Artigo IV fala em 66 livros."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 1",
+  "questoes": [
+    {
+      "enunciado": "Por onde Wesley começa a doutrina de Deus?",
+      "alternativas": [
+        "Pelas provas filosóficas da existência de Deus",
+        "Pela teoria do conhecimento",
+        "Pelo caráter de Deus revelado na Escritura, especialmente Deus é amor",
+        "Pela doutrina da predestinação"
+      ],
+      "correta": 2,
+      "comentario": "Wesley começa pelo caráter de Deus revelado na Bíblia. Deus é amor (1 Jo 4.8) dá o tom aos demais atributos, mas esse amor é sempre santo."
+    },
+    {
+      "enunciado": "Segundo a leitura de Wesley, o que aconteceria com um amor sem santidade?",
+      "alternativas": [
+        "Viraria um juiz distante",
+        "Seria o ideal da vida cristã",
+        "Tornaria a salvação impossível",
+        "Viraria indulgência: um Deus que tolera tudo"
+      ],
+      "correta": 3,
+      "comentario": "Amor sem santidade vira indulgência; santidade sem amor vira um juiz distante. No Deus de amor santo, o perdão vem com o poder de mudar."
+    },
+    {
+      "enunciado": "Como Wesley entendia a providência de Deus em relação à liberdade humana?",
+      "alternativas": [
+        "Deus governa como Governador sábio, respeitando a liberdade que restaurou pela graça, porque amor forçado não é amor",
+        "Deus não interfere no mundo",
+        "Deus é a causa de tudo o que acontece",
+        "A liberdade humana anula a providência"
+      ],
+      "correta": 0,
+      "comentario": "Wesley rejeitava a predestinação incondicional. Deus governa sem forçar ninguém a amá-lo."
+    },
+    {
+      "enunciado": "Como Wesley tratava a doutrina da Trindade?",
+      "alternativas": [
+        "Como central, admitindo que o como é mistério, mas enfatizando o que: o Pai cria e envia, o Filho redime, o Espírito aplica a salvação",
+        "Como doutrina que deveria ser explicada racionalmente em detalhe",
+        "Como doutrina rejeitada",
+        "Como especulação dispensável"
+      ],
+      "correta": 0,
+      "comentario": "Para Wesley a experiência cristã é trinitária: somos aceitos pelo Pai, por meio do Filho, no Espírito."
+    },
+    {
+      "enunciado": "Como Wesley definia a religião verdadeira?",
+      "alternativas": [
+        "Cumprimento exato dos rituais",
+        "Adesão intelectual às doutrinas",
+        "Experiências espirituais extraordinárias",
+        "Amor a Deus e ao próximo brotando de um coração purificado"
+      ],
+      "correta": 3,
+      "comentario": "Para Wesley a religião verdadeira é amor a Deus e ao próximo que brota de um coração purificado, reflexo do Deus de amor santo."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Assembleia Distrital (¶201–205)",
+  "questoes": [
+    {
+      "enunciado": "Num distrito com menos de 5.000 membros, quantos delegados leigos tem uma igreja com até 75 membros (¶201.1)?",
+      "alternativas": [
+        "3",
+        "5",
+        "2",
+        "1"
+      ],
+      "correta": 2,
+      "comentario": "Em distritos com menos de 5.000 membros, igrejas com até 75 membros têm 2 delegados; em distritos com 5.000 ou mais, têm 1. Cada 50 membros a mais acrescenta um delegado."
+    },
+    {
+      "enunciado": "Os membros associados contam para calcular a representação da igreja na Assembleia Distrital (¶205.24)?",
+      "alternativas": [
+        "Sim, se o pastor aprovar",
+        "Não",
+        "Sim, se tiverem mais de 15 anos",
+        "Sim, sempre"
+      ],
+      "correta": 1,
+      "comentario": "A representação é calculada pelos membros efetivos. Membros associados não contam."
+    },
+    {
+      "enunciado": "Em que prazo devem ser eleitos os delegados à Assembleia Geral (¶205.23)?",
+      "alternativas": [
+        "Nos 16 meses anteriores à Assembleia Geral (24 meses onde há dificuldade com vistos)",
+        "Uma semana antes",
+        "Na própria Assembleia Geral",
+        "Nos 4 anos anteriores"
+      ],
+      "correta": 0,
+      "comentario": "A eleição ocorre nos 16 meses anteriores (ou 24, onde há dificuldade com vistos). Distritos de Fase 3 enviam número igual de leigos e ministros."
+    },
+    {
+      "enunciado": "Quem pode ser eleito delegado leigo da igreja local à Assembleia Distrital?",
+      "alternativas": [
+        "Qualquer frequentador da igreja",
+        "Somente ministros locais",
+        "Membros ativos com 15 anos ou mais",
+        "Somente membros da Junta"
+      ],
+      "correta": 2,
+      "comentario": "Os delegados são eleitos por cédula na reunião anual e devem ser membros ativos com 15 anos ou mais (¶109.3; ¶115.13)."
+    },
+    {
+      "enunciado": "Qual destas decisões é tomada pela Assembleia Distrital (¶205)?",
+      "alternativas": [
+        "Eleger para a ordenação e conceder licenças ministeriais",
+        "Chamar o pastor de cada igreja local",
+        "Eleger os superintendentes gerais",
+        "Aprovar emendas ao Pacto de Conduta Cristã"
+      ],
+      "correta": 0,
+      "comentario": "A Assembleia Distrital recebe relatórios, concede licenças, elege para a ordenação, elege juntas e delegados à Assembleia Geral. Superintendentes gerais e emendas são da Assembleia Geral; a chamada do pastor é da igreja local."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte II, Pacto de Caráter Cristão (¶21–21.3)",
+  "questoes": [
+    {
+      "enunciado": "Quais são os três movimentos do Pacto de Caráter Cristão?",
+      "alternativas": [
+        "Fazer o que a Palavra ordena, evitar o mal de toda espécie e permanecer em comunhão com a igreja",
+        "Crer, batizar-se e dizimar",
+        "Estudar, ensinar e pregar",
+        "Orar, jejuar e evangelizar"
+      ],
+      "correta": 0,
+      "comentario": "O Pacto se organiza em ¶21.1 (fazer o que a Palavra ordena), ¶21.2 (evitar o mal) e ¶21.3 (permanecer em comunhão com a igreja)."
+    },
+    {
+      "enunciado": "Em que modelo histórico se inspiram os três movimentos do Pacto?",
+      "alternativas": [
+        "Nas Regras Gerais das sociedades metodistas de John Wesley",
+        "Nos Dez Mandamentos apenas",
+        "No Código de Direito Canônico",
+        "Na Confissão de Westminster"
+      ],
+      "correta": 0,
+      "comentario": "Fazer o bem, evitar o mal e permanecer em comunhão seguem de perto as Regras Gerais das sociedades metodistas de Wesley."
+    },
+    {
+      "enunciado": "Qual destes itens está entre as coisas a evitar no ¶21.2?",
+      "alternativas": [
+        "Brigas, vingança, fofoca e calúnia",
+        "Visitar doentes e presos",
+        "Participar da Ceia do Senhor",
+        "Contribuir com dízimos e ofertas"
+      ],
+      "correta": 0,
+      "comentario": "O ¶21.2 pede que se evitem brigas, vingança, fofoca e calúnia, entre outros. Dízimos, visitas e participação na Ceia são práticas positivas do ¶21.1."
+    },
+    {
+      "enunciado": "Como o Pacto de Caráter Cristão deve ser lido em relação à salvação?",
+      "alternativas": [
+        "Como lista de méritos que garantem a salvação",
+        "Como descrição de como a graça que salva e santifica se expressa na vida, e não como lista para conquistar a salvação",
+        "Como substituto dos Artigos de Fé",
+        "Como regras opcionais sem relação com a fé"
+      ],
+      "correta": 1,
+      "comentario": "O Pacto não é um meio de merecer a salvação. Ele descreve o fruto da graça na vida diária."
+    },
+    {
+      "enunciado": "Segundo o ¶21.3, como o membro deve se relacionar com a igreja?",
+      "alternativas": [
+        "Mantendo distância das atividades da igreja",
+        "Participando apenas de eventos especiais",
+        "Criticando publicamente os líderes",
+        "Vivendo em comunhão sincera, sem atacar suas doutrinas e costumes, e envolvendo-se em sua edificação e expansão"
+      ],
+      "correta": 3,
+      "comentario": "Permanecer em comunhão significa viver em comunhão sincera, sem atacar as doutrinas e costumes da igreja, e participar ativamente de sua edificação e expansão."
+    }
+  ]
+}

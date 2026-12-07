@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. IX",
+  "questoes": [
+    {
+      "enunciado": "Qual a diferença entre imagem natural e imagem moral de Deus, segundo Wiley?",
+      "alternativas": [
+        "São a mesma coisa com nomes diferentes",
+        "As duas foram totalmente perdidas e nunca são restauradas",
+        "A natural foi perdida e a moral permaneceu intacta",
+        "A natural (razão, liberdade, consciência) permanece danificada após a queda; a moral (retidão e santidade) foi perdida e é restaurada pela graça"
+      ],
+      "correta": 3,
+      "comentario": "A imagem natural inclui razão, liberdade, consciência moral e capacidade de amar; ela permanece, embora danificada. A imagem moral, a santidade original, foi perdida e é restaurada em Cristo."
+    },
+    {
+      "enunciado": "Qual teoria sobre a origem da alma ajuda, segundo o capítulo, a explicar a transmissão do pecado original?",
+      "alternativas": [
+        "Reencarnação",
+        "Traducianismo",
+        "Criacionismo",
+        "Preexistência"
+      ],
+      "correta": 1,
+      "comentario": "O traducianismo afirma que a alma é transmitida pelos pais junto com o corpo, o que ajuda a explicar a transmissão da depravação. A preexistência é rejeitada; o criacionismo diz que Deus cria cada alma diretamente."
+    },
+    {
+      "enunciado": "Qual era o fundamento da santidade original de Adão, segundo o capítulo?",
+      "alternativas": [
+        "Apenas uma possibilidade neutra de ser santo",
+        "O conhecimento perfeito de todas as coisas",
+        "Uma santidade ética já amadurecida pela prova",
+        "A presença do Espírito Santo"
+      ],
+      "correta": 3,
+      "comentario": "A santidade original não era só possibilidade nem já santidade ética amadurecida: era real e sustentada pela presença do Espírito. Isso prepara a ligação entre inteira santificação e plenitude do Espírito."
+    },
+    {
+      "enunciado": "O que a unidade da raça humana fundamenta, segundo o capítulo?",
+      "alternativas": [
+        "A superioridade de alguns povos",
+        "A separação entre raças",
+        "A ideia de várias criações independentes",
+        "A igualdade e a solidariedade de todos os povos"
+      ],
+      "correta": 3,
+      "comentario": "Todos os seres humanos descendem de uma origem comum. Isso fundamenta a igualdade e a solidariedade entre os povos."
+    },
+    {
+      "enunciado": "Qual visão sobre a constituição humana entende o ser humano como corpo, alma e espírito, três elementos distintos?",
+      "alternativas": [
+        "Monismo materialista",
+        "Tricotomia",
+        "Traducianismo",
+        "Dicotomia"
+      ],
+      "correta": 1,
+      "comentario": "A tricotomia distingue corpo, alma e espírito. A dicotomia vê duas partes: corpo material e alma/espírito imaterial. Traducianismo trata da origem da alma, não da sua composição."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, IV (Manual 2023, ¶4)",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Artigo IV, as Escrituras revelam sem erro a vontade de Deus a nosso respeito:",
+      "alternativas": [
+        "Somente quando interpretadas pela tradição da Igreja",
+        "Apenas nos ensinos de Jesus",
+        "Em tudo o que é necessário à salvação",
+        "Em todos os assuntos de ciência e história"
+      ],
+      "correta": 2,
+      "comentario": "O artigo foca o propósito da Bíblia: revelar sem erro a vontade de Deus em tudo o que é necessário à salvação. Essa formulação vem da tradição anglicana e metodista."
+    },
+    {
+      "enunciado": "Quantos livros compõem as Escrituras segundo o Artigo IV?",
+      "alternativas": [
+        "27",
+        "73",
+        "66",
+        "39"
+      ],
+      "correta": 2,
+      "comentario": "O artigo fala dos 66 livros do Antigo e do Novo Testamentos (39 + 27). Os livros deuterocanônicos (que levam a 73 na tradição católica) não fazem parte do cânon afirmado."
+    },
+    {
+      "enunciado": "Qual consequência o Artigo IV tira da suficiência das Escrituras?",
+      "alternativas": [
+        "Que a Igreja pode acrescentar doutrinas se houver consenso",
+        "Que o que não está nelas não pode ser imposto como artigo de fé",
+        "Que só se pode ler a Bíblia em suas línguas originais",
+        "Que a razão humana é dispensável"
+      ],
+      "correta": 1,
+      "comentario": "Como a Escritura é suficiente, nenhuma doutrina pode ser exigida como artigo de fé sem base bíblica. Credos e tradição ajudam a interpretá-la, mas não a substituem."
+    },
+    {
+      "enunciado": "O que significa a expressão inspiração plena no Artigo IV?",
+      "alternativas": [
+        "Que toda a Escritura é inspirada, não apenas partes dela",
+        "Que os autores escreveram em transe, sem usar suas capacidades",
+        "Que apenas as palavras de Jesus são inspiradas",
+        "Que a inspiração continua em novos livros"
+      ],
+      "correta": 0,
+      "comentario": "Inspiração plena quer dizer que toda a Escritura é inspirada por Deus, e não somente alguns trechos. Isso não anula a participação humana dos autores."
+    },
+    {
+      "enunciado": "Qual o papel dos credos, da tradição, da razão e da experiência em relação à Bíblia?",
+      "alternativas": [
+        "Não têm nenhum valor para a fé",
+        "Têm a mesma autoridade da Bíblia",
+        "Ajudam a interpretar a Bíblia, mas não a substituem",
+        "Devem corrigir a Bíblia quando houver conflito"
+      ],
+      "correta": 2,
+      "comentario": "A Bíblia é a norma suprema da fé e da vida. Credos, tradição, razão e experiência são auxílios na interpretação, mas estão subordinados a ela."
+    }
+  ]
+}

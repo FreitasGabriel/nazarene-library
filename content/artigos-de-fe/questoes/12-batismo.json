@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, XII (Manual 2023, ¶12)",
+  "questoes": [
+    {
+      "enunciado": "Quais formas de batismo a Igreja do Nazareno aceita, segundo o Artigo XII?",
+      "alternativas": [
+        "Somente aspersão",
+        "Somente imersão",
+        "Somente efusão",
+        "Aspersão, efusão ou imersão"
+      ],
+      "correta": 3,
+      "comentario": "O artigo permite o batismo por aspersão, efusão ou imersão. Essa flexibilidade reflete a herança metodista da denominação."
+    },
+    {
+      "enunciado": "O que o batismo significa, segundo o Artigo XII?",
+      "alternativas": [
+        "A inteira santificação do batizado",
+        "A remoção automática do pecado original",
+        "Apenas um compromisso com a igreja local",
+        "A aceitação dos benefícios da expiação e a inclusão no Corpo de Cristo"
+      ],
+      "correta": 3,
+      "comentario": "O batismo significa a aceitação dos benefícios da expiação e a inclusão no Corpo de Cristo. É meio de graça que proclama a fé em Jesus como Salvador."
+    },
+    {
+      "enunciado": "Como o Artigo XII trata o batismo de crianças pequenas?",
+      "alternativas": [
+        "Só é permitido se os dois pais forem membros",
+        "Podem ser batizadas a pedido dos pais ou responsáveis, e a igreja garante seu ensino cristão",
+        "É obrigatório para que sejam salvas",
+        "É proibido"
+      ],
+      "correta": 1,
+      "comentario": "Crianças pequenas e os moralmente inocentes podem ser batizados a pedido dos pais ou responsáveis, como participantes da nova aliança. A igreja assume o compromisso de seu ensino cristão."
+    },
+    {
+      "enunciado": "Qual alternativa descreve melhor a visão nazarena do batismo?",
+      "alternativas": [
+        "É um mero símbolo sem nenhuma graça",
+        "É um sacramento e meio de graça, que não salva automaticamente nem é mero símbolo",
+        "É o ato que salva por si mesmo",
+        "É opcional e sem relação com Cristo"
+      ],
+      "correta": 1,
+      "comentario": "O batismo foi ordenado por Cristo e é sacramento e meio de graça. Não salva automaticamente, mas também não é apenas um símbolo."
+    },
+    {
+      "enunciado": "A quem o batismo é administrado, segundo o Artigo XII, como sinal de propósito de obediência?",
+      "alternativas": [
+        "A qualquer pessoa, mesmo sem fé",
+        "Aos crentes",
+        "Somente a ministros ordenados",
+        "Somente a adultos acima de 18 anos"
+      ],
+      "correta": 1,
+      "comentario": "O batismo é administrado aos crentes como sinal de seu propósito de obediência em santidade e justiça. Crianças pequenas também podem ser batizadas a pedido dos responsáveis."
+    }
+  ]
+}

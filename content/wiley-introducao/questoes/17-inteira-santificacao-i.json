@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XVII",
+  "questoes": [
+    {
+      "enunciado": "Como as visões calvinistas entendem a santificação, segundo o capítulo?",
+      "alternativas": [
+        "Reservada a poucos por meio dos sacramentos",
+        "Instantânea e completa na conversão",
+        "Sempre gradual e nunca completa nesta vida",
+        "Recebida pela fé como segunda obra da graça"
+      ],
+      "correta": 2,
+      "comentario": "A visão calvinista vê a santificação como sempre gradual e nunca completa nesta vida. Wesley ensina que Deus pode purificar o coração e enchê-lo de amor nesta vida, pela fé."
+    },
+    {
+      "enunciado": "Qual argumento bíblico para a inteira santificação Wiley tira dos tempos verbais gregos?",
+      "alternativas": [
+        "O grego não tem palavra para santidade",
+        "Os verbos estão sempre no futuro, indicando que a santificação só vem após a morte",
+        "Os textos usam o imperfeito, que indica processo sem fim",
+        "Muitos textos usam o aoristo, que indica ação completa, apontando para um ato definido de Deus"
+      ],
+      "correta": 3,
+      "comentario": "Wiley observa que muitos textos sobre santificação usam o aoristo grego, que indica uma ação completa. Isso aponta para um ato definido de Deus."
+    },
+    {
+      "enunciado": "Qual é o papel de cada pessoa da Trindade na inteira santificação, segundo o capítulo?",
+      "alternativas": [
+        "Só o Espírito participa",
+        "O Pai planeja, o Filho provê pelo seu sangue e o Espírito realiza",
+        "O Filho planeja e o Pai realiza",
+        "Cada pessoa santifica uma parte do ser humano"
+      ],
+      "correta": 1,
+      "comentario": "O Pai planeja, o Filho provê pelo seu sangue e o Espírito realiza. A Palavra e a fé são os meios."
+    },
+    {
+      "enunciado": "Como a santificação gradual e a instantânea se relacionam, segundo Wiley?",
+      "alternativas": [
+        "Há crescimento antes e depois, mas a purificação em si é um ato de Deus",
+        "Uma exclui a outra",
+        "Só existe a instantânea, sem crescimento posterior",
+        "Só existe a santificação gradual"
+      ],
+      "correta": 0,
+      "comentario": "O processo prepara e o crescimento continua, mas a purificação do coração é um ato instantâneo de Deus. Por isso as duas não se contradizem."
+    },
+    {
+      "enunciado": "Qual a diferença entre justificação e inteira santificação quanto ao pecado?",
+      "alternativas": [
+        "A justificação trata da corrupção; a santificação, da culpa",
+        "Não há diferença",
+        "A justificação trata da culpa dos pecados cometidos; a inteira santificação, da corrupção interior",
+        "As duas tratam apenas dos pecados futuros"
+      ],
+      "correta": 2,
+      "comentario": "A justificação resolve a culpa dos pecados cometidos; a inteira santificação purifica a corrupção interior (o pecado original) que ainda permanece no regenerado."
+    }
+  ]
+}

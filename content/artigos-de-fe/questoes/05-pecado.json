@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, V (Manual 2023, ¶5–5.3)",
+  "questoes": [
+    {
+      "enunciado": "Como o Artigo V define o pecado pessoal?",
+      "alternativas": [
+        "A violação voluntária de uma lei conhecida de Deus por uma pessoa moralmente responsável",
+        "Qualquer imperfeição ou erro humano",
+        "Toda limitação física ou mental",
+        "A corrupção herdada de Adão"
+      ],
+      "correta": 0,
+      "comentario": "Pecado pessoal é a violação voluntária de uma lei conhecida de Deus por alguém moralmente responsável. A corrupção herdada é o pecado original; limitações e erros involuntários são efeitos da queda, não pecado nesse sentido."
+    },
+    {
+      "enunciado": "Segundo o Artigo V, até quando o pecado original continua no regenerado?",
+      "alternativas": [
+        "Até que o coração seja inteiramente purificado pelo batismo com o Espírito Santo",
+        "Ele não continua: desaparece na regeneração",
+        "Até o batismo nas águas",
+        "Até a morte física, sem exceção"
+      ],
+      "correta": 0,
+      "comentario": "O artigo ensina que a depravação continua na vida do regenerado até que o coração seja inteiramente purificado pelo batismo com o Espírito Santo. Essa é a base da doutrina da inteira santificação."
+    },
+    {
+      "enunciado": "Quando alguém se torna culpado pelo pecado original, segundo o Artigo V?",
+      "alternativas": [
+        "Ao negligenciar ou rejeitar o remédio que Deus providenciou",
+        "Somente no juízo final",
+        "Desde o nascimento, sempre",
+        "Nunca, porque o pecado original não existe"
+      ],
+      "correta": 0,
+      "comentario": "O pecado original é uma propensão herdada pela qual ninguém é culpado até negligenciar ou rejeitar o remédio que Deus providenciou. Isso se liga à doutrina da expiação para as crianças."
+    },
+    {
+      "enunciado": "Como o Artigo V trata limitações involuntárias, enfermidades, erros e falhas?",
+      "alternativas": [
+        "Como pecados que exigem arrependimento",
+        "Como coisas eliminadas na inteira santificação",
+        "Como efeitos da queda, que não devem ser confundidos com pecado pessoal",
+        "Como sinais de falta de fé"
+      ],
+      "correta": 2,
+      "comentario": "Essas limitações são efeitos da queda e permanecem até a glorificação. Elas não são pecado pessoal, porque não são violação voluntária de uma lei conhecida."
+    },
+    {
+      "enunciado": "Em sua essência, como o Artigo V descreve o pecado pessoal?",
+      "alternativas": [
+        "Como falta de conhecimento",
+        "Como quebra de normas da igreja local",
+        "Como fraqueza do corpo",
+        "Como violação da lei do amor; em relação a Cristo, como incredulidade"
+      ],
+      "correta": 3,
+      "comentario": "O artigo diz que, em essência, o pecado pessoal é violação da lei do amor e, em relação a Cristo, é incredulidade. Também chama de pecados do espírito as atitudes contrárias ao espírito de Cristo."
+    }
+  ]
+}

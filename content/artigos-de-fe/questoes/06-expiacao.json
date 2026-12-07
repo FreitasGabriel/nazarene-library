@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, VI (Manual 2023, ¶6)",
+  "questoes": [
+    {
+      "enunciado": "Para quem a expiação de Cristo é suficiente, segundo o Artigo VI?",
+      "alternativas": [
+        "Somente para os batizados",
+        "Apenas para Israel",
+        "Somente para os eleitos",
+        "Para cada pessoa da raça humana"
+      ],
+      "correta": 3,
+      "comentario": "O artigo ensina uma expiação universal: ela é suficiente para cada pessoa da raça humana. Cristo morreu por todos, e não apenas por um grupo de eleitos."
+    },
+    {
+      "enunciado": "Como a expiação se aplica às crianças na idade da inocência?",
+      "alternativas": [
+        "É eficaz por graça para elas",
+        "Só se aplica se os pais forem crentes",
+        "Não se aplica até que sejam batizadas",
+        "Depende de uma decisão que tomarão na vida adulta"
+      ],
+      "correta": 0,
+      "comentario": "O artigo afirma que a expiação é eficaz por graça para as crianças na idade da inocência e para os que não podem assumir responsabilidade moral."
+    },
+    {
+      "enunciado": "Para as pessoas moralmente responsáveis, quando a expiação se torna eficaz?",
+      "alternativas": [
+        "Quando se arrependem e creem",
+        "Quando completam boas obras suficientes",
+        "Automaticamente, para todos",
+        "Quando entram para a membresia da igreja"
+      ],
+      "correta": 0,
+      "comentario": "O artigo une o alcance universal da cruz à responsabilidade humana: para os moralmente responsáveis, a expiação só é eficaz quando se arrependem e creem."
+    },
+    {
+      "enunciado": "Segundo o Artigo VI, a expiação de Cristo é:",
+      "alternativas": [
+        "Um exemplo moral sem efeito objetivo",
+        "Complementada pelos méritos dos santos",
+        "Uma das várias bases possíveis da salvação",
+        "A única base da salvação"
+      ],
+      "correta": 3,
+      "comentario": "A expiação é a única base da salvação. Não há salvação por outro caminho nem por mérito próprio."
+    },
+    {
+      "enunciado": "Por quais meios Cristo fez a expiação, segundo o Artigo VI?",
+      "alternativas": [
+        "Pela vida exemplar, sem relação com a morte",
+        "Somente pela ressurreição",
+        "Somente por seu ensino",
+        "Por seus sofrimentos, pelo derramamento do seu sangue e pela morte na cruz"
+      ],
+      "correta": 3,
+      "comentario": "O artigo diz que Cristo, por seus sofrimentos, pelo derramamento do seu sangue e pela morte na cruz, fez expiação completa por todo o pecado humano."
+    }
+  ]
+}

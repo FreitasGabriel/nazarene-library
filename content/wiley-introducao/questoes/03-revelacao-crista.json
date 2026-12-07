@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. III",
+  "questoes": [
+    {
+      "enunciado": "Qual é a limitação da revelação geral, segundo Wiley?",
+      "alternativas": [
+        "É suficiente para a salvação de quem a segue",
+        "É falsa e enganosa",
+        "Só alcança os povos que já conhecem a Bíblia",
+        "É real, mas insuficiente para salvar: deixa o ser humano sem desculpa, mas não mostra o caminho da redenção"
+      ],
+      "correta": 3,
+      "comentario": "Deus se revela na natureza, na consciência e na história. Essa revelação geral é verdadeira, mas não revela o caminho da redenção, que vem pela revelação especial em Cristo."
+    },
+    {
+      "enunciado": "Qual teoria da inspiração o livro adota?",
+      "alternativas": [
+        "Inspiração apenas dos conceitos, sem relação com o texto",
+        "Mecânica ou ditado",
+        "Dinâmica: Deus agiu sobre homens santos usando suas faculdades, estilo e contexto",
+        "Intuição ou iluminação"
+      ],
+      "correta": 2,
+      "comentario": "A teoria mecânica ignora a personalidade dos autores, e a da iluminação reduz a autoridade da Bíblia. A dinâmica une a ação de Deus e a participação real dos escritores."
+    },
+    {
+      "enunciado": "Qual distinção Wiley faz entre revelação e inspiração?",
+      "alternativas": [
+        "Na revelação Deus comunica a verdade; na inspiração garante o registro fiel dela",
+        "São sinônimos",
+        "A inspiração vem antes da revelação",
+        "A revelação é humana e a inspiração é divina"
+      ],
+      "correta": 0,
+      "comentario": "Revelação é a comunicação da verdade por Deus; inspiração é a ação do Espírito que garante que o registro dessa verdade seja fiel e seja Palavra de Deus."
+    },
+    {
+      "enunciado": "Qual destas NÃO está entre as credenciais da revelação especial apresentadas no capítulo?",
+      "alternativas": [
+        "O testemunho do Espírito Santo",
+        "A profecia cumprida",
+        "O consenso dos filósofos",
+        "Os milagres"
+      ],
+      "correta": 2,
+      "comentario": "As quatro credenciais são os milagres, a profecia cumprida, a personalidade única de Cristo e o testemunho do Espírito Santo."
+    },
+    {
+      "enunciado": "Qual crítica o livro faz à teoria mecânica (ou do ditado) da inspiração?",
+      "alternativas": [
+        "Diminui a autoridade da Bíblia ao torná-la comum",
+        "Torna a Bíblia dependente da Igreja",
+        "Ignora a personalidade e o estilo de cada escritor",
+        "Nega que Deus tenha agido na Escritura"
+      ],
+      "correta": 2,
+      "comentario": "A teoria mecânica trata os autores como instrumentos passivos e ignora sua personalidade e estilo. Já a teoria da iluminação é criticada por diminuir a autoridade da Bíblia."
+    }
+  ]
+}

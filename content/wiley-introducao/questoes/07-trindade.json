@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. VII",
+  "questoes": [
+    {
+      "enunciado": "O que o sabelianismo (modalismo) ensina sobre a Trindade?",
+      "alternativas": [
+        "Que existem três deuses",
+        "Que o Espírito Santo é uma força impessoal criada",
+        "Que Pai, Filho e Espírito seriam apenas modos ou máscaras de uma única pessoa",
+        "Que o Filho seria a mais elevada das criaturas"
+      ],
+      "correta": 2,
+      "comentario": "O sabelianismo nega a distinção real entre as pessoas. O arianismo, por sua vez, nega a divindade plena do Filho ao torná-lo criatura."
+    },
+    {
+      "enunciado": "Qual heresia ensinava que o Filho é a primeira e mais elevada criatura, mas não o Deus eterno?",
+      "alternativas": [
+        "Docetismo",
+        "Pelagianismo",
+        "Arianismo",
+        "Sabelianismo"
+      ],
+      "correta": 2,
+      "comentario": "O arianismo nega a divindade plena de Cristo. O sabelianismo nega a distinção das pessoas, e o docetismo nega a humanidade real de Jesus."
+    },
+    {
+      "enunciado": "Qual destas NÃO está entre as evidências da divindade de Cristo reunidas por Wiley?",
+      "alternativas": [
+        "Recebe adoração, devida somente a Deus",
+        "Ter sido escolhido Filho no batismo por mérito próprio",
+        "Realiza obras divinas como perdoar pecados e julgar",
+        "Preexistência"
+      ],
+      "correta": 1,
+      "comentario": "Wiley cita preexistência, nomes e títulos divinos, atributos divinos, obras divinas e o fato de receber adoração. A ideia de que Jesus foi adotado como Filho é a heresia adocionista."
+    },
+    {
+      "enunciado": "Como sabemos que o Espírito Santo é uma pessoa e não uma força impessoal, segundo o capítulo?",
+      "alternativas": [
+        "Porque age apenas por meio dos sacramentos",
+        "Porque é chamado de vento",
+        "Porque aparece em forma de pomba",
+        "A Bíblia usa nomes e pronomes pessoais para ele, e ele ensina, guia, intercede e pode ser entristecido"
+      ],
+      "correta": 3,
+      "comentario": "O Espírito recebe nomes e pronomes pessoais, realiza atos pessoais e recebe tratamento pessoal ao lado do Pai e do Filho. Também recebe nomes, atributos e obras divinos."
+    },
+    {
+      "enunciado": "Como a formulação ortodoxa (evangélica) da Trindade é resumida no capítulo?",
+      "alternativas": [
+        "Um Deus que se divide em três partes iguais",
+        "Três substâncias e uma pessoa",
+        "Três deuses em perfeita harmonia",
+        "Uma só substância ou essência e três pessoas distintas, cada uma plenamente Deus"
+      ],
+      "correta": 3,
+      "comentario": "As pessoas não são três deuses nem três partes de Deus: cada uma é plenamente Deus, e as três vivem em comunhão eterna de amor."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, VII (Manual 2023, ¶7)",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Artigo VII, a quem a graça de Deus em Cristo é dada?",
+      "alternativas": [
+        "Livremente a todas as pessoas",
+        "Somente a quem já busca a Deus",
+        "Somente aos eleitos",
+        "Somente aos membros da Igreja"
+      ],
+      "correta": 0,
+      "comentario": "A graça de Deus em Cristo é dada livremente a todas as pessoas. Ela capacita todos os que querem a se arrepender, crer e praticar boas obras agradáveis a Deus."
+    },
+    {
+      "enunciado": "Quais duas verdades o Artigo VII mantém juntas?",
+      "alternativas": [
+        "Incapacidade natural do ser humano caído e responsabilidade real diante da graça",
+        "Predestinação incondicional e perseverança garantida",
+        "Liberdade natural plena e ausência de pecado original",
+        "Salvação pelas obras e salvação pela fé"
+      ],
+      "correta": 0,
+      "comentario": "Sem a graça ninguém consegue buscar a Deus (incapacidade natural); com a graça todos podem responder (responsabilidade real). A graça preveniente é a ponte entre as duas verdades."
+    },
+    {
+      "enunciado": "Por que o ser humano caído não pode voltar-se para Deus por suas próprias forças?",
+      "alternativas": [
+        "Porque nunca teve capacidade de escolha",
+        "Porque Deus decidiu não salvar alguns",
+        "Porque falta a ele conhecimento suficiente",
+        "Porque, pela queda, tornou-se depravado"
+      ],
+      "correta": 3,
+      "comentario": "O artigo afirma que o ser humano foi criado com capacidade de escolha, mas pela queda tornou-se depravado e não pode, por si mesmo, voltar-se para Deus. Só a graça devolve essa capacidade."
+    },
+    {
+      "enunciado": "O que significa dizer que a graça preveniente vem antes?",
+      "alternativas": [
+        "Que vem antes do nascimento e define o destino de cada um",
+        "Que precede qualquer decisão humana e devolve a liberdade de responder a Deus, sem forçar ninguém",
+        "Que vem antes do batismo e é concedida por ele",
+        "Que vem antes da justificação e a torna dispensável"
+      ],
+      "correta": 1,
+      "comentario": "A graça preveniente age antes de qualquer resposta humana e restaura a capacidade de dizer sim a Deus. Ela não é irresistível: a pessoa continua livre para responder."
+    },
+    {
+      "enunciado": "Qual expressão resume a esperança que a graça preveniente dá à pregação wesleyana?",
+      "alternativas": [
+        "Pessimismo da natureza",
+        "Graça irresistível",
+        "Otimismo da graça",
+        "Eleição incondicional"
+      ],
+      "correta": 2,
+      "comentario": "O otimismo da graça wesleyano afirma que ninguém está além do alcance de Deus. Por isso o Evangelho pode ser pregado a todos com esperança."
+    }
+  ]
+}

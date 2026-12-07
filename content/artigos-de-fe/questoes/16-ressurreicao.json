@@ -1,0 +1,61 @@
+{
+  "fonte": "Artigos de Fé, XVI (Manual 2023, ¶16–16.2)",
+  "questoes": [
+    {
+      "enunciado": "Quem será ressuscitado, segundo o Artigo XVI?",
+      "alternativas": [
+        "Somente os justos",
+        "Os justos e os injustos",
+        "Somente os que morreram antes de Cristo",
+        "Ninguém; a vida eterna é só espiritual"
+      ],
+      "correta": 1,
+      "comentario": "Os corpos dos justos e dos injustos serão ressuscitados e unidos aos seus espíritos: os que fizeram o bem, para a vida; os que fizeram o mal, para a condenação."
+    },
+    {
+      "enunciado": "Segundo o Artigo XVI, cada pessoa será julgada:",
+      "alternativas": [
+        "Segundo o número de vezes que foi à igreja",
+        "Apenas pelas intenções, sem considerar as obras",
+        "Segundo a denominação a que pertenceu",
+        "Segundo suas obras nesta vida"
+      ],
+      "correta": 3,
+      "comentario": "Cada pessoa comparecerá diante de Deus para ser julgada segundo suas obras nesta vida. As obras revelam a fé verdadeira."
+    },
+    {
+      "enunciado": "Como o juízo segundo as obras se harmoniza com a salvação pela graça?",
+      "alternativas": [
+        "As obras revelam a fé verdadeira, sem serem a causa da salvação",
+        "A graça só vale para quem não tem obras",
+        "As obras pagam parte da salvação",
+        "Não se harmonizam; uma doutrina anula a outra"
+      ],
+      "correta": 0,
+      "comentario": "A salvação é pela graça, mediante a fé, e as obras são o fruto e a evidência dessa fé. Por isso o juízo segundo as obras não contradiz a graça."
+    },
+    {
+      "enunciado": "A quem a vida gloriosa e eterna está garantida, segundo o ¶16.2?",
+      "alternativas": [
+        "Aos que nunca foram tentados",
+        "Aos que creem em Cristo e o seguem com obediência",
+        "Aos que nasceram em lares cristãos",
+        "A todos, sem exceção"
+      ],
+      "correta": 1,
+      "comentario": "A vida eterna está garantida aos que creem em Cristo e o seguem com obediência. A ênfase em seguir ecoa o Artigo VIII sobre a possibilidade de cair da graça."
+    },
+    {
+      "enunciado": "Qual implicação prática a ressurreição do corpo tem para a vida cristã?",
+      "alternativas": [
+        "Mostra que o corpo é irrelevante para a fé",
+        "Indica que o cuidado com o corpo é pecado",
+        "Ensina que só a alma será salva",
+        "Confirma que o corpo importa para Deus"
+      ],
+      "correta": 3,
+      "comentario": "Se o corpo será ressuscitado, ele importa para Deus. O estudo liga isso ao Pacto de Conduta Cristã (¶31), que trata do cuidado com o corpo.",
+      "fonte": "Artigos de Fé, XVI; Manual 2023, ¶31"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte II, Artigos de Organização e Governo (¶22–27)",
+  "questoes": [
+    {
+      "enunciado": "Que tipo de governo a Igreja do Nazareno adota (¶22)?",
+      "alternativas": [
+        "Congregacional, com igrejas totalmente independentes",
+        "Presbiteriano, com presbitérios regionais soberanos",
+        "Representativo, nem puramente episcopal nem totalmente congregacional",
+        "Episcopal, com decisões só dos bispos"
+      ],
+      "correta": 2,
+      "comentario": "O governo é representativo: leigos e ministros têm igual autoridade nos órgãos deliberativos, há superintendência e a igreja local mantém direitos próprios."
+    },
+    {
+      "enunciado": "Como é formada a Assembleia Geral (¶25)?",
+      "alternativas": [
+        "Por delegados ministeriais e leigos em número igual, eleitos pelas assembleias distritais, além de membros ex officio",
+        "Apenas pelos superintendentes distritais",
+        "Por todos os membros da igreja",
+        "Apenas por ministros ordenados"
+      ],
+      "correta": 0,
+      "comentario": "A Assembleia Geral reúne delegados ministeriais e leigos em número igual, presidida pelos superintendentes gerais. É a autoridade máxima em doutrina, legislação e eleições e se reúne a cada quatro anos."
+    },
+    {
+      "enunciado": "O que é necessário para emendar a Constituição (¶26–27)?",
+      "alternativas": [
+        "Voto da maioria das igrejas locais",
+        "Dois terços da Assembleia Geral e ratificação por dois terços das assembleias distritais",
+        "Decisão unânime da Junta Geral",
+        "Maioria simples da Assembleia Geral"
+      ],
+      "correta": 1,
+      "comentario": "Mudanças constitucionais exigem dois terços da Assembleia Geral e ratificação por dois terços das assembleias distritais. Isso protege a estabilidade das doutrinas e do governo."
+    },
+    {
+      "enunciado": "Segundo o ¶22, qual é o limite da superintendência em relação a uma igreja organizada?",
+      "alternativas": [
+        "Pode nomear o pastor sem consulta à igreja",
+        "Não interfere na ação independente da igreja organizada, que escolhe pastor, elege delegados e administra suas finanças",
+        "Controla diretamente as finanças locais",
+        "Pode dissolver a Junta a qualquer momento"
+      ],
+      "correta": 1,
+      "comentario": "A superintendência encoraja, administra e ajuda, mas não interfere na ação independente de uma igreja organizada, que escolhe seu pastor dentro das normas, elege delegados e cuida de suas finanças."
+    },
+    {
+      "enunciado": "Com que frequência a Assembleia Geral se reúne?",
+      "alternativas": [
+        "A cada dois anos",
+        "A cada quatro anos",
+        "Todo ano",
+        "A cada dez anos"
+      ],
+      "correta": 1,
+      "comentario": "A Assembleia Geral se reúne a cada quatro anos. Entre as assembleias, servem a Junta de Superintendentes Gerais e a Junta Geral."
+    }
+  ]
+}

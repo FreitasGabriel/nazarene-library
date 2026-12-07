@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, I (Manual 2023, ¶1)",
+  "questoes": [
+    {
+      "enunciado": "Segundo o Artigo I, qual característica é destacada como marca de toda a natureza, dos atributos e dos propósitos de Deus?",
+      "alternativas": [
+        "A imutabilidade",
+        "A soberania sobre as nações",
+        "A santidade",
+        "A onipresença"
+      ],
+      "correta": 2,
+      "comentario": "O Artigo I afirma que Deus é santo em sua natureza, em seus atributos e em seus propósitos. Essa ênfase prepara a doutrina da santificação: o Deus santo chama e torna santo o seu povo."
+    },
+    {
+      "enunciado": "Como o Artigo I descreve o Deus que é trino em seu ser?",
+      "alternativas": [
+        "Como causa primeira e motor imóvel",
+        "Como poder impessoal que sustenta o mundo",
+        "Como amor santo e luz",
+        "Como juiz justo e legislador"
+      ],
+      "correta": 2,
+      "comentario": "O artigo apresenta Deus como amor santo e luz, revelado como Pai, Filho e Espírito Santo. Em Deus amor e santidade não competem: seu amor é puro e sua santidade é amorosa."
+    },
+    {
+      "enunciado": "Qual alternativa expressa corretamente a doutrina da Trindade afirmada no Artigo I?",
+      "alternativas": [
+        "Um só Deus que se manifesta em três modos sucessivos, sendo uma única pessoa",
+        "Um só Deus em três pessoas: Pai, Filho e Espírito Santo",
+        "Três deuses unidos pelo mesmo propósito",
+        "Um Deus supremo, o Pai, com dois seres divinos subordinados"
+      ],
+      "correta": 1,
+      "comentario": "A fé trinitária confessa um só Deus em três pessoas. Ela rejeita tanto o triteísmo (três deuses) quanto o modalismo (uma pessoa em três modos) e o subordinacionismo."
+    },
+    {
+      "enunciado": "Além de afirmar que há um só Deus, infinito e eterno, o Artigo I o apresenta como:",
+      "alternativas": [
+        "Criador soberano e Sustentador do universo",
+        "Criador que deixou o universo seguir suas próprias leis",
+        "Um entre vários seres eternos",
+        "Força que se confunde com a natureza"
+      ],
+      "correta": 0,
+      "comentario": "O artigo confessa Deus como Criador soberano e Sustentador do universo, e afirma que somente ele é Deus. Isso exclui tanto o deísmo (um Deus ausente) quanto o panteísmo (Deus confundido com a natureza)."
+    },
+    {
+      "enunciado": "Por que conhecer Deus como Trindade é importante para entender a salvação?",
+      "alternativas": [
+        "Porque cada pessoa da Trindade salva um grupo diferente de pessoas",
+        "Porque a salvação é obra do Pai que envia, do Filho que redime e do Espírito que aplica a obra de Cristo",
+        "Porque somente o Pai participa da salvação",
+        "Porque a Trindade só se torna relevante depois da morte"
+      ],
+      "correta": 1,
+      "comentario": "A salvação é obra do Deus trino: o Pai envia, o Filho redime e o Espírito aplica ao coração a obra de Cristo. Por isso tudo na fé cristã começa pela doutrina de Deus."
+    }
+  ]
+}

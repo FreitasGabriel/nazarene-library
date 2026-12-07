@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte IV, Governo Local (¶100–160)",
+  "questoes": [
+    {
+      "enunciado": "Como o Preâmbulo ao Governo da Igreja descreve os Artigos de Fé?",
+      "alternativas": [
+        "Como o fio dourado de tudo o que os nazarenos são e fazem",
+        "Como sugestões doutrinárias opcionais",
+        "Como regras administrativas",
+        "Como texto exclusivo para ministros"
+      ],
+      "correta": 0,
+      "comentario": "A unidade da denominação se apoia no Manual, e sua essência são os Artigos de Fé, chamados de fio dourado de tudo o que os nazarenos são e fazem."
+    },
+    {
+      "enunciado": "Qual é a idade mínima para votar na reunião da igreja local (¶115)?",
+      "alternativas": [
+        "15 anos",
+        "18 anos",
+        "12 anos",
+        "21 anos"
+      ],
+      "correta": 0,
+      "comentario": "Votam na reunião da igreja os membros ativos em plena comunhão com 15 anos ou mais."
+    },
+    {
+      "enunciado": "Como um pastor é chamado por uma igreja local (¶117)?",
+      "alternativas": [
+        "Por nomeação direta do superintendente geral",
+        "Por dois terços dos votos dos membros presentes, após aprovação do superintendente distrital e indicação da Junta",
+        "Por sorteio entre os candidatos",
+        "Por maioria simples, sem participação do distrito"
+      ],
+      "correta": 1,
+      "comentario": "A Junta indica o nome por dois terços, com aprovação do superintendente distrital, e a igreja chama o pastor por dois terços dos votos dos membros presentes."
+    },
+    {
+      "enunciado": "Com que frequência mínima o pastor deve administrar a Ceia do Senhor (¶124)?",
+      "alternativas": [
+        "Pelo menos uma vez por trimestre",
+        "Pelo menos uma vez por ano",
+        "Apenas na Páscoa",
+        "Toda semana"
+      ],
+      "correta": 0,
+      "comentario": "Entre os deveres do pastor está administrar os sacramentos, celebrando a Ceia pelo menos uma vez por trimestre."
+    },
+    {
+      "enunciado": "Na Junta da Igreja, qual é a principal atribuição dos ecônomos?",
+      "alternativas": [
+        "Cuidar da vida espiritual, do evangelismo e da compaixão",
+        "Cuidar da propriedade",
+        "Presidir a reunião anual",
+        "Ordenar ministros"
+      ],
+      "correta": 1,
+      "comentario": "Os ecônomos cuidam da propriedade, enquanto os mordomos dão atenção à vida espiritual, ao evangelismo e à compaixão."
+    }
+  ]
+}

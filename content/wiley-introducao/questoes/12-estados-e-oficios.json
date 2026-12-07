@@ -1,0 +1,60 @@
+{
+  "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XII",
+  "questoes": [
+    {
+      "enunciado": "Quais são os três ofícios de Cristo descritos no capítulo?",
+      "alternativas": [
+        "Criador, legislador e servo",
+        "Profeta, sacerdote e rei",
+        "Apóstolo, bispo e diácono",
+        "Mestre, juiz e pastor"
+      ],
+      "correta": 1,
+      "comentario": "Os três ofícios do Antigo Testamento se cumprem em Cristo: como profeta revela Deus, como sacerdote se oferece e intercede, e como rei governa e consumará seu reino."
+    },
+    {
+      "enunciado": "O que significa communicatio idiomatum?",
+      "alternativas": [
+        "A transformação da natureza humana em divina",
+        "O que é próprio de cada natureza pode ser atribuído à única pessoa de Cristo",
+        "A tradução da Bíblia para as línguas comuns",
+        "A comunicação de Cristo com os anjos"
+      ],
+      "correta": 1,
+      "comentario": "Por causa dessa comunicação de propriedades, podemos dizer que o Senhor da glória foi crucificado: o que vale para cada natureza é atribuído à única pessoa."
+    },
+    {
+      "enunciado": "Qual destes faz parte do estado de exaltação de Cristo?",
+      "alternativas": [
+        "A ascensão",
+        "A encarnação",
+        "A vida humilde em Nazaré",
+        "O sepultamento"
+      ],
+      "correta": 0,
+      "comentario": "A exaltação inclui a descida ao Hades, a ressurreição, a ascensão e o assentar-se à direita de Deus. Encarnação, vida humilde, morte e sepultamento pertencem à humilhação."
+    },
+    {
+      "enunciado": "Como Wiley avalia as teorias kenóticas sobre o esvaziamento de Cristo?",
+      "alternativas": [
+        "Afirma que Cristo deixou de ser Deus na encarnação",
+        "Com cautela, rejeitando qualquer ideia de que Cristo tenha deixado de ser Deus",
+        "Considera o tema irrelevante",
+        "Aceita todas sem reservas"
+      ],
+      "correta": 1,
+      "comentario": "As teorias kenóticas tentam explicar até que ponto o Filho limitou o uso de seus atributos. Wiley as examina com cautela e rejeita a ideia de que Cristo tenha deixado de ser Deus."
+    },
+    {
+      "enunciado": "Como Cristo exerce hoje o ofício sacerdotal, segundo o capítulo?",
+      "alternativas": [
+        "O ofício sacerdotal terminou na cruz",
+        "Continuando a interceder por nós, depois de ter oferecido a si mesmo como sacrifício",
+        "Oferecendo novos sacrifícios a cada culto",
+        "Delegando o sacerdócio aos ministros ordenados"
+      ],
+      "correta": 1,
+      "comentario": "Como sacerdote, Cristo ofereceu a si mesmo uma vez por todas e continua intercedendo por nós à direita de Deus."
+    }
+  ]
+}

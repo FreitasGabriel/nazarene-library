@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 5",
+  "questoes": [
+    {
+      "enunciado": "Qual é, para Wesley, a única condição necessária e suficiente da justificação?",
+      "alternativas": [
+        "O batismo",
+        "O arrependimento completo com reparação de todos os danos",
+        "A fé",
+        "As boas obras"
+      ],
+      "correta": 2,
+      "comentario": "Só a fé é condição necessária e suficiente. Os frutos do arrependimento são esperados se houver tempo e oportunidade, mas não são a causa do perdão."
+    },
+    {
+      "enunciado": "Quem é justificado, segundo Wesley (Romanos 4.5)?",
+      "alternativas": [
+        "Somente quem foi batizado na infância",
+        "Somente quem já vive em santidade",
+        "Quem acumulou boas obras suficientes",
+        "O ímpio, e não quem já se tornou bom"
+      ],
+      "correta": 3,
+      "comentario": "Deus justifica o ímpio. Ninguém precisa tornar-se bom antes de ser perdoado: a justificação é graça livre, obra só de Deus."
+    },
+    {
+      "enunciado": "Qual destas descreve a fé cristã que justifica, na distinção de Wesley?",
+      "alternativas": [
+        "Crer em fatos sobre Cristo, sem confiança",
+        "Aceitar os credos da igreja",
+        "A confiança pessoal de que Cristo morreu por mim e me reconciliou com Deus",
+        "Crer que Deus existe e recompensa"
+      ],
+      "correta": 2,
+      "comentario": "Wesley distinguia a fé do pagão (crer que Deus existe), a do demônio (crer em fatos sobre Cristo sem confiança) e a fé cristã, que é confiança pessoal em Cristo."
+    },
+    {
+      "enunciado": "Como Wesley chamava o estado de quem já busca a Deus, mas ainda vive sob medo, antes da justificação?",
+      "alternativas": [
+        "Espírito de adoção",
+        "Estado de glória",
+        "Espírito de escravidão",
+        "Perfeição cristã"
+      ],
+      "correta": 2,
+      "comentario": "Depois da graça preveniente vêm a graça convincente e o arrependimento. Nesse estado, que Wesley chamava de espírito de escravidão, a pessoa busca a Deus, mas ainda sob medo."
+    },
+    {
+      "enunciado": "Em que ponto Wesley disse não estar um fio de cabelo de Calvino?",
+      "alternativas": [
+        "Na perseverança dos santos",
+        "Na predestinação",
+        "Na doutrina da justificação pela graça mediante a fé",
+        "Na relação entre justificação e santificação"
+      ],
+      "correta": 2,
+      "comentario": "Na justificação Wesley está alinhado com a Reforma. As diferenças surgem na predestinação e na relação entre justificação e santificação."
+    }
+  ]
+}

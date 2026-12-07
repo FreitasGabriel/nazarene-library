@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Preâmbulo e Parte I, Declaração Histórica",
+  "questoes": [
+    {
+      "enunciado": "Quais foram os três marcos teológicos do avivamento wesleyano, segundo a Declaração Histórica?",
+      "alternativas": [
+        "Batismo, Ceia e cura divina",
+        "Predestinação, perseverança e eleição",
+        "Escritura, tradição e razão",
+        "Justificação pela graça mediante a fé; santificação ou perfeição cristã pela fé; testemunho do Espírito"
+      ],
+      "correta": 3,
+      "comentario": "O Manual aponta três marcos: justificação pela graça mediante a fé, santificação ou perfeição cristã também pela fé, e o testemunho do Espírito, que dá certeza da graça."
+    },
+    {
+      "enunciado": "Qual é a declaração de missão da Igreja do Nazareno?",
+      "alternativas": [
+        "Unir todas as denominações cristãs",
+        "Fazer discípulos à semelhança de Cristo nas nações",
+        "Preservar a cultura metodista",
+        "Construir templos em todos os países"
+      ],
+      "correta": 1,
+      "comentario": "A missão é fazer discípulos à semelhança de Cristo nas nações. O objetivo principal é fazer avançar o Reino de Deus preservando e propagando a santidade cristã."
+    },
+    {
+      "enunciado": "Quais são os três valores fundamentais da Igreja do Nazareno?",
+      "alternativas": [
+        "Adoração, evangelismo e compaixão",
+        "Fé, esperança e amor",
+        "Cristãos, santos e missionais",
+        "Oração, jejum e oferta"
+      ],
+      "correta": 2,
+      "comentario": "O Preâmbulo resume a identidade nazarena em três valores: somos cristãos, santos e missionais."
+    },
+    {
+      "enunciado": "Quem liderava em Nova Iorque as reuniões de terça-feira para a promoção da santidade?",
+      "alternativas": [
+        "Phineas F. Bresee",
+        "Anna S. Hanscome",
+        "Timothy Merritt",
+        "Phoebe Palmer"
+      ],
+      "correta": 3,
+      "comentario": "Phoebe Palmer liderava as reuniões de terça-feira e tornou-se oradora e escritora influente. Timothy Merritt editava um periódico dedicado à perfeição cristã."
+    },
+    {
+      "enunciado": "Qual foi a contribuição específica de Wesley destacada pela Declaração Histórica?",
+      "alternativas": [
+        "Fundar a Igreja do Nazareno",
+        "Abolir os sacramentos",
+        "Enfatizar a inteira santificação como provisão da graça para esta vida",
+        "Criar o batismo por imersão"
+      ],
+      "correta": 2,
+      "comentario": "Wesley enfatizou a inteira santificação como provisão da graça para esta vida. O avivamento também tinha pregadores leigos e pequenos grupos chamados sociedades, classes e bandas."
+    }
+  ]
+}

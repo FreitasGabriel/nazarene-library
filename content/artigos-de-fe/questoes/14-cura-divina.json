@@ -1,0 +1,60 @@
+{
+  "fonte": "Artigos de Fé, XIV (Manual 2023, ¶14)",
+  "questoes": [
+    {
+      "enunciado": "Qual é a posição do Artigo XIV sobre a medicina?",
+      "alternativas": [
+        "A medicina substitui a oração",
+        "Deus também cura por meio da ciência médica",
+        "Só a medicina cura; a cura divina terminou com os apóstolos",
+        "Buscar tratamento médico é falta de fé"
+      ],
+      "correta": 1,
+      "comentario": "O artigo afirma a doutrina bíblica da cura divina e também que Deus cura por meio da ciência médica. Oração e tratamento médico andam juntos."
+    },
+    {
+      "enunciado": "O que o Artigo XIV exorta o povo nazareno a fazer pelos doentes?",
+      "alternativas": [
+        "Abandonar o tratamento médico",
+        "Jejuns obrigatórios",
+        "A oração da fé",
+        "Peregrinações a lugares santos"
+      ],
+      "correta": 2,
+      "comentario": "A igreja exorta seu povo a fazer a oração da fé pelos doentes, sem rejeitar a medicina."
+    },
+    {
+      "enunciado": "Quais dois extremos o Artigo XIV evita?",
+      "alternativas": [
+        "Negar que Deus cura hoje e rejeitar a medicina como falta de fé",
+        "Orar demais e orar de menos",
+        "Batizar crianças e batizar adultos",
+        "Crer na Bíblia e crer na ciência"
+      ],
+      "correta": 0,
+      "comentario": "O artigo é equilibrado: afirma que Deus cura hoje e reconhece a ciência médica como instrumento de Deus."
+    },
+    {
+      "enunciado": "Por que 2 Coríntios 12.7-10 está entre os textos ligados ao Artigo XIV?",
+      "alternativas": [
+        "Porque proíbe o uso de remédios",
+        "Porque promete cura garantida a quem tem fé",
+        "Porque descreve a unção com óleo",
+        "Porque lembra que Deus nem sempre remove o sofrimento, mas sua graça basta"
+      ],
+      "correta": 3,
+      "comentario": "O texto do espinho na carne de Paulo mostra que Deus nem sempre remove o sofrimento, mas sua graça é suficiente. Isso protege contra a ideia de que falta de cura é falta de fé."
+    },
+    {
+      "enunciado": "Qual afirmação está de acordo com o Artigo XIV?",
+      "alternativas": [
+        "Só pastores ordenados podem orar por doentes",
+        "A cura divina depende de uma oferta financeira",
+        "Todo doente que ora com fé é sempre curado",
+        "A igreja crê na doutrina bíblica da cura divina"
+      ],
+      "correta": 3,
+      "comentario": "O artigo afirma a cura divina como doutrina bíblica e chama todos à oração da fé. Não promete cura em todos os casos nem a condiciona a ofertas."
+    }
+  ]
+}

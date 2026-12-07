@@ -1,0 +1,61 @@
+{
+  "fonte": "Artigos de Fé, III (Manual 2023, ¶3)",
+  "questoes": [
+    {
+      "enunciado": "Qual destas ações NÃO está entre as quatro obras do Espírito Santo listadas no Artigo III?",
+      "alternativas": [
+        "Guiar em toda a verdade que está em Jesus",
+        "Regenerar os que se arrependem e creem",
+        "Convencer o mundo do pecado",
+        "Conceder o dom de línguas como evidência obrigatória"
+      ],
+      "correta": 3,
+      "comentario": "O artigo lista quatro ações: convencer do pecado, regenerar, santificar e guiar em toda a verdade. O Manual (¶926) ensina que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito, e não falar em línguas."
+    },
+    {
+      "enunciado": "Como o Artigo III entende o Espírito Santo?",
+      "alternativas": [
+        "Como uma força ou energia de Deus",
+        "Como um anjo de alta hierarquia",
+        "Como a terceira pessoa da Trindade, presente e atuando na Igreja e por meio dela",
+        "Como outro nome para a consciência humana"
+      ],
+      "correta": 2,
+      "comentario": "O Espírito é a terceira pessoa da Trindade. Ele não é uma força: ensina, guia e pode ser entristecido, e está sempre presente na Igreja e atuando por meio dela."
+    },
+    {
+      "enunciado": "Segundo o Manual (¶926), qual é a evidência do enchimento do Espírito Santo?",
+      "alternativas": [
+        "Ter visões e sonhos",
+        "Realizar curas",
+        "Falar em línguas",
+        "A pureza de coração e o fruto do Espírito"
+      ],
+      "correta": 3,
+      "comentario": "A Igreja do Nazareno entende que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito. Línguas não são tratadas como sinal necessário.",
+      "fonte": "Artigos de Fé, III; Manual 2023, ¶926"
+    },
+    {
+      "enunciado": "Com quais Artigos de Fé se ligam diretamente as obras de regenerar e santificar atribuídas ao Espírito?",
+      "alternativas": [
+        "Artigos XII e XIII",
+        "Artigos IX e X",
+        "Artigos XV e XVI",
+        "Artigos I e II"
+      ],
+      "correta": 1,
+      "comentario": "Regeneração é tratada no Artigo IX (justificação, regeneração e adoção) e santificação no Artigo X (santidade cristã e inteira santificação). Ambas são obras do Espírito."
+    },
+    {
+      "enunciado": "Para quem o Espírito Santo sempre aponta, segundo o estudo do Artigo III?",
+      "alternativas": [
+        "Para novas revelações além das Escrituras",
+        "Para Cristo, guiando na verdade que está em Jesus",
+        "Para a própria experiência do crente",
+        "Para a liderança da igreja local"
+      ],
+      "correta": 1,
+      "comentario": "O Espírito guia em toda a verdade que está em Jesus. Sua obra sempre aponta para Cristo e aplica ao coração aquilo que Cristo realizou."
+    }
+  ]
+}

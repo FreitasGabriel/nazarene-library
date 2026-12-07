@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte IV, Governo Geral (¶300–346)",
+  "questoes": [
+    {
+      "enunciado": "Qual órgão pode interpretar o Manual e aprovar adaptações culturais (¶315)?",
+      "alternativas": [
+        "Assembleia distrital",
+        "Junta de Superintendentes Gerais",
+        "Junta da igreja local",
+        "Junta Nacional"
+      ],
+      "correta": 1,
+      "comentario": "Os superintendentes gerais formam juntos a Junta de Superintendentes Gerais, que pode interpretar o Manual e aprovar adaptações culturais."
+    },
+    {
+      "enunciado": "Onde e quando a 30ª Assembleia Geral aprovou o Manual em vigor?",
+      "alternativas": [
+        "Em Pilot Point, em 1908",
+        "Em Kansas City, em 2017",
+        "Em Indianápolis, em 2023",
+        "Em Los Angeles, em 1895"
+      ],
+      "correta": 2,
+      "comentario": "A 30ª Assembleia Geral, em Indianápolis, em 2023, aprovou o Manual que está em vigor desde janeiro de 2024."
+    },
+    {
+      "enunciado": "O que são as regiões na estrutura da Igreja do Nazareno (¶346)?",
+      "alternativas": [
+        "Órgãos legislativos acima da Assembleia Geral",
+        "Unidades administrativas que agrupam distritos para a estratégia missionária",
+        "Denominações independentes",
+        "Igrejas locais muito grandes"
+      ],
+      "correta": 1,
+      "comentario": "As regiões agrupam distritos, com identidade cultural e geográfica própria, diretor regional e conselho consultivo. Hoje são seis regiões globais."
+    },
+    {
+      "enunciado": "Qual destas NÃO está entre as formas de liderança dos superintendentes gerais listadas no ¶306?",
+      "alternativas": [
+        "Nomear pastores para todas as igrejas locais",
+        "Articulação da missão",
+        "Ordenação de membros do clero",
+        "Promoção da coerência teológica"
+      ],
+      "correta": 0,
+      "comentario": "O ¶306 cita articulação da missão, comunicação da visão, ordenação do clero, promoção da coerência teológica e supervisão administrativa. Pastores são chamados pelas igrejas locais."
+    },
+    {
+      "enunciado": "O que faz a Junta Geral (¶331)?",
+      "alternativas": [
+        "Ordena ministros nos distritos",
+        "Eleita pela Assembleia Geral, com representantes das regiões, acompanha os ministérios globais entre as assembleias",
+        "Elege os pastores locais",
+        "Substitui a Assembleia Geral em matéria doutrinária"
+      ],
+      "correta": 1,
+      "comentario": "A Junta Geral acompanha os ministérios globais entre as assembleias. A autoridade doutrinária continua com a Assembleia Geral."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, Introdução",
+  "questoes": [
+    {
+      "enunciado": "O que aconteceu com Wesley em 24 de maio de 1738, na Rua Aldersgate?",
+      "alternativas": [
+        "Escapou do incêndio da reitoria de Epworth",
+        "Sentiu o coração estranhamente aquecido e recebeu a certeza do perdão",
+        "Foi ordenado presbítero da Igreja da Inglaterra",
+        "Começou a pregar ao ar livre"
+      ],
+      "correta": 1,
+      "comentario": "Em Aldersgate Wesley sentiu o coração estranhamente aquecido e recebeu a certeza do perdão. O incêndio de Epworth foi em 1709, e a pregação ao ar livre começou em 1739."
+    },
+    {
+      "enunciado": "Quais são os dois eixos que Collins propõe para ler a teologia de Wesley?",
+      "alternativas": [
+        "O amor santo de Deus e a forma da graça",
+        "O batismo e a Ceia",
+        "A Escritura e a tradição",
+        "A predestinação e a perseverança"
+      ],
+      "correta": 0,
+      "comentario": "Collins lê Wesley a partir do amor santo de Deus (santidade e amor juntos) e da forma da graça (graça livre e graça cooperante)."
+    },
+    {
+      "enunciado": "Qual a diferença entre graça livre e graça cooperante, segundo Collins?",
+      "alternativas": [
+        "São dois nomes para a mesma coisa",
+        "Na graça livre só Deus age (perdão, novo nascimento); na cooperante Deus capacita e a pessoa responde (meios de graça, prática do bem)",
+        "A graça livre é para todos e a cooperante só para os eleitos",
+        "A graça cooperante dispensa a ação de Deus"
+      ],
+      "correta": 1,
+      "comentario": "Perdão, novo nascimento e purificação do coração são dons recebidos pela fé (graça livre). A graça preveniente restaura a capacidade de responder, e o crente coopera usando os meios de graça (graça cooperante)."
+    },
+    {
+      "enunciado": "Por que Wesley é chamado de teólogo do e, e não do ou?",
+      "alternativas": [
+        "Porque mantém juntos fé e obras, graça livre e resposta humana, crise instantânea e processo gradual",
+        "Porque aceitava todas as doutrinas igualmente",
+        "Porque escrevia textos longos",
+        "Porque evitava tomar posições"
+      ],
+      "correta": 0,
+      "comentario": "O equilíbrio é a chave de leitura de Wesley: em vez de escolher entre polos, ele os mantém unidos."
+    },
+    {
+      "enunciado": "Sobre o chamado quadrilátero wesleyano, qual afirmação está correta?",
+      "alternativas": [
+        "Foi criado pelo próprio Wesley em 1738",
+        "Exclui a Escritura como fonte",
+        "O termo foi criado depois, por Albert Outler, mas descreve bem o método de Wesley: Escritura em primeiro lugar, com tradição, razão e experiência",
+        "Coloca as quatro fontes no mesmo nível de autoridade"
+      ],
+      "correta": 2,
+      "comentario": "Wesley se dizia homem de um só livro: a Escritura vem primeiro, lida com a tradição, a razão e a experiência. O nome quadrilátero é posterior, de Albert Outler."
+    }
+  ]
+}

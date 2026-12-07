@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte V, Ensino Superior (¶400–403)",
+  "questoes": [
+    {
+      "enunciado": "Como o Manual descreve a relação entre a instituição nazarena de ensino superior e a Igreja?",
+      "alternativas": [
+        "Embora não seja uma congregação, é parte integrante da Igreja, uma expressão dela",
+        "É uma entidade totalmente independente da Igreja",
+        "É uma empresa privada sem vínculo espiritual",
+        "É uma congregação local como as outras"
+      ],
+      "correta": 0,
+      "comentario": "A faculdade ou universidade não é uma congregação, mas é parte integrante da Igreja e uma expressão dela."
+    },
+    {
+      "enunciado": "O que a igreja oferece às faculdades e universidades nazarenas, segundo o Manual?",
+      "alternativas": [
+        "Estudantes, liderança, professores e apoio financeiro e espiritual",
+        "Somente prédios",
+        "Apenas recursos financeiros",
+        "Nada; a relação é de mão única"
+      ],
+      "correta": 0,
+      "comentario": "A relação é de mão dupla: a igreja oferece estudantes, liderança, professores e apoio; a instituição educa, orienta para a maturidade espiritual e envia ao mundo servos de Cristo."
+    },
+    {
+      "enunciado": "Que tipo de pessoas a instituição nazarena de ensino deve enviar ao mundo, segundo o Manual?",
+      "alternativas": [
+        "Profissionais sem vínculo com a fé",
+        "Somente missionários transculturais",
+        "Servos de Cristo que sabem pensar e amam o próximo",
+        "Apenas pastores ordenados"
+      ],
+      "correta": 2,
+      "comentario": "O Manual fala em enviar ao mundo servos de Cristo que sabem pensar e amam o próximo, enriquecendo a igreja."
+    },
+    {
+      "enunciado": "Qual órgão acompanha e certifica as instituições de ensino nazarenas em todas as regiões?",
+      "alternativas": [
+        "Junta Consultiva Distrital",
+        "Junta da Igreja local",
+        "Junta Internacional de Educação",
+        "Missões Nazarenas Internacionais"
+      ],
+      "correta": 2,
+      "comentario": "A Junta Internacional de Educação acompanha e certifica as instituições. Há também o Consórcio Global de Educação Nazarena."
+    },
+    {
+      "enunciado": "Quantas instituições nazarenas de ensino existem aproximadamente no mundo, segundo a Declaração Histórica?",
+      "alternativas": [
+        "Cerca de 1.000",
+        "Cerca de 500",
+        "Cerca de 50",
+        "Cerca de 5"
+      ],
+      "correta": 2,
+      "comentario": "Há cerca de 50 instituições, entre universidades, seminários, institutos bíblicos e escolas de enfermagem."
+    }
+  ]
+}

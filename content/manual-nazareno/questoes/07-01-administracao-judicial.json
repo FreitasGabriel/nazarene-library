@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte VII, Administração Judicial (¶600–615)",
+  "questoes": [
+    {
+      "enunciado": "Qual é o propósito da disciplina na igreja, segundo o ¶600?",
+      "alternativas": [
+        "Expulsar rapidamente os que erram",
+        "Manter a integridade da igreja, proteger os inocentes e levar o culpado à salvação e reabilitação, sem fins punitivos ou de vingança",
+        "Proteger apenas a reputação dos líderes",
+        "Punir os culpados exemplarmente"
+      ],
+      "correta": 1,
+      "comentario": "O Manual diz que o propósito não é punitivo nem de vingança. Os transgressores devem ser tratados com benignidade e firmeza, visando a reabilitação."
+    },
+    {
+      "enunciado": "O que deve acontecer antes de um processo formal em caso de conflito (¶603)?",
+      "alternativas": [
+        "Uma votação na reunião anual",
+        "Uma denúncia pública imediata",
+        "A suspensão automática dos envolvidos",
+        "Um processo informal de oração, conselho e aproximação humilde, com mediação se necessário"
+      ],
+      "correta": 3,
+      "comentario": "Desacordos fazem parte da vida da igreja. Antes de processos formais vem um caminho informal de oração e aproximação, e depois mediação por pessoas maduras e imparciais. O alvo é a reconciliação."
+    },
+    {
+      "enunciado": "Quem deve responder a uma possível má conduta de um leigo (¶601)?",
+      "alternativas": [
+        "O superintendente geral",
+        "A Assembleia Geral",
+        "O pastor",
+        "A Junta Internacional de Educação"
+      ],
+      "correta": 2,
+      "comentario": "O ¶601 define quem responde em cada caso: o pastor para leigos, o superintendente distrital com a Junta Consultiva para o clero, o superintendente geral para superintendentes distritais."
+    },
+    {
+      "enunciado": "Com que atitude os membros que transgridem os Pactos devem ser tratados?",
+      "alternativas": [
+        "Com sigilo absoluto, sem qualquer medida",
+        "Com indiferença",
+        "Com dureza e exclusão imediata",
+        "Com benignidade e firmeza, de acordo com a gravidade da falta"
+      ],
+      "correta": 3,
+      "comentario": "O ¶600 pede benignidade e firmeza, proporcionais à gravidade da falta."
+    },
+    {
+      "enunciado": "Que garantias o Manual oferece para que os processos disciplinares sejam justos?",
+      "alternativas": [
+        "Julgamento por tribunais civis",
+        "Regras de procedimento, tribunais de apelação e uma seção de garantia de direitos",
+        "Nenhuma garantia formal",
+        "Apenas a decisão final do pastor"
+      ],
+      "correta": 1,
+      "comentario": "Há regras de procedimento, tribunais de apelação (distrital, regional e geral) e garantia de direitos, respeitando a dignidade de todos os envolvidos."
+    }
+  ]
+}

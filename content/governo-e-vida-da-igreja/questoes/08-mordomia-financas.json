@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Mordomia e finanças (¶32, ¶139)",
+  "questoes": [
+    {
+      "enunciado": "O que é a casa do tesouro, segundo o ¶32.1?",
+      "alternativas": [
+        "Qualquer ministério cristão",
+        "O escritório do tesoureiro geral",
+        "A Fundação da Igreja do Nazareno",
+        "A igreja local, onde o membro entrega o dízimo"
+      ],
+      "correta": 3,
+      "comentario": "A igreja local é a casa do tesouro. O dízimo (10% dos proventos) é a obrigação mínima e tem prioridade sobre outras ofertas."
+    },
+    {
+      "enunciado": "Para onde é enviado o Fundo de Evangelismo Mundial?",
+      "alternativas": [
+        "Ao tesoureiro geral, de imediato",
+        "Ao tesoureiro distrital",
+        "Fica na igreja local",
+        "Às instituições de ensino"
+      ],
+      "correta": 0,
+      "comentario": "O Fundo de Evangelismo Mundial, levantado via MNI, vai ao tesoureiro geral; o Fundo de Ministérios Distritais vai ao tesoureiro distrital (¶125.9; ¶140)."
+    },
+    {
+      "enunciado": "Qual destes é um controle financeiro pedido pelo Manual à Junta da Igreja (¶139)?",
+      "alternativas": [
+        "Remuneração do pastor revista a cada dez anos",
+        "Auditoria ou exame independente das contas",
+        "Tesoureiro obrigatoriamente da família do pastor",
+        "Contagem das ofertas por uma só pessoa"
+      ],
+      "correta": 1,
+      "comentario": "Os controles incluem orçamento anual, contabilidade apresentada nas reuniões, contagem por pelo menos duas pessoas, auditoria, tesoureiro fora da família direta do pastor e revisão anual da remuneração pastoral."
+    },
+    {
+      "enunciado": "Que métodos de arrecadação o ¶32.2 pede que as igrejas evitem?",
+      "alternativas": [
+        "Qualquer oferta voluntária",
+        "Doações planejadas em testamento",
+        "Ofertas missionárias",
+        "Os que desonrem o Evangelho, manchem a igreja ou discriminem os pobres"
+      ],
+      "correta": 3,
+      "comentario": "O ¶32.2 proíbe métodos que desonrem o Evangelho ou discriminem os pobres e pede distribuição proporcional dos recursos entre os programas local, distrital, geral e educacional."
+    },
+    {
+      "enunciado": "Por que o Manual pede controles financeiros na igreja local?",
+      "alternativas": [
+        "Para reduzir as ofertas",
+        "Porque presume que os líderes são desonestos",
+        "Apenas para cumprir exigências do governo",
+        "Para proteger as pessoas que servem e honrar quem oferta, e não por desconfiança"
+      ],
+      "correta": 3,
+      "comentario": "Os controles não indicam desconfiança: protegem quem serve e honram quem oferta."
+    }
+  ]
+}

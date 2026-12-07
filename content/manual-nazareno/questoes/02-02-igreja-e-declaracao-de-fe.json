@@ -1,0 +1,61 @@
+{
+  "fonte": "Manual 2023, Parte II, A Igreja (¶17–20)",
+  "questoes": [
+    {
+      "enunciado": "Como a Constituição define a Igreja universal (¶17)?",
+      "alternativas": [
+        "Todas as pessoas batizadas em qualquer igreja",
+        "Os membros da Igreja do Nazareno",
+        "Todas as pessoas espiritualmente regeneradas, cujos nomes estão escritos no céu",
+        "As congregações oficialmente organizadas"
+      ],
+      "correta": 2,
+      "comentario": "A Constituição distingue três sentidos: a Igreja universal (todos os regenerados), as igrejas individuais (¶18) e a Igreja do Nazareno (¶19)."
+    },
+    {
+      "enunciado": "Por que a Declaração de Fé Convencionada (¶20) é mais curta que os 16 Artigos de Fé?",
+      "alternativas": [
+        "Porque vale apenas para ministros",
+        "Porque foi escrita antes dos Artigos",
+        "Porque marca o mínimo necessário para alguém ser recebido como membro, já que a membresia se baseia na regeneração",
+        "Porque substitui os Artigos de Fé"
+      ],
+      "correta": 2,
+      "comentario": "O direito de ser membro se baseia na regeneração, por isso a igreja exige apenas uma declaração ligada à experiência cristã. Os 16 Artigos são o padrão doutrinário da denominação e de seus ministros."
+    },
+    {
+      "enunciado": "Quantas afirmações compõem a Declaração de Fé Convencionada?",
+      "alternativas": [
+        "Doze",
+        "Oito",
+        "Três",
+        "Dezesseis"
+      ],
+      "correta": 1,
+      "comentario": "A Declaração tem oito afirmações breves, de Deus Trino até a volta do Senhor, a ressurreição e o juízo final."
+    },
+    {
+      "enunciado": "Qual destas afirmações faz parte da Declaração de Fé Convencionada?",
+      "alternativas": [
+        "Somente os eleitos podem ser salvos",
+        "O batismo deve ser por imersão",
+        "Os crentes, depois da regeneração, devem ser inteiramente santificados pela fé",
+        "O dízimo é condição para a salvação"
+      ],
+      "correta": 2,
+      "comentario": "Entre as oito afirmações estão a inteira santificação pela fé depois da regeneração e o testemunho do Espírito sobre o novo nascimento e a inteira santificação."
+    },
+    {
+      "enunciado": "Ao receber novos membros, o que o pastor deve explicar (¶109.1)?",
+      "alternativas": [
+        "A história de cada superintendente geral",
+        "O regimento da assembleia distrital",
+        "Os Artigos de Fé, o Pacto de Caráter Cristão e o Pacto de Conduta Cristã",
+        "Apenas o horário dos cultos"
+      ],
+      "correta": 2,
+      "comentario": "O Manual pede que o pastor explique os Artigos de Fé, o Pacto de Caráter Cristão e o Pacto de Conduta Cristã aos que serão recebidos como membros.",
+      "fonte": "Manual 2023, ¶20 e ¶109.1"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Manual 2023, Parte VIII, Rituais (¶703–709)",
+  "questoes": [
+    {
+      "enunciado": "Qual a diferença entre os rituais do Manual e os sacramentos?",
+      "alternativas": [
+        "Não há diferença",
+        "Os rituais substituem os sacramentos",
+        "Os rituais não são sacramentos, mas expressam publicamente a fé e os compromissos da comunidade",
+        "Os rituais são sacramentos de segunda categoria"
+      ],
+      "correta": 2,
+      "comentario": "Além dos dois sacramentos (batismo e Ceia), o Manual oferece rituais para momentos importantes, como dedicação de crianças, recepção de membros e matrimônio. Eles não são sacramentos."
+    },
+    {
+      "enunciado": "No ritual de recepção de membros (¶704), o que a igreja reafirma?",
+      "alternativas": [
+        "O regimento interno da igreja local",
+        "Apenas o Credo Niceno",
+        "A Declaração de Fé Convencionada (¶20)",
+        "A lista de oficiais eleitos"
+      ],
+      "correta": 2,
+      "comentario": "A igreja reafirma a Declaração de Fé Convencionada, e os candidatos confessam Cristo e se comprometem com os Pactos de Caráter e de Conduta Cristãos e com a missão da igreja."
+    },
+    {
+      "enunciado": "Diante da escolha entre batismo de criança (¶702) e dedicação (¶703), como os pais decidem?",
+      "alternativas": [
+        "Quem decide é a Junta da Igreja",
+        "A dedicação é obrigatória e o batismo é proibido",
+        "O batismo é obrigatório e a dedicação é proibida",
+        "Escolhem com orientação do pastor; em ambos os casos família e igreja se comprometem a ensinar a criança"
+      ],
+      "correta": 3,
+      "comentario": "O Manual oferece as duas opções. Os pais escolhem com orientação pastoral, e em ambos os casos espera-se a confissão pessoal de fé no futuro."
+    },
+    {
+      "enunciado": "Qual é o sentido do ofício fúnebre (¶706)?",
+      "alternativas": [
+        "Confortar os enlutados e proclamar a esperança da ressurreição",
+        "Apenas cumprir uma formalidade civil",
+        "Encomendar a alma ao purgatório",
+        "Garantir a salvação do falecido"
+      ],
+      "correta": 0,
+      "comentario": "O ofício fúnebre conforta os enlutados e proclama a esperança da ressurreição."
+    },
+    {
+      "enunciado": "Qual ritual constitui oficialmente uma nova congregação?",
+      "alternativas": [
+        "Organização de uma igreja local (¶708)",
+        "Posse de oficiais (¶707)",
+        "Dedicação de templos (¶709)",
+        "Recepção de membros (¶704)"
+      ],
+      "correta": 0,
+      "comentario": "O ritual do ¶708 organiza oficialmente uma igreja local. A dedicação de templos consagra um edifício, e a posse de oficiais instala os obreiros."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "fonte": "Collins, A Teologia de John Wesley, cap. 6",
+  "questoes": [
+    {
+      "enunciado": "Qual a diferença entre justificação e novo nascimento, segundo Wesley?",
+      "alternativas": [
+        "A justificação é real e o novo nascimento é relativo",
+        "São a mesma obra",
+        "O novo nascimento vem anos depois da justificação",
+        "A justificação é o que Deus faz por nós (mudança relativa); o novo nascimento é o que Deus faz em nós (mudança real)"
+      ],
+      "correta": 3,
+      "comentario": "As duas obras acontecem ao mesmo tempo, mas são distintas: a justificação trata da culpa e muda nossa relação com Deus; o novo nascimento trata do poder do pecado e inicia a santificação."
+    },
+    {
+      "enunciado": "Quais são as marcas do novo nascimento apontadas por Wesley no Sermão 18?",
+      "alternativas": [
+        "Batismo, Ceia e membresia",
+        "Fé, esperança e amor",
+        "Conhecimento, eloquência e liderança",
+        "Línguas, profecia e curas"
+      ],
+      "correta": 1,
+      "comentario": "No sermão As marcas do novo nascimento, Wesley aponta fé, esperança e amor."
+    },
+    {
+      "enunciado": "O que Wesley ensina no sermão Sobre o pecado nos crentes?",
+      "alternativas": [
+        "Que o convertido já está totalmente purificado",
+        "Que o crente continua pecando voluntariamente",
+        "Que no convertido o pecado não reina mais, mas ainda permanece como inclinação",
+        "Que não existe pecado original"
+      ],
+      "correta": 2,
+      "comentario": "Wesley corrige quem dizia que o convertido já está totalmente purificado. Orgulho, vontade própria e amor ao mundo permanecem como inclinações, o que abre a esperança da inteira santificação."
+    },
+    {
+      "enunciado": "Como Wesley relacionava novo nascimento e batismo?",
+      "alternativas": [
+        "Rejeitava o batismo infantil",
+        "Dizia que o batismo é o próprio novo nascimento para adultos",
+        "Ensinava que o batismo dispensa o novo nascimento em qualquer idade",
+        "Aceitava que crianças batizadas são regeneradas, mas insistia que adultos que vivem em pecado precisam nascer de novo"
+      ],
+      "correta": 3,
+      "comentario": "O sinal não substitui a realidade: adultos em pecado precisam nascer de novo, mesmo tendo sido batizados."
+    },
+    {
+      "enunciado": "Em que sentido Wesley afirmava que quem nasceu de Deus não comete pecado (1 João 3.9)?",
+      "alternativas": [
+        "Não tem mais nenhuma falha ou erro",
+        "Não comete transgressão voluntária de uma lei conhecida, enquanto permanecer na fé e no amor, pela graça",
+        "Não pode mais ser tentado",
+        "Não pode perder a salvação"
+      ],
+      "correta": 1,
+      "comentario": "O privilégio é não cometer pecado no sentido estrito de transgressão voluntária, pela graça e enquanto se permanece na fé e no amor. Não significa ausência de falhas ou de tentação."
+    }
+  ]
+}
