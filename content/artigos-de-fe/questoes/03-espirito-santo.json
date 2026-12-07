@@ -2,60 +2,60 @@
   "fonte": "Artigos de Fé, III (Manual 2023, ¶3)",
   "questoes": [
     {
-      "enunciado": "Qual destas ações NÃO está entre as quatro obras do Espírito Santo listadas no Artigo III?",
+      "enunciado": "Numa conversa, alguém afirma: \"Só tem o Espírito quem fala em línguas.\" Qual resposta reflete melhor a posição nazarena?",
       "alternativas": [
-        "Guiar em toda a verdade que está em Jesus",
-        "Regenerar os que se arrependem e creem",
-        "Convencer o mundo do pecado",
-        "Conceder o dom de línguas como evidência obrigatória"
+        "Falar em línguas é a evidência inicial do enchimento, e o fruto do Espírito vem depois dela",
+        "O Espírito age só por meio dos sacramentos, então a pergunta sobre evidências não se aplica",
+        "Línguas e fruto são evidências equivalentes do enchimento, e qualquer uma delas já basta",
+        "A evidência do enchimento do Espírito é a pureza de coração e o fruto, não falar em línguas"
       ],
       "correta": 3,
-      "comentario": "O artigo lista quatro ações: convencer do pecado, regenerar, santificar e guiar em toda a verdade. O Manual (¶926) ensina que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito, e não falar em línguas."
-    },
-    {
-      "enunciado": "Como o Artigo III entende o Espírito Santo?",
-      "alternativas": [
-        "Como uma força ou energia de Deus",
-        "Como um anjo de alta hierarquia",
-        "Como a terceira pessoa da Trindade, presente e atuando na Igreja e por meio dela",
-        "Como outro nome para a consciência humana"
-      ],
-      "correta": 2,
-      "comentario": "O Espírito é a terceira pessoa da Trindade. Ele não é uma força: ensina, guia e pode ser entristecido, e está sempre presente na Igreja e atuando por meio dela."
-    },
-    {
-      "enunciado": "Segundo o Manual (¶926), qual é a evidência do enchimento do Espírito Santo?",
-      "alternativas": [
-        "Ter visões e sonhos",
-        "Realizar curas",
-        "Falar em línguas",
-        "A pureza de coração e o fruto do Espírito"
-      ],
-      "correta": 3,
-      "comentario": "A Igreja do Nazareno entende que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito. Línguas não são tratadas como sinal necessário.",
+      "comentario": "O Manual (¶926) declara que a evidência é a pureza de coração e o fruto do Espírito, e que línguas não são evidência do batismo com o Espírito.",
       "fonte": "Artigos de Fé, III; Manual 2023, ¶926"
     },
     {
-      "enunciado": "Com quais Artigos de Fé se ligam diretamente as obras de regenerar e santificar atribuídas ao Espírito?",
+      "enunciado": "Uma pessoa sente culpa por algo que fez, mesmo sem nunca ter frequentado uma igreja. À luz do Artigo III, como interpretar isso?",
       "alternativas": [
-        "Artigos XII e XIII",
-        "Artigos IX e X",
-        "Artigos XV e XVI",
-        "Artigos I e II"
+        "É apenas psicológico, pois o Espírito só age nos crentes que já foram regenerados",
+        "É sinal de que ela já foi regenerada",
+        "Pode ser a ação do Espírito, que convence o mundo do pecado",
+        "É obra da lei moral, sem relação com o Espírito"
       ],
-      "correta": 1,
-      "comentario": "Regeneração é tratada no Artigo IX (justificação, regeneração e adoção) e santificação no Artigo X (santidade cristã e inteira santificação). Ambas são obras do Espírito."
+      "correta": 2,
+      "comentario": "O artigo diz que o Espírito convence o mundo do pecado, e não só a Igreja. A convicção não é regeneração: ela precede o arrependimento e a fé."
     },
     {
-      "enunciado": "Para quem o Espírito Santo sempre aponta, segundo o estudo do Artigo III?",
+      "enunciado": "Um irmão diz que o Espírito lhe revelou algo que contradiz claramente o ensino de Jesus nas Escrituras. Qual critério do Artigo III ajuda a avaliar isso?",
       "alternativas": [
-        "Para novas revelações além das Escrituras",
-        "Para Cristo, guiando na verdade que está em Jesus",
-        "Para a própria experiência do crente",
-        "Para a liderança da igreja local"
+        "O Espírito pode trazer revelações novas que superam o ensino de Jesus registrado na Bíblia",
+        "A experiência pessoal com o Espírito tem prioridade sobre a doutrina quando as duas divergem",
+        "Não há critério objetivo: toda impressão espiritual sincera deve ser aceita pela igreja",
+        "O Espírito guia em toda a verdade que está em Jesus, por isso não conduz contra Cristo"
+      ],
+      "correta": 3,
+      "comentario": "O artigo afirma que o Espírito guia \"em toda a verdade que está em Jesus\". Uma suposta revelação contra Cristo não pode vir dele."
+    },
+    {
+      "enunciado": "Por que a tradição nazarena insiste que o Espírito Santo é uma pessoa e não uma força?",
+      "alternativas": [
+        "Porque sua obra começou somente no Pentecostes, depois da ascensão de Cristo, e não antes",
+        "Porque ele ensina, guia e pode ser entristecido, e é a terceira pessoa da Trindade",
+        "Porque ele aparece em forma de pomba no batismo de Jesus, com figura visível",
+        "Porque ele age com mais poder que o Pai e o Filho na vida da Igreja atual"
       ],
       "correta": 1,
-      "comentario": "O Espírito guia em toda a verdade que está em Jesus. Sua obra sempre aponta para Cristo e aplica ao coração aquilo que Cristo realizou."
+      "comentario": "Os atos pessoais (ensinar, guiar, ser entristecido) e sua posição na Trindade mostram que é pessoa. A pomba é um sinal visível, não prova de personalidade; ele não é superior às outras pessoas e já agia antes do Pentecostes."
+    },
+    {
+      "enunciado": "Qual sequência descreve melhor a ação do Espírito na experiência de alguém, segundo o Artigo III?",
+      "alternativas": [
+        "Santifica primeiro, depois regenera e por fim convence",
+        "Convence do pecado, regenera quem se arrepende e crê, e depois santifica o crente",
+        "Regenera todos, e depois convence os que se afastam",
+        "Convence e santifica ao mesmo tempo, e a regeneração vem só no fim da vida, como coroação da obra"
+      ],
+      "correta": 1,
+      "comentario": "O artigo lista convencer, regenerar os que se arrependem e creem, e santificar os crentes, ligando-se aos Artigos IX e X. A regeneração depende de arrependimento e fé, e a santificação é obra no crente."
     }
   ]
 }

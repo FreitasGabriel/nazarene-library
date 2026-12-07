@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Ministério leigo e ministro local (¶503, ¶523)",
   "questoes": [
     {
-      "enunciado": "Qual é a tarefa do pastor em relação ao ministério de todos os crentes (¶124.3)?",
+      "enunciado": "Uma professora de escola dominical sente chamado para servir mais, mas não para pregar nem ser ordenada. Que caminho o Manual oferece?",
       "alternativas": [
-        "Delegar a pregação aos leigos",
-        "Limitar o serviço dos leigos",
-        "Equipar os santos para o ministério",
-        "Fazer todo o ministério sozinho"
+        "A licença de ministro local, concedida pelo distrito a quem já prega",
+        "A ordenação como diaconisa, concedida imediatamente pela assembleia distrital do ano",
+        "O certificado de ministro leigo, aprovado pela Junta com recomendação do pastor",
+        "Nenhum caminho formal: o serviço leigo é informal e não tem reconhecimento"
       ],
       "correta": 2,
-      "comentario": "Todos os cristãos devem se considerar ministros de Cristo (¶503). O pastor não faz o ministério sozinho: equipa os santos."
+      "comentario": "O ministro leigo serve em funções específicas sem chamado à ordenação. Quem sente chamado para pregar segue o caminho do ministro local."
     },
     {
-      "enunciado": "Para quem é indicado o certificado de ministro leigo?",
+      "enunciado": "Um jovem sente chamado para pregar. Qual é o primeiro passo formal?",
       "alternativas": [
-        "Para quem quer ser ordenado presbítero no próximo ano",
-        "Somente para professores de escola dominical",
-        "Para quem sente chamado a um ministério específico, como plantar igrejas ou pastorado bivocacional, sem chamado à ordenação no momento",
-        "Para ministros de outras denominações"
+        "Ser ordenado presbítero pela assembleia distrital",
+        "Ser eleito pela Assembleia Distrital como delegado da igreja local",
+        "Ser licenciado como ministro local pela Junta da Igreja",
+        "Receber o certificado de ministro leigo da igreja"
       ],
       "correta": 2,
-      "comentario": "O ministro leigo serve em funções como plantador de igrejas, pastor bivocacional, professor ou evangelista leigo, sem chamado à ordenação no momento. Quem sente chamado para pregar segue o caminho do ministro local (¶523)."
+      "comentario": "O ministro local é o primeiro passo rumo ao ministério ordenado."
     },
     {
-      "enunciado": "O que é exigido para renovar anualmente o certificado de ministro leigo?",
+      "enunciado": "Um ministro leigo certificado não fez nenhuma disciplina do programa no último ano. O que acontece na renovação?",
       "alternativas": [
-        "Ser ordenado diácono",
-        "Nada; é vitalício",
-        "Concluir pelo menos duas disciplinas do programa de ministério leigo e apresentar relatório à Junta",
-        "Ser eleito pela Assembleia Distrital"
+        "Ele é ordenado mesmo assim, se tiver bom testemunho na congregação",
+        "Ele perde a membresia na igreja local até concluir as disciplinas",
+        "A renovação anual exige ao menos duas disciplinas e relatório à Junta",
+        "A renovação é automática, desde que ele continue servindo fielmente na igreja"
       ],
       "correta": 2,
-      "comentario": "A renovação é anual e exige pelo menos duas disciplinas concluídas no programa de ministério leigo e relatório à Junta."
+      "comentario": "A formação contínua é condição da renovação."
     },
     {
-      "enunciado": "Qual é a sequência do caminho para a ordenação?",
+      "enunciado": "Por que o Manual diz que o pastor deve \"equipar os santos\"?",
       "alternativas": [
-        "Ministro leigo, presbítero, ministro local",
-        "Eleição pela igreja local direto para presbítero",
-        "Ministro local, recomendação da Junta, ministro licenciado pelo distrito, ordenação eleita pela Assembleia Distrital",
-        "Ordenação, ministro licenciado, ministro local"
+        "Porque o pastor é apenas um administrador, e o ministério cabe aos leigos",
+        "Porque o pastor deve delegar a pregação para se dedicar à administração",
+        "Porque todos os cristãos são ministros de Cristo, e o pastor não ministra sozinho",
+        "Porque os leigos treinados devem substituir o pastor nas funções principais da igreja"
       ],
       "correta": 2,
-      "comentario": "O candidato começa como ministro local (licença da Junta), é recomendado à Assembleia Distrital, torna-se ministro licenciado após exame da Junta de Credenciais e depois é eleito para a ordenação."
+      "comentario": "O ¶503 e o ¶124.3 expressam o ministério de todos."
     },
     {
-      "enunciado": "Quem aprova a licença de ministro local (¶523)?",
+      "enunciado": "Depois de dois anos como ministro local, o que é exigido para renovar a licença?",
       "alternativas": [
-        "O superintendente geral sozinho",
-        "A Assembleia Geral",
-        "A Junta Internacional de Educação",
-        "A Junta da Igreja, por recomendação do pastor"
+        "Nada: a licença de ministro local é permanente depois de concedida pela Junta",
+        "A ordenação como presbítero pela assembleia distrital",
+        "Uma nova eleição pela Assembleia Geral a cada quadriênio",
+        "Ao menos duas disciplinas do programa ou aprovação escrita do superintendente"
       ],
       "correta": 3,
-      "comentario": "A Junta da Igreja aprova, por recomendação do pastor (com aprovação do superintendente se o pastor não for ordenado). A licença vale por um ano."
+      "comentario": "O ¶523 prevê essa exigência após dois anos."
     }
   ]
 }

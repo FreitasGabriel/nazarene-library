@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 4",
   "questoes": [
     {
-      "enunciado": "Por que, para Wesley, o testemunho direto do Espírito vem antes do testemunho do nosso espírito?",
+      "enunciado": "Uma pessoa sente fortes impressões espirituais, mas vive sem amor nem obediência. Que erro Wesley chamaria isso?",
       "alternativas": [
-        "Porque o testemunho direto é mais emocional",
-        "Porque o testemunho indireto não tem valor",
+        "Formalismo: ter só a aparência exterior de piedade",
+        "Legalismo: confiar em regras externas",
+        "Entusiasmo: confiar em impressões sem fruto",
+        "Quietismo: abandonar os meios de graça"
+      ],
+      "correta": 2,
+      "comentario": "O testemunho do Espírito vem com o testemunho do nosso espírito, que percebe o fruto."
+    },
+    {
+      "enunciado": "Outra pessoa frequenta tudo e cumpre todos os rituais, mas nunca experimentou a graça. Que erro é esse?",
+      "alternativas": [
+        "Formalismo: ter só a aparência, sem experiência",
+        "Entusiasmo: confiar em impressões sem nenhum fruto",
+        "Antinomianismo: desprezar a lei moral",
+        "Pelagianismo: confiar no esforço humano"
+      ],
+      "correta": 0,
+      "comentario": "Os dois testemunhos juntos protegem contra entusiasmo e formalismo."
+    },
+    {
+      "enunciado": "Um novo crente não tem certeza plena da salvação e teme não estar salvo. Como o Wesley maduro o orientaria?",
+      "alternativas": [
+        "Pode haver fé justificadora antes da plena certeza; esta é privilégio normal, mas sua falta não prova perdição",
+        "A certeza da salvação só vem na hora da morte, e antes disso o crente vive na dúvida",
+        "A certeza da salvação depende da aprovação da igreja, que confirma a conversão do crente",
+        "Sem a certeza plena não há salvação, porque o testemunho do Espírito é a própria fé"
+      ],
+      "correta": 0,
+      "comentario": "Wesley amadureceu nesse ponto e passou a acolher quem ainda não tinha plena certeza."
+    },
+    {
+      "enunciado": "Por que o testemunho direto do Espírito vem antes do testemunho do nosso espírito?",
+      "alternativas": [
+        "Porque o testemunho indireto, pelos frutos, não tem valor algum",
+        "Porque é mais emocional e por isso convence mais o crente",
         "Porque não podemos amar a Deus antes de saber que ele nos ama",
-        "Porque o testemunho do nosso espírito só vem após a morte"
+        "Porque o nosso espírito não percebe nada da obra de Deus"
       ],
       "correta": 2,
-      "comentario": "O testemunho direto é uma impressão interior de que Deus nos aceitou. Ele vem primeiro porque o nosso amor é resposta ao amor de Deus."
+      "comentario": "Nosso amor é resposta ao amor de Deus, comunicado pelo Espírito."
     },
     {
-      "enunciado": "Quais dois erros os testemunhos direto e indireto, juntos, ajudam a evitar?",
+      "enunciado": "Qual é o critério wesleyano para avaliar uma manifestação espiritual extraordinária?",
       "alternativas": [
-        "O entusiasmo e o formalismo",
-        "O legalismo e o ascetismo",
-        "O ateísmo e o deísmo",
-        "O pelagianismo e o calvinismo"
-      ],
-      "correta": 0,
-      "comentario": "O entusiasmo confia em impressões sem fruto; o formalismo tem só a aparência, sem experiência. Os dois testemunhos juntos protegem contra ambos."
-    },
-    {
-      "enunciado": "Como Wesley amadureceu sua visão sobre a segurança da salvação?",
-      "alternativas": [
-        "Reconheceu que alguém pode ter fé justificadora antes de ter plena certeza",
-        "Passou a ensinar que a certeza vem só na morte",
-        "Passou a negar a segurança da salvação",
-        "Concluiu que só os ministros podem ter certeza"
-      ],
-      "correta": 0,
-      "comentario": "A segurança é privilégio normal do crente, mas sua ausência não prova que a pessoa não é salva."
-    },
-    {
-      "enunciado": "Qual é o critério wesleyano para avaliar qualquer experiência espiritual?",
-      "alternativas": [
-        "A intensidade da emoção",
-        "A presença de manifestações extraordinárias",
+        "A aprovação de um líder carismático reconhecido",
+        "A intensidade da emoção sentida durante o culto",
         "O fruto do Espírito, especialmente o amor",
-        "A aprovação do grupo"
+        "A quantidade de pessoas impactadas pelo ministério"
       ],
       "correta": 2,
-      "comentario": "Wesley desconfiava de manifestações extraordinárias sem mudança de caráter. O teste do Espírito é o fruto, sobretudo o amor."
-    },
-    {
-      "enunciado": "Qual é o papel do Espírito Santo na salvação, segundo o capítulo?",
-      "alternativas": [
-        "Age apenas depois da inteira santificação",
-        "Age somente nos sacramentos",
-        "Aplica na vida das pessoas a obra realizada por Cristo: convence, regenera, santifica e consola",
-        "Substitui a obra de Cristo"
-      ],
-      "correta": 2,
-      "comentario": "Cristo realizou a obra da salvação; o Espírito a aplica. Ele é chamado Santo porque torna santos."
+      "comentario": "Wesley desconfiava de manifestações sem mudança de caráter. O teste do Espírito é o amor."
     }
   ]
 }

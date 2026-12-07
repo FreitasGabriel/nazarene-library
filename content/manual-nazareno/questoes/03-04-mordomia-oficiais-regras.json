@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte III, Mordomia, Oficiais, Regras de Ordem e Emenda (¶32–35)",
   "questoes": [
     {
-      "enunciado": "Onde o membro deve entregar o dízimo, segundo o ¶32.1?",
+      "enunciado": "Um membro prefere enviar seu dízimo a um ministério de TV em vez da igreja local. O que o ¶32.1 orienta?",
       "alternativas": [
-        "Na igreja local de que é membro, como obrigação mínima, somado a ofertas voluntárias",
-        "Diretamente ao distrito",
-        "Em qualquer ministério que preferir",
-        "Apenas em projetos missionários"
+        "O dízimo vai para a igreja local da qual se é membro e tem prioridade sobre outras ofertas",
+        "Qualquer ministério cristão sério pode receber o dízimo do membro",
+        "O dízimo deve ser enviado direto para o distrito, que depois o distribui entre as igrejas locais",
+        "O dízimo é opcional, e cada membro decide para onde enviar sua contribuição"
       ],
       "correta": 0,
-      "comentario": "O dízimo na Casa do Tesouro é entregue na igreja local de que se é membro e tem prioridade sobre outras formas de contribuição."
+      "comentario": "A igreja local é a \"casa do tesouro\". Ofertas voluntárias podem ir a outros ministérios, mas o dízimo tem prioridade."
     },
     {
-      "enunciado": "Qual é uma exigência para os oficiais da igreja local, segundo o ¶33?",
+      "enunciado": "Uma igreja faz rifas e bingos para arrecadar recursos. À luz do ¶32.2, como avaliar isso?",
       "alternativas": [
-        "Ser ministro licenciado",
-        "Ter formação teológica superior",
-        "Ser membro há pelo menos dez anos",
-        "Professar a experiência da inteira santificação, com vida que testemunhe a graça"
+        "É indiferente, desde que haja prestação de contas clara à congregação",
+        "É obrigatório em tempos de crise financeira da igreja local",
+        "É recomendado, por trazer recursos sem depender só dos dízimos",
+        "Deve evitar métodos que desonrem o Evangelho ou discriminem os pobres"
       ],
       "correta": 3,
-      "comentario": "Os oficiais devem ser membros ativos, professar a inteira santificação, estar de acordo com as doutrinas e o governo, ser fiéis na frequência, no serviço e nos dízimos, e estar envolvidos na missão."
+      "comentario": "O ¶32.2 proíbe métodos que desonrem o Evangelho. O ¶29.5 também rejeita jogos de azar."
     },
     {
-      "enunciado": "Que regras parlamentares as reuniões da igreja seguem (¶34)?",
+      "enunciado": "Por que o ¶33 pede que oficiais professem a experiência da inteira santificação?",
       "alternativas": [
-        "O regimento do congresso nacional de cada país",
-        "As Regras de Ordem de Robert, na última edição revisada",
-        "Regras criadas por cada pastor",
-        "O direito canônico"
+        "Porque só pessoas santificadas podem frequentar os cultos da igreja",
+        "A liderança deve testemunhar a graça e estar de acordo com a identidade de santidade",
+        "Porque a experiência de santificação substitui a competência técnica exigida para a função",
+        "Porque é uma exigência da lei civil para os dirigentes de associações"
       ],
       "correta": 1,
-      "comentario": "As reuniões seguem as leis aplicáveis, o Manual e, nos procedimentos parlamentares, as Regras de Ordem de Robert."
+      "comentario": "Os oficiais devem testemunhar a graça, estar em harmonia com doutrina e governo, ser fiéis e envolvidos na missão."
     },
     {
-      "enunciado": "Como o Pacto de Conduta Cristã pode ser emendado (¶35)?",
+      "enunciado": "Por que o Pacto de Conduta Cristã pode ser emendado com mais facilidade do que a Constituição?",
       "alternativas": [
-        "Por maioria simples de qualquer assembleia distrital",
-        "Por decisão da Junta de Superintendentes Gerais",
-        "Da mesma forma que a Constituição, com ratificação das assembleias distritais",
-        "Por dois terços dos votos dos membros presentes numa Assembleia Geral, sem ratificação distrital"
+        "Porque é menos importante que a Constituição e pode ser ignorado",
+        "Porque não foi aprovado pela Assembleia Geral, apenas pela Junta Geral entre assembleias",
+        "Porque vale apenas para ministros, e não para os membros leigos",
+        "Para atualizar a orientação ética a novos contextos sem ratificação distrital"
       ],
       "correta": 3,
-      "comentario": "Diferentemente da Constituição, o Pacto de Conduta Cristã muda com dois terços da Assembleia Geral, sem ratificação distrital. Isso permite atualizar a orientação ética para novos contextos."
+      "comentario": "O ¶35 exige dois terços da Assembleia Geral, sem ratificação das assembleias distritais."
     },
     {
-      "enunciado": "Qual princípio fundamenta a mordomia cristã no ¶32?",
+      "enunciado": "Qual princípio fundamenta todo o ¶32 sobre mordomia?",
       "alternativas": [
-        "A mordomia vale apenas para o dinheiro",
-        "A igreja é dona dos bens de seus membros",
-        "Deus é dono de tudo, e nós somos seus mordomos, prestando contas a ele",
-        "Cada pessoa é dona absoluta de seus bens"
+        "A igreja é dona dos bens dos membros e orienta seu uso",
+        "Cada pessoa é dona absoluta dos bens que conquistou com o próprio esforço",
+        "Deus é dono de tudo, e somos mordomos que prestarão contas a ele",
+        "A mordomia cristã diz respeito apenas ao uso do dinheiro"
       ],
       "correta": 2,
-      "comentario": "Deus é dono de tudo; somos mordomos da vida e dos bens e prestaremos contas a ele. Por isso trazemos fielmente dízimos e ofertas."
+      "comentario": "A mordomia abrange vida e bens. Daí vem o dever de dízimos, ofertas e sustento do ministério."
     }
   ]
 }

@@ -2,59 +2,60 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. VIII",
   "questoes": [
     {
-      "enunciado": "O que a fé cristã afirma sobre a criação, contra as teorias materialista e panteísta?",
+      "enunciado": "Alguém diz: \"Tudo é Deus: as árvores, os rios e nós mesmos.\" Qual teoria Wiley rejeita aqui?",
       "alternativas": [
-        "A matéria é eterna e sempre existiu",
-        "Deus criou livremente, a partir do nada, por sua palavra",
-        "O mundo é uma extensão da substância de Deus",
-        "Deus apenas organizou uma matéria que já existia sem ele"
+        "A materialista, que torna a matéria eterna e dispensa um Criador",
+        "A da emanação ou panteísta, que confunde o mundo com a substância de Deus",
+        "A da criação a partir do nada, pela palavra livre e soberana de Deus no princípio",
+        "A doutrina da providência, pela qual Deus governa o que criou"
       ],
       "correta": 1,
-      "comentario": "Wiley rejeita teorias que deixam Deus de fora (materialismo) ou o confundem com o mundo (emanação/panteísmo). A fé cristã afirma a criação livre, a partir do nada."
+      "comentario": "O panteísmo confunde Deus com o mundo. A fé cristã afirma que Deus criou livremente, a partir do nada, e é distinto da criação."
     },
     {
-      "enunciado": "Qual teoria sobre a origem do universo afirma que o mundo seria uma extensão da própria substância de Deus?",
+      "enunciado": "Um aluno pergunta se crer na criação exige rejeitar toda descoberta científica. Qual é a posição de Wiley e do Manual?",
       "alternativas": [
-        "Materialista",
-        "Emanação ou panteísta",
-        "Criação contínua",
-        "Criação a partir do nada"
+        "Sim: toda ciência sobre as origens deve ser rejeitada pelo cristão como contrária à Bíblia",
+        "A narrativa bíblica, bem lida, não conflita com fatos estabelecidos; rejeita-se a leitura que exclui o Criador",
+        "A Bíblia deve ser reinterpretada sempre que a ciência mudar suas conclusões sobre as origens",
+        "A criação é só um símbolo religioso, sem realidade histórica, e por isso não há conflito"
       ],
       "correta": 1,
-      "comentario": "A teoria da emanação, ou panteísta, confunde Deus com o mundo. A materialista torna a matéria eterna; a criação contínua dissolve a distinção entre criar e preservar."
+      "comentario": "Wiley lê Gênesis 1 como hino da criação e defende que não há conflito com fatos bem estabelecidos. O Manual (¶924) está aberto às explicações científicas, mas rejeita qualquer leitura que negue Deus como Criador.",
+      "fonte": "Wiley & Culbertson, cap. VIII; Manual 2023, ¶924"
     },
     {
-      "enunciado": "Como o capítulo descreve a criação em relação à Trindade?",
+      "enunciado": "Uma pessoa crê que Deus criou o mundo, mas acha que ele não acompanha a vida das pessoas. Que aspecto da relação contínua de Deus com o mundo ela ignora?",
       "alternativas": [
-        "Só o Pai participou da criação",
-        "O Espírito criou o mundo material e o Pai o espiritual",
-        "O Pai cria por meio do Filho, no poder do Espírito",
-        "O Filho foi a primeira coisa criada"
+        "A criação a partir do nada, pela qual Deus deu início a todas as coisas no princípio",
+        "A existência dos anjos, que servem a Deus no governo do mundo",
+        "O governo ou providência, pelo qual Deus conduz tudo para seus propósitos",
+        "A eternidade de Deus, que existia antes de todas as coisas criadas"
       ],
       "correta": 2,
-      "comentario": "A criação é obra do Deus trino: o Pai cria por meio do Filho (o Logos, João 1), no poder do Espírito."
+      "comentario": "Depois de criar, Deus conserva o universo, preserva as criaturas e governa a história, respeitando a liberdade das criaturas morais."
     },
     {
-      "enunciado": "Qual a diferença entre conservação e governo na relação contínua de Deus com o mundo?",
+      "enunciado": "Qual a diferença entre criação primária e criação secundária, segundo o capítulo?",
       "alternativas": [
-        "São sinônimos",
-        "Conservação é manter o universo existindo; governo é conduzir tudo para seus propósitos, respeitando a liberdade das criaturas morais",
-        "Conservação é o juízo final; governo é a criação",
-        "Governo elimina a liberdade das criaturas"
+        "Primária é a criação dos anjos; secundária é a criação dos seres humanos",
+        "Primária é trazer à existência; secundária é dar forma ao que já existe",
+        "Primária é obra do Pai; secundária é obra do Espírito sobre as águas",
+        "Primária é a criação material; secundária é a criação do mundo espiritual"
       ],
       "correta": 1,
-      "comentario": "Wiley distingue conservação (manter o universo existindo), preservação (cuidar das criaturas) e governo ou providência (conduzir tudo a seus propósitos sem anular a liberdade)."
+      "comentario": "Wiley usa essa distinção ao discutir os \"dias\" de Gênesis 1: trazer à existência a partir do nada e organizar o que já foi criado."
     },
     {
-      "enunciado": "Como o capítulo apresenta Satanás?",
+      "enunciado": "Alguém afirma que o mundo é uma luta eterna entre dois deuses iguais, um bom e um mau. Como o capítulo responde?",
       "alternativas": [
-        "Como ser criado que caiu e se opõe a Deus, mas não é igual a ele",
-        "Como um anjo que nunca pecou",
-        "Como um deus eterno do mal, igual a Deus",
-        "Como apenas um símbolo sem existência real"
+        "Satanás é um ser criado que caiu; ele se opõe a Deus, mas não é igual a ele",
+        "Satanás é apenas um símbolo do mal humano, sem existência pessoal real",
+        "Deus criou Satanás mau desde o princípio, para servir de prova aos homens",
+        "O mal é eterno como Deus, e os dois princípios disputam o mundo desde sempre"
       ],
       "correta": 0,
-      "comentario": "Satanás é criatura, não um princípio eterno do mal. Ele caiu e se opõe a Deus, mas não é igual a ele. Os anjos fiéis servem a Deus e aos herdeiros da salvação."
+      "comentario": "Satanás é criatura, não um princípio eterno. Ele caiu e se opõe a Deus, mas não tem a mesma natureza nem o mesmo poder."
     }
   ]
 }

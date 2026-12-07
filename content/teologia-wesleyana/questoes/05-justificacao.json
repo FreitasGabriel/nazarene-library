@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 5",
   "questoes": [
     {
-      "enunciado": "Qual é, para Wesley, a única condição necessária e suficiente da justificação?",
+      "enunciado": "Alguém diz: \"Primeiro preciso melhorar minha vida para depois pedir perdão a Deus.\" Como Wesley responde?",
       "alternativas": [
-        "O batismo",
-        "O arrependimento completo com reparação de todos os danos",
-        "A fé",
-        "As boas obras"
+        "Basta o batismo recebido na infância, que já garante o perdão dos pecados",
+        "O perdão depende da igreja, que o declara depois de ouvir a confissão completa do pecador",
+        "Deus justifica o ímpio; a fé é a única condição, sem precisar tornar-se bom antes",
+        "É preciso melhorar primeiro de vida, e o perdão vem como prêmio pelo esforço"
       ],
       "correta": 2,
-      "comentario": "Só a fé é condição necessária e suficiente. Os frutos do arrependimento são esperados se houver tempo e oportunidade, mas não são a causa do perdão."
+      "comentario": "Com base em Romanos 4.5, Wesley ensina que quem é justificado é o ímpio, pela fé."
     },
     {
-      "enunciado": "Quem é justificado, segundo Wesley (Romanos 4.5)?",
+      "enunciado": "Os frutos do arrependimento são a causa do perdão, segundo Wesley?",
       "alternativas": [
-        "Somente quem foi batizado na infância",
-        "Somente quem já vive em santidade",
-        "Quem acumulou boas obras suficientes",
-        "O ímpio, e não quem já se tornou bom"
+        "Sim: sem as boas obras feitas antes não há perdão para o pecador",
+        "Sim: as boas obras pagam parte da dívida do pecador diante de Deus",
+        "Não, porque as boas obras não são necessárias em nenhum caso, nem antes nem depois da fé",
+        "Não: são esperados \"se houver tempo e oportunidade\", mas a causa é o mérito de Cristo"
       ],
       "correta": 3,
-      "comentario": "Deus justifica o ímpio. Ninguém precisa tornar-se bom antes de ser perdoado: a justificação é graça livre, obra só de Deus."
+      "comentario": "A fé é a única condição; o mérito de Cristo é a causa. Os frutos acompanham o arrependimento sincero."
     },
     {
-      "enunciado": "Qual destas descreve a fé cristã que justifica, na distinção de Wesley?",
+      "enunciado": "Uma pessoa crê que Jesus existiu, morreu e ressuscitou, mas não confia nele. Na classificação de Wesley, que fé é essa?",
       "alternativas": [
-        "Crer em fatos sobre Cristo, sem confiança",
-        "Aceitar os credos da igreja",
-        "A confiança pessoal de que Cristo morreu por mim e me reconciliou com Deus",
-        "Crer que Deus existe e recompensa"
+        "A fé perfeita, que já não tem nenhuma dúvida",
+        "A fé do pagão, que crê em Deus sem conhecer a Cristo",
+        "A fé do demônio: crer em fatos sobre Cristo sem confiança",
+        "A fé cristã, que crê nos fatos do Evangelho"
       ],
       "correta": 2,
-      "comentario": "Wesley distinguia a fé do pagão (crer que Deus existe), a do demônio (crer em fatos sobre Cristo sem confiança) e a fé cristã, que é confiança pessoal em Cristo."
+      "comentario": "A fé cristã é confiança pessoal de que Cristo morreu \"por mim\". É isso que separa o \"quase cristão\" do \"cristão completo\"."
     },
     {
-      "enunciado": "Como Wesley chamava o estado de quem já busca a Deus, mas ainda vive sob medo, antes da justificação?",
+      "enunciado": "Em que ponto Wesley diverge de Calvino, apesar de concordar na justificação pela fé?",
       "alternativas": [
-        "Espírito de adoção",
-        "Estado de glória",
-        "Espírito de escravidão",
-        "Perfeição cristã"
+        "Na autoridade suprema da Bíblia sobre a tradição",
+        "Na doutrina da Trindade e na divindade de Cristo, o Filho eterno",
+        "Na predestinação e na relação entre justificação e santificação",
+        "Na justificação pela graça mediante a fé somente"
       ],
       "correta": 2,
-      "comentario": "Depois da graça preveniente vêm a graça convincente e o arrependimento. Nesse estado, que Wesley chamava de espírito de escravidão, a pessoa busca a Deus, mas ainda sob medo."
+      "comentario": "Wesley disse não estar \"um fio de cabelo\" de Calvino na justificação; as diferenças estão em outros pontos."
     },
     {
-      "enunciado": "Em que ponto Wesley disse não estar um fio de cabelo de Calvino?",
+      "enunciado": "Por que a justificação é chamada de \"porta de entrada, não o fim do caminho\"?",
       "alternativas": [
-        "Na perseverança dos santos",
-        "Na predestinação",
-        "Na doutrina da justificação pela graça mediante a fé",
-        "Na relação entre justificação e santificação"
+        "Porque a justificação é incompleta e precisa ser repetida a cada novo pecado",
+        "Porque, depois da justificação, a salvação passa a depender das obras do crente",
+        "Porque o Deus que perdoa também quer transformar, e a santificação continua a obra",
+        "Porque a justificação só vale até a morte, e a santificação vale para a eternidade"
       ],
       "correta": 2,
-      "comentario": "Na justificação Wesley está alinhado com a Reforma. As diferenças surgem na predestinação e na relação entre justificação e santificação."
+      "comentario": "A justificação liberta da tentativa de merecer o amor de Deus e abre o caminho da santificação."
     }
   ]
 }

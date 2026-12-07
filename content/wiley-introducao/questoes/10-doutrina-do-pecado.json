@@ -2,59 +2,60 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. X",
   "questoes": [
     {
-      "enunciado": "Por que o estado de prova em que o ser humano foi criado era necessário?",
+      "enunciado": "Alguém pergunta: \"Por que Deus não criou pessoas incapazes de pecar?\" Qual é a resposta de Wiley?",
       "alternativas": [
-        "Porque Deus queria que o ser humano caísse",
-        "Porque Satanás exigiu esse direito",
-        "Porque o ser humano foi criado mau",
-        "Porque sem a possibilidade de escolher não haveria amor nem obediência verdadeiros"
+        "Porque Deus queria que o ser humano caísse para depois mostrar sua graça",
+        "Porque Deus não tinha poder suficiente para impedir a escolha humana",
+        "Porque o pecado é necessário para que a criação fique completa e equilibrada entre bem e mal",
+        "Sem a possibilidade real de escolha não haveria amor nem obediência verdadeiros"
       ],
       "correta": 3,
-      "comentario": "O ser humano foi criado livre. Sem possibilidade real de escolha, não haveria amor nem obediência verdadeiros."
+      "comentario": "O ser humano foi criado livre e colocado num estado de prova. O pecado veio da livre escolha das criaturas, não de uma necessidade da criação."
     },
     {
-      "enunciado": "Como Wiley descreve a natureza da depravação herdada?",
+      "enunciado": "Um irmão inteiramente santificado ainda erra cálculos, esquece compromissos e fica doente. Que distinção de Wiley explica isso?",
       "alternativas": [
-        "Uma substância má presente no corpo físico",
-        "Apenas o mau exemplo dos pais",
-        "Privação da imagem moral e a corrupção que dela resulta, não uma substância má no corpo",
-        "Uma doença genética comum"
+        "Culpa (que o perdão remove) e pena (que permanece até o juízo final)",
+        "Pecado pessoal (que gera culpa) e pecado social (que não gera culpa)",
+        "Depravação (pode ser purificada) e fraqueza (limitações que ficam até a glorificação)",
+        "Imagem natural (que se perdeu na queda) e imagem política (que permaneceu intacta)"
       ],
       "correta": 2,
-      "comentario": "A depravação é a falta da imagem moral (santidade original) e a corrupção resultante. Não é uma coisa física no corpo."
+      "comentario": "A purificação do coração não elimina limitações humanas. Essa distinção é a base da inteira santificação."
     },
     {
-      "enunciado": "Por que é importante distinguir depravação de fraqueza?",
+      "enunciado": "Por que Wiley insiste que a depravação não é uma \"substância má\" no corpo?",
       "alternativas": [
-        "Porque a depravação não tem remédio",
-        "Porque as fraquezas são pecados voluntários",
-        "Porque a corrupção moral pode ser purificada nesta vida, enquanto as fraquezas e limitações permanecem até a glorificação",
-        "Porque as fraquezas são piores que a depravação"
+        "Porque a depravação está só nas ações externas, e não no interior ou na natureza da pessoa",
+        "Porque a depravação não existe de fato; é só uma forma de falar do pecado",
+        "Porque é a privação da imagem moral e a corrupção que dela resulta, e não algo físico",
+        "Porque o corpo é bom por natureza e a alma é que é má desde a criação"
       ],
       "correta": 2,
-      "comentario": "Essa distinção é a base da inteira santificação: Deus purifica o coração do pecado original nesta vida, mas limitações e fraquezas humanas continuam até a glorificação."
+      "comentario": "Entender a depravação como privação evita tratar o corpo como mau e explica como Deus pode purificar o coração."
     },
     {
-      "enunciado": "Qual a diferença entre culpa e pena como consequências do pecado?",
+      "enunciado": "A Bíblia usa termos como \"errar o alvo\", \"transgressão\" e \"rebeldia\". Como Wiley resume a natureza do pecado?",
       "alternativas": [
-        "Não há diferença",
-        "Culpa é um sentimento; pena é o remorso",
-        "Culpa vem só do pecado original; pena só do pecado pessoal",
-        "Culpa é a responsabilidade pessoal diante de Deus; pena é a morte espiritual, física e eterna sem redenção"
+        "Apenas a quebra de regras religiosas estabelecidas pela tradição",
+        "Somente ignorância, que pode ser corrigida por meio da boa educação moral",
+        "Um defeito físico herdado, transmitido de geração em geração",
+        "Oposição à vontade de Deus e, no fundo, falta de amor e de confiança"
       ],
       "correta": 3,
-      "comentario": "A culpa é a responsabilidade diante de Deus pelo pecado; a pena é a consequência: morte espiritual, física e eterna, se não houver redenção."
+      "comentario": "Os termos bíblicos apontam para algo mais profundo que atos isolados: oposição a Deus, falta de amor e de confiança."
     },
     {
-      "enunciado": "Onde o pecado começou, segundo o capítulo?",
+      "enunciado": "O pecado original e o pecado pessoal geram culpa da mesma maneira? Segundo Wiley e o Artigo V:",
       "alternativas": [
-        "Na matéria, que é má em si mesma",
-        "Em Deus, como parte do plano da criação",
-        "Num ser espiritual criado bom que se rebelou: Satanás",
-        "Somente na escolha de Eva"
+        "Sim: os dois geram a mesma culpa desde o nascimento e exigem o mesmo perdão",
+        "Não: só o pecado original gera culpa, e o pessoal é apenas consequência dele",
+        "Não: o original é propensão herdada sem culpa até rejeitar o remédio; o pessoal é violação voluntária",
+        "Sim, os dois geram culpa diante de Deus, mas o batismo infantil remove as duas de uma só vez"
       ],
       "correta": 2,
-      "comentario": "O pecado não começou com Deus nem é necessidade da criação. Surgiu primeiro na rebelião de Satanás e entrou no mundo pela livre escolha de Adão e Eva."
+      "comentario": "Wiley e o Artigo V fazem a mesma distinção. Ela sustenta a doutrina de que Deus perdoa o pecado pessoal e purifica o original.",
+      "fonte": "Wiley & Culbertson, cap. X; Artigos de Fé, V"
     }
   ]
 }

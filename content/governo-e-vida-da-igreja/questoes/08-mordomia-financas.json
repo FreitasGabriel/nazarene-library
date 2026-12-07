@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Mordomia e finanças (¶32, ¶139)",
   "questoes": [
     {
-      "enunciado": "O que é a casa do tesouro, segundo o ¶32.1?",
+      "enunciado": "Uma igreja retém por meses os valores do Fundo de Evangelismo Mundial para pagar contas locais. O que o Manual orienta?",
       "alternativas": [
-        "Qualquer ministério cristão",
-        "O escritório do tesoureiro geral",
-        "A Fundação da Igreja do Nazareno",
-        "A igreja local, onde o membro entrega o dízimo"
+        "Pode usar os valores agora e devolvê-los até o fim do ano",
+        "O fundo é opcional, e a igreja local decide se repassa ou não",
+        "Pode reter os valores enquanto houver necessidade local urgente na congregação",
+        "Os valores devem ser enviados de imediato ao tesoureiro geral (¶125.9)"
       ],
       "correta": 3,
-      "comentario": "A igreja local é a casa do tesouro. O dízimo (10% dos proventos) é a obrigação mínima e tem prioridade sobre outras ofertas."
+      "comentario": "O pastor deve garantir o envio imediato do FEM e dos valores distritais."
     },
     {
-      "enunciado": "Para onde é enviado o Fundo de Evangelismo Mundial?",
+      "enunciado": "Um membro diz: \"Mordomia é só sobre dinheiro.\" Como o ¶32 amplia isso?",
       "alternativas": [
-        "Ao tesoureiro geral, de imediato",
-        "Ao tesoureiro distrital",
-        "Fica na igreja local",
-        "Às instituições de ensino"
+        "Somos mordomos da vida e dos bens: tempo, dons, corpo e criação",
+        "Concorda: mordomia cristã diz respeito apenas ao dinheiro e aos dízimos",
+        "Diz que mordomia trata só do cuidado com o templo e o patrimônio",
+        "Diz que mordomia é responsabilidade só do tesoureiro e da Junta"
       ],
       "correta": 0,
-      "comentario": "O Fundo de Evangelismo Mundial, levantado via MNI, vai ao tesoureiro geral; o Fundo de Ministérios Distritais vai ao tesoureiro distrital (¶125.9; ¶140)."
+      "comentario": "Deus é dono de tudo; a mordomia abrange toda a vida."
     },
     {
-      "enunciado": "Qual destes é um controle financeiro pedido pelo Manual à Junta da Igreja (¶139)?",
+      "enunciado": "O tesoureiro indicado é o filho do pastor. O que o Manual diz?",
       "alternativas": [
-        "Remuneração do pastor revista a cada dez anos",
-        "Auditoria ou exame independente das contas",
-        "Tesoureiro obrigatoriamente da família do pastor",
-        "Contagem das ofertas por uma só pessoa"
+        "É obrigatório quando a igreja tem recursos guardados no banco",
+        "Não é permitido, salvo aprovação do superintendente e da Junta Consultiva",
+        "É proibido em qualquer caso, mesmo com aprovação do distrito",
+        "É permitido sem restrição, desde que a Junta da Igreja aprove por maioria"
       ],
       "correta": 1,
-      "comentario": "Os controles incluem orçamento anual, contabilidade apresentada nas reuniões, contagem por pelo menos duas pessoas, auditoria, tesoureiro fora da família direta do pastor e revisão anual da remuneração pastoral."
+      "comentario": "O ¶139.20 protege a transparência financeira."
     },
     {
-      "enunciado": "Que métodos de arrecadação o ¶32.2 pede que as igrejas evitem?",
+      "enunciado": "Por que as igrejas devem distribuir recursos entre os programas local, distrital, geral e educacional?",
       "alternativas": [
-        "Qualquer oferta voluntária",
-        "Doações planejadas em testamento",
-        "Ofertas missionárias",
-        "Os que desonrem o Evangelho, manchem a igreja ou discriminem os pobres"
+        "Porque a igreja local não precisa de todos os recursos que recebe",
+        "Para reduzir a autonomia das igrejas locais em relação ao distrito e à igreja geral",
+        "Por exigência da lei civil sobre as associações religiosas",
+        "Porque a missão é responsabilidade partilhada no governo representativo"
       ],
       "correta": 3,
-      "comentario": "O ¶32.2 proíbe métodos que desonrem o Evangelho ou discriminem os pobres e pede distribuição proporcional dos recursos entre os programas local, distrital, geral e educacional."
+      "comentario": "Cada congregação participa da missão global, do distrito e da educação."
     },
     {
-      "enunciado": "Por que o Manual pede controles financeiros na igreja local?",
+      "enunciado": "Uma família deseja deixar parte da herança para a obra de Deus. Qual orientação do ¶32 se aplica?",
       "alternativas": [
-        "Para reduzir as ofertas",
-        "Porque presume que os líderes são desonestos",
-        "Apenas para cumprir exigências do governo",
-        "Para proteger as pessoas que servem e honrar quem oferta, e não por desconfiança"
+        "A herança deve ir toda para a igreja local, conforme o Pacto de Conduta",
+        "A igreja não aceita heranças, para evitar conflitos com a família do membro falecido",
+        "O dízimo sobre a herança deve ser pago pelo membro antes da sua morte",
+        "Doações planejadas por testamento, inclusive pela Fundação da Igreja do Nazareno"
       ],
       "correta": 3,
-      "comentario": "Os controles não indicam desconfiança: protegem quem serve e honram quem oferta."
+      "comentario": "O ¶32.4 incentiva o planejamento do testamento lembrando dos ministérios da igreja."
     }
   ]
 }

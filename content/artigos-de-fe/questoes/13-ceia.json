@@ -2,60 +2,60 @@
   "fonte": "Artigos de Fé, XIII (Manual 2023, ¶13)",
   "questoes": [
     {
-      "enunciado": "Como Cristo está presente na Ceia do Senhor, segundo o Artigo XIII?",
+      "enunciado": "Um membro diz: \"A Ceia é só uma lembrança do que Jesus fez.\" Como o Artigo XIII responde?",
       "alternativas": [
-        "Presente apenas se o ministro for ordenado há muitos anos",
-        "Não está presente; a Ceia é só lembrança",
-        "Presente pelo Espírito",
-        "Fisicamente, pela transformação do pão e do vinho"
+        "Ele tem razão: a Ceia é apenas memorial, uma lembrança do sacrifício de Cristo",
+        "O pão e o vinho se transformam no corpo e no sangue físicos de Cristo",
+        "É meio de graça em que Cristo está presente pelo Espírito, e não apenas memória",
+        "Cristo está presente só quando o ministro que preside é ordenado há muitos anos"
       ],
       "correta": 2,
-      "comentario": "A Ceia é meio de graça em que Cristo está presente pelo Espírito. O artigo a apresenta como encontro real com Cristo, e não como mera lembrança."
+      "comentario": "O artigo apresenta a Ceia como encontro real com Cristo, presente pelo Espírito. Rejeita tanto o simples memorial quanto a transformação física dos elementos."
     },
     {
-      "enunciado": "Com que frequência o Artigo XIII convida os que têm fé em Cristo a participar da Ceia?",
+      "enunciado": "Uma igreja celebra a Ceia só uma vez por ano para \"não banalizar\". O que o Artigo XIII e o Manual orientam?",
       "alternativas": [
-        "Somente quando houver um bispo presente",
-        "Apenas na Páscoa",
-        "Tão frequentemente quanto possível",
-        "Uma vez por ano"
+        "Uma vez por ano é o ideal, pois a raridade ajuda a congregação a se preparar melhor",
+        "A frequência é indiferente, e cada congregação decide livremente conforme seu costume",
+        "Participar tão frequentemente quanto possível, e o pastor a celebra ao menos uma vez por trimestre",
+        "Celebrar só nas grandes datas, como Páscoa e Natal, para preservar o peso do sacramento"
       ],
       "correta": 2,
-      "comentario": "Os que têm fé em Cristo e amor pelos santos são convidados a participar tão frequentemente quanto possível. O Manual pede que o pastor a celebre ao menos uma vez por trimestre."
+      "comentario": "O artigo convida a participar tão frequentemente quanto possível, e o Manual pede ao menos uma celebração por trimestre.",
+      "fonte": "Artigos de Fé, XIII; Manual 2023, ¶124"
     },
     {
-      "enunciado": "Segundo o Manual, com que frequência mínima o pastor deve celebrar a Ceia do Senhor?",
+      "enunciado": "Um visitante de outra denominação, que crê em Cristo, pergunta se pode participar da Ceia. Segundo o Artigo XIII:",
       "alternativas": [
-        "Ao menos uma vez por trimestre",
-        "Somente quando a Junta decidir",
-        "Toda semana, obrigatoriamente",
-        "Ao menos uma vez por ano"
+        "Sim: são convidados os que têm fé em Cristo e amor pelos santos",
+        "Não: só membros da igreja local podem participar dela",
+        "Só se ele já tiver sido inteiramente santificado",
+        "Só depois de uma entrevista com o pastor e a Junta da Igreja local"
       ],
       "correta": 0,
-      "comentario": "O Manual pede que o pastor celebre a Ceia ao menos uma vez por trimestre, embora o artigo incentive a participação tão frequente quanto possível.",
-      "fonte": "Artigos de Fé, XIII; Manual 2023"
+      "comentario": "O convite é para todos os que participam pela fé em Cristo. O artigo não restringe a Ceia à membresia local."
     },
     {
-      "enunciado": "O que a Ceia do Senhor proclama, segundo o Artigo XIII?",
+      "enunciado": "Por que o Artigo XIII diz que proclamamos a morte do Senhor \"até que ele venha\"?",
       "alternativas": [
-        "A aliança de Deus com Abraão somente",
-        "A fundação da Igreja do Nazareno",
-        "Apenas o nascimento de Cristo",
-        "A vida, os sofrimentos, a morte sacrificial, a ressurreição de Cristo e a esperança de sua volta"
+        "Porque a Ceia deixa de ter sentido para o crente assim que ele morre",
+        "Porque a Ceia repete o sacrifício de Cristo a cada celebração, até que ele volte",
+        "Porque a Ceia só tem valor para a geração que estiver viva na volta de Cristo",
+        "Porque a Ceia olha para a obra passada de Cristo e também para a sua volta"
       ],
       "correta": 3,
-      "comentario": "A Ceia proclama toda a obra de Cristo: vida, sofrimentos, morte sacrificial, ressurreição e esperança de sua volta. Proclamamos a morte do Senhor até que ele venha."
+      "comentario": "A Ceia proclama vida, sofrimentos, morte, ressurreição e a esperança da volta. Ela não repete o sacrifício: proclama a obra realizada."
     },
     {
-      "enunciado": "Quem é convidado a participar da Ceia segundo o Artigo XIII?",
+      "enunciado": "Com que atitude a Ceia deve ser recebida, segundo o Artigo XIII?",
       "alternativas": [
-        "Somente os inteiramente santificados",
-        "Somente os membros da igreja local",
-        "Os que têm fé em Cristo e amor pelos santos",
-        "Qualquer pessoa, independentemente da fé"
+        "Com indiferença, por ser apenas um rito que a tradição preservou",
+        "Com medo, porque qualquer falha a torna perigosa para quem participa",
+        "Com reverência, para renovação na vida, na salvação e na unidade",
+        "Com pressa, para não alongar o culto e cansar a congregação"
       ],
       "correta": 2,
-      "comentario": "Todos são convidados a participar pela fé em Cristo. O artigo fala dos que têm fé em Cristo e amor pelos santos, sem restringir à membresia local."
+      "comentario": "O artigo pede reverência e destaca o propósito de renovação na vida, na salvação e na unidade da Igreja."
     }
   ]
 }

@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte VI, Categorias, Educação e Credenciais (¶503–539)",
   "questoes": [
     {
-      "enunciado": "Quantas ordens de ministério de pregação a Igreja do Nazareno reconhece (¶504)?",
+      "enunciado": "Um membro sente chamado para música e educação cristã por toda a vida, mas não para pregar. Que credencial se aplica?",
       "alternativas": [
-        "Duas: presbítero e diácono",
-        "Uma só: a de presbítero",
-        "Três: bispo, presbítero e diácono",
-        "Nenhuma ordem formal"
+        "Presbítero",
+        "Diácono ou diaconisa",
+        "Ministro local apenas",
+        "Nenhuma"
       ],
       "correta": 1,
-      "comentario": "Há uma só ordem de ministério de pregação, a de presbítero. O diácono é ordenado para ministérios que não envolvem chamada específica para a pregação."
+      "comentario": "O diácono é ordenado para ministérios vitalícios sem chamada específica para a pregação. O presbítero é o ministério de pregação."
     },
     {
-      "enunciado": "Quem concede a licença de ministro local (¶523)?",
+      "enunciado": "Um pastor bivocacional leigo quer celebrar a Ceia e um casamento na congregação. Pode?",
       "alternativas": [
-        "A Assembleia Geral",
-        "O superintendente geral",
-        "A Assembleia Distrital",
-        "A Junta da Igreja local, por um ano, com recomendação do pastor"
+        "Sim, se tiver concluído o certificado de ministro leigo",
+        "Sim, se a Junta da Igreja autorizar em reunião registrada em ata pelo secretário",
+        "Sim, se for membro da igreja local há mais de cinco anos",
+        "Não: o ministro leigo não administra sacramentos nem oficia casamentos"
       ],
       "correta": 3,
-      "comentario": "O ministro local é licenciado pela Junta da Igreja local. A licença de ministro licenciado (¶524) vem da Assembleia Distrital."
+      "comentario": "O certificado de ministro leigo permite muitas funções, mas não sacramentos nem casamentos."
     },
     {
-      "enunciado": "Qual destes é requisito para a ordenação como presbítero (¶526)?",
+      "enunciado": "Qual é a ordem correta do caminho até o presbiterato?",
       "alternativas": [
-        "Ter servido um ano como ministro local, apenas",
-        "Ter servido pelo menos três anos como ministro designado e ser eleito por dois terços da Assembleia Distrital",
-        "Ser eleito pela igreja local por maioria simples",
-        "Ser indicado pela Junta Geral"
+        "Ministro licenciado, ministro local, ordenação como presbítero",
+        "Ministro local, ministro licenciado, ordenação como presbítero",
+        "Presbítero, ministro licenciado, ministro local",
+        "Ministro leigo, diácono, ministro local"
       ],
       "correta": 1,
-      "comentario": "O candidato precisa concluir o programa de estudos, ser aprovado pela Junta de Credenciais, ter pelo menos três anos como ministro designado e ser eleito por dois terços da Assembleia Distrital. A ordenação é feita por um superintendente geral."
+      "comentario": "A Junta local licencia o ministro local; a Assembleia Distrital, o ministro licenciado; e a ordenação exige três anos como ministro designado e eleição por dois terços da Assembleia."
     },
     {
-      "enunciado": "Para que tipo de ministério o diácono ou diaconisa é ordenado (¶525)?",
+      "enunciado": "Qual é o foco da formação ministerial nazarena?",
       "alternativas": [
-        "Para funções temporárias de um ano",
-        "Para pregar e administrar sacramentos como pastor titular",
-        "Para presidir a Assembleia Geral",
-        "Ministérios de toda a vida que não envolvem chamada específica para a pregação, como música, educação e compaixão"
+        "Apenas preparo em administração eclesiástica e finanças da igreja",
+        "Apenas treinamento em oratória e pregação para o púlpito",
+        "Apenas experiência prática no ministério local, sem nenhuma exigência de estudo formal",
+        "Bíblica e teológica, voltada a fazer discípulos: conteúdo, competência, caráter e contexto"
       ],
       "correta": 3,
-      "comentario": "O diácono é ordenado para ministérios vitalícios sem chamada específica para a pregação. O presbítero é ordenado para pregar, administrar sacramentos e conduzir a igreja."
+      "comentario": "Cada candidato cursa um programa validado em sua região."
     },
     {
-      "enunciado": "O que o ministro leigo certificado (¶503) NÃO pode fazer?",
+      "enunciado": "Por que a Igreja do Nazareno reconhece \"uma só ordem de ministério de pregação\"?",
       "alternativas": [
-        "Servir como pastor bivocacional",
-        "Ensinar na escola dominical",
-        "Implantar igrejas",
-        "Administrar sacramentos e oficiar casamentos"
+        "Porque o diácono também é ordem de pregação, igual ao presbítero",
+        "Porque a igreja não reconhece outros ministérios além da pregação",
+        "Porque só existe uma igreja local em que o presbítero ordenado pode servir como pastor",
+        "Porque o presbítero é a ordem de pregação; as demais funções servem em outras áreas"
       ],
       "correta": 3,
-      "comentario": "O certificado de ministro leigo permite servir em várias funções, como implantação de igrejas e pastorado bivocacional, mas não autoriza a administrar sacramentos nem oficiar casamentos."
+      "comentario": "O ¶504 reconhece uma só ordem de pregação: a de presbítero."
     }
   ]
 }

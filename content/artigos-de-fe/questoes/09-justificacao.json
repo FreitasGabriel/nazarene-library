@@ -2,59 +2,59 @@
   "fonte": "Artigos de Fé, IX (Manual 2023, ¶9–9.3)",
   "questoes": [
     {
-      "enunciado": "Qual obra da graça muda a nossa posição diante de Deus, como num tribunal em que somos absolvidos?",
+      "enunciado": "Alguém diz: \"Primeiro Deus me perdoou; meses depois nasci de novo; e só anos depois me tornei filho de Deus.\" Qual correção o Artigo IX faz?",
       "alternativas": [
-        "Adoção",
-        "Justificação",
-        "Inteira santificação",
-        "Regeneração"
+        "A regeneração só acontece mais tarde, junto com a inteira santificação",
+        "Justificação, regeneração e adoção acontecem ao mesmo tempo, recebidas pela fé",
+        "Nenhuma: as três obras são etapas sucessivas, separadas entre si por um tempo de prova",
+        "A adoção vem antes do perdão, porque primeiro Deus nos recebe como filhos"
       ],
       "correta": 1,
-      "comentario": "A justificação é o ato gracioso e judicial de Deus que concede pleno perdão e aceitação como justos. A regeneração muda a natureza interior; a adoção muda a relação familiar com Deus."
+      "comentario": "O ¶9.3 afirma que as três obras são simultâneas, recebidas pela fé e precedidas pelo arrependimento. Elas são distintas, mas não separadas no tempo."
     },
     {
-      "enunciado": "Como o Artigo IX define a regeneração?",
+      "enunciado": "Se uma pessoa é perdoada, mas sua natureza continuasse a mesma, que obra do Artigo IX estaria faltando?",
       "alternativas": [
-        "A entrada na membresia da igreja",
-        "O perdão da culpa e a remissão da pena",
-        "A purificação do pecado original",
-        "O novo nascimento, pelo qual a natureza moral do crente recebe uma vida espiritual capaz de fé, amor e obediência"
+        "A justificação",
+        "A adoção",
+        "A expiação",
+        "A regeneração"
       ],
       "correta": 3,
-      "comentario": "A regeneração é o novo nascimento: a natureza moral é despertada e recebe vida espiritual. O perdão é a justificação, e a purificação do pecado original é a inteira santificação (Artigo X)."
+      "comentario": "A justificação muda a posição diante de Deus (perdão); a regeneração muda a natureza interior (vida nova); a adoção muda a relação (filho). Mudança de natureza é regeneração."
     },
     {
-      "enunciado": "O que o Artigo IX afirma sobre a relação temporal entre justificação, regeneração e adoção?",
+      "enunciado": "Qual imagem combina corretamente obra e mudança?",
       "alternativas": [
-        "Só se completam na morte",
-        "A adoção vem primeiro e as outras depois",
-        "Acontecem ao mesmo tempo, recebidas pela fé e precedidas pelo arrependimento",
-        "Acontecem em etapas separadas por anos"
+        "Justificação: nascimento, mudança da natureza",
+        "Regeneração: tribunal, mudança da posição legal",
+        "Adoção: família, mudança na relação com Deus",
+        "Adoção: tribunal, mudança da culpa"
       ],
       "correta": 2,
-      "comentario": "O ¶9.3 ensina que as três obras são simultâneas, recebidas pela fé e precedidas pelo arrependimento. O Espírito testifica dessa obra."
+      "comentario": "O estudo associa justificação ao tribunal (posição), regeneração ao nascimento (natureza) e adoção à família (relação)."
     },
     {
-      "enunciado": "Pela adoção, o justificado e regenerado:",
+      "enunciado": "Um crente sincero vive com medo constante de não ser aceito por Deus. Qual ensino do Artigo IX pode ajudá-lo?",
       "alternativas": [
-        "É liberto de toda tentação",
-        "Recebe o batismo nas águas",
-        "Torna-se filho de Deus",
-        "Torna-se membro de uma igreja local"
+        "A certeza da salvação só vem depois da morte, no juízo final",
+        "A aceitação diante de Deus depende da quantidade de boas obras feitas",
+        "O Espírito testifica da obra de justificação, regeneração e adoção",
+        "Não é possível ter qualquer certeza da salvação enquanto se vive"
       ],
       "correta": 2,
-      "comentario": "A adoção é o ato gracioso pelo qual o justificado e regenerado se torna filho de Deus. A imagem é a da família: muda a nossa relação com Deus."
+      "comentario": "O artigo afirma que o Espírito testifica dessa obra. É a doutrina wesleyana da segurança, baseada em Romanos 8.15-17."
     },
     {
-      "enunciado": "Segundo o Artigo IX, quem testifica ao crente sobre a obra da justificação, regeneração e adoção?",
+      "enunciado": "Segundo o Artigo IX, quem recebe a justificação?",
       "alternativas": [
-        "A própria consciência, sem ajuda de Deus",
-        "O Espírito Santo",
-        "O pastor da igreja local",
-        "A comunidade, pelo voto de membresia"
+        "Todos os que completam um período de prova como membros da igreja",
+        "Todos os que creem em Cristo e o recebem como Senhor e Salvador",
+        "Todos os batizados, independentemente da fé que tenham depois",
+        "Os que já foram inteiramente santificados e vivem em santidade"
       ],
       "correta": 1,
-      "comentario": "O artigo afirma que o testemunho do Espírito confirma essa obra da graça. É a doutrina wesleyana da certeza da salvação (Romanos 8.15-17)."
+      "comentario": "A justificação é ato gracioso e judicial de Deus para todos os que creem e recebem Cristo. Não depende de prova, batismo ou santificação prévia."
     }
   ]
 }

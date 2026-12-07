@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte I, Declaração Histórica e organograma",
   "questoes": [
     {
-      "enunciado": "Quais foram os dois princípios da internacionalização adotada pela Assembleia Geral em 1980?",
+      "enunciado": "Por que a Assembleia de 1980 afirmou a \"uniformidade teológica internacional\" ao mesmo tempo que aceitou os diferentes contextos culturais?",
       "alternativas": [
-        "Centralizar todas as decisões nos Estados Unidos e traduzir o Manual",
-        "Ser uma comunidade mundial que aceita os diferentes contextos culturais e manter o compromisso comum de espalhar a santidade bíblica",
-        "Abandonar os Artigos de Fé em favor de credos locais",
-        "Separar a igreja em denominações nacionais independentes"
+        "Para impor a cultura e as práticas da igreja americana a todas as regiões do mundo",
+        "Para manter um núcleo comum, a santidade bíblica e os Artigos de Fé, sem impor uma só cultura",
+        "Para permitir que cada região tenha sua própria doutrina, adaptada à sua realidade",
+        "Para eliminar a exigência de formação teológica dos ministros nas regiões com menos recursos"
       ],
       "correta": 1,
-      "comentario": "A internacionalização uniu respeito aos contextos culturais e um núcleo comum não negociável: espalhar a santidade bíblica. A Assembleia também afirmou a uniformidade teológica em torno dos Artigos de Fé."
+      "comentario": "A internacionalização uniu dois princípios: comunidade mundial que respeita culturas e compromisso comum com a missão distintiva."
     },
     {
-      "enunciado": "Quais são as três frentes históricas do ministério internacional nazareno?",
+      "enunciado": "O que a mudança de \"doadores e receptores\" para igualdade de todos significa na prática?",
       "alternativas": [
-        "Política, economia e cultura",
-        "Música, arte e esporte",
-        "Evangelismo, compaixão e educação",
-        "Construção, saúde e comércio"
+        "As igrejas de fora dos EUA deixam de receber apoio financeiro e passam a se sustentar sozinhas",
+        "As regiões passam a funcionar como denominações independentes entre si",
+        "As igrejas de todas as regiões são parceiras na missão, e não só recebedoras de ajuda",
+        "A missão deixa de ser prioridade, e o foco passa a ser a administração"
       ],
       "correta": 2,
-      "comentario": "O Manual destaca o evangelismo (Missões Nazarenas Internacionais), a compaixão (orfanatos, clínicas, Ministérios Nazarenos de Compaixão) e a educação (cerca de 50 instituições)."
+      "comentario": "A Assembleia de 1980 pediu o fim da mentalidade colonial. A eleição de superintendentes gerais de Cabo Verde, Guatemala, Moçambique e Colômbia mostra essa mudança."
     },
     {
-      "enunciado": "Quem foi a primeira mulher eleita superintendente geral da Igreja do Nazareno?",
+      "enunciado": "Qual fato ilustra que o apoio ao ministério feminino vem desde o início da igreja?",
       "alternativas": [
-        "Nina G. Gunter, em 2005",
-        "Carla D. Sunberg, em 2017",
-        "Phoebe Palmer, em 1867",
-        "Anna S. Hanscome, em 1892"
+        "Anna S. Hanscome foi ordenada em 1892, e a igreja apoia mulheres em toda liderança",
+        "As mulheres só foram aceitas no ministério ordenado depois da reforma de 2005",
+        "A igreja permite que mulheres sirvam apenas como diaconisas, sem ordenação a presbítero",
+        "A primeira mulher ordenada foi Carla Sunberg, já no século XXI"
       ],
       "correta": 0,
-      "comentario": "Nina G. Gunter foi eleita em 2005 e Carla D. Sunberg em 2017. Desde o início a igreja apoia o direito das mulheres a todas as funções de liderança ministerial."
+      "comentario": "A Declaração afirma que desde o início a igreja apoia as mulheres em toda liderança ministerial. Nina Gunter (2005) e Carla Sunberg (2017) foram as primeiras superintendentes gerais."
     },
     {
-      "enunciado": "Qual órgão é a autoridade doutrinária e legislativa máxima da Igreja do Nazareno?",
+      "enunciado": "Em qual nível de governo um ministro é ordenado e o superintendente distrital é eleito?",
       "alternativas": [
-        "A Assembleia Geral",
-        "O superintendente distrital",
-        "A Junta da igreja local",
-        "A assembleia distrital"
+        "Na assembleia distrital",
+        "Na igreja local de origem",
+        "Na Assembleia Geral",
+        "Na Junta Geral da igreja"
       ],
       "correta": 0,
-      "comentario": "O organograma mostra três níveis: igreja local, assembleia distrital e Assembleia Geral. A Assembleia Geral é a autoridade doutrinária e legislativa máxima."
+      "comentario": "O organograma mostra que a igreja local elege pastor e Junta; a assembleia distrital ordena ministros e elege o superintendente distrital; a Assembleia Geral é a autoridade máxima."
     },
     {
-      "enunciado": "Que mentalidade a Assembleia de 1980 pediu que fosse superada?",
+      "enunciado": "Qual das três frentes do ministério internacional inclui apadrinhamento de crianças e acesso à água potável?",
       "alternativas": [
-        "A mentalidade colonial de doadores e receptores",
-        "A formação teológica dos ministros",
-        "O uso dos Artigos de Fé",
-        "A ênfase na santidade"
+        "Compaixão",
+        "Evangelismo",
+        "Educação",
+        "Administração"
       ],
       "correta": 0,
-      "comentario": "A mentalidade colonial de doadores e receptores deveria dar lugar ao reconhecimento da igualdade de todos na comunidade mundial."
+      "comentario": "Os Ministérios Nazarenos de Compaixão incluem apadrinhamento, ajuda humanitária e água potável. As outras frentes são evangelismo e educação."
     }
   ]
 }

@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XII",
   "questoes": [
     {
-      "enunciado": "Quais são os três ofícios de Cristo descritos no capítulo?",
+      "enunciado": "Um cristão vê Jesus só como mestre moral e ignora a cruz e o seu reinado. Que ensino do cap. XII ele perde?",
       "alternativas": [
-        "Criador, legislador e servo",
-        "Profeta, sacerdote e rei",
-        "Apóstolo, bispo e diácono",
-        "Mestre, juiz e pastor"
+        "Que Cristo esvaziou-se ao assumir a forma de servo na encarnação",
+        "Que Cristo é ao mesmo tempo profeta, sacerdote e rei",
+        "Que Cristo desceu ao Hades",
+        "Que Cristo cresceu como ser humano normal"
       ],
       "correta": 1,
-      "comentario": "Os três ofícios do Antigo Testamento se cumprem em Cristo: como profeta revela Deus, como sacerdote se oferece e intercede, e como rei governa e consumará seu reino."
+      "comentario": "Os três ofícios mostram que Cristo não é só mestre, nem só vítima, nem só soberano. Reduzi-lo a um ofício empobrece sua obra."
     },
     {
-      "enunciado": "O que significa communicatio idiomatum?",
+      "enunciado": "A frase \"o Senhor da glória foi crucificado\" é legítima, segundo Wiley?",
       "alternativas": [
-        "A transformação da natureza humana em divina",
-        "O que é próprio de cada natureza pode ser atribuído à única pessoa de Cristo",
-        "A tradução da Bíblia para as línguas comuns",
-        "A comunicação de Cristo com os anjos"
+        "Sim, porque a divindade de Cristo deixou de existir por um tempo na cruz",
+        "Sim, pela communicatio idiomatum: o próprio de cada natureza é atribuído à única pessoa",
+        "Não, porque só a humanidade de Cristo sofreu, e a pessoa divina ficou de fora",
+        "Não, porque a frase mistura as naturezas e atribui à divindade o que é próprio da humanidade"
       ],
       "correta": 1,
-      "comentario": "Por causa dessa comunicação de propriedades, podemos dizer que o Senhor da glória foi crucificado: o que vale para cada natureza é atribuído à única pessoa."
+      "comentario": "Como há uma só pessoa, podemos atribuir a ela o que pertence a cada natureza. Isso não significa que a divindade morreu nem que as naturezas se misturaram."
     },
     {
-      "enunciado": "Qual destes faz parte do estado de exaltação de Cristo?",
+      "enunciado": "Qual é a sequência correta do estado de exaltação de Cristo?",
       "alternativas": [
-        "A ascensão",
-        "A encarnação",
-        "A vida humilde em Nazaré",
-        "O sepultamento"
+        "Descida ao Hades, ressurreição, ascensão e assentar-se à direita de Deus",
+        "Ressurreição, descida ao Hades, encarnação e assentar-se à direita de Deus",
+        "Encarnação, ascensão, ressurreição e juízo final, nessa ordem",
+        "Sepultamento, ascensão, ressurreição e descida ao Hades, nessa ordem"
       ],
       "correta": 0,
-      "comentario": "A exaltação inclui a descida ao Hades, a ressurreição, a ascensão e o assentar-se à direita de Deus. Encarnação, vida humilde, morte e sepultamento pertencem à humilhação."
+      "comentario": "A humilhação vai da encarnação ao sepultamento; a exaltação começa na vitória sobre o mundo dos mortos e culmina no reinado à direita de Deus."
     },
     {
-      "enunciado": "Como Wiley avalia as teorias kenóticas sobre o esvaziamento de Cristo?",
+      "enunciado": "Um professor defende que, ao se encarnar, o Filho \"deixou de ser Deus por um tempo\". Como Wiley avalia isso?",
       "alternativas": [
-        "Afirma que Cristo deixou de ser Deus na encarnação",
-        "Com cautela, rejeitando qualquer ideia de que Cristo tenha deixado de ser Deus",
-        "Considera o tema irrelevante",
-        "Aceita todas sem reservas"
+        "Aceita, desde que se afirme que a divindade voltou plenamente na ressurreição",
+        "Rejeita: ao avaliar as teorias kenóticas, recusa a ideia de que Cristo deixou de ser Deus",
+        "Aceita, porque esse é o sentido mais direto do esvaziamento em Filipenses 2",
+        "Considera uma questão secundária, sem importância real para a doutrina bíblica da salvação"
       ],
       "correta": 1,
-      "comentario": "As teorias kenóticas tentam explicar até que ponto o Filho limitou o uso de seus atributos. Wiley as examina com cautela e rejeita a ideia de que Cristo tenha deixado de ser Deus."
+      "comentario": "Wiley examina as teorias da depotenciação e kenóticas com cautela. O esvaziamento diz respeito à forma de servo, não à perda da divindade."
     },
     {
-      "enunciado": "Como Cristo exerce hoje o ofício sacerdotal, segundo o capítulo?",
+      "enunciado": "Qual ofício de Cristo responde à pergunta \"quem nos revela Deus de forma plena\"?",
       "alternativas": [
-        "O ofício sacerdotal terminou na cruz",
-        "Continuando a interceder por nós, depois de ter oferecido a si mesmo como sacrifício",
-        "Oferecendo novos sacrifícios a cada culto",
-        "Delegando o sacerdócio aos ministros ordenados"
+        "Rei, que governa a Igreja e revela a vontade de Deus por meio de decretos",
+        "Profeta, que revela Deus por palavras e, sobretudo, por sua pessoa",
+        "Juiz, que julgará as nações e revelará a justiça de Deus no fim",
+        "Sacerdote, que oferece a si mesmo e intercede pelo seu povo"
       ],
       "correta": 1,
-      "comentario": "Como sacerdote, Cristo ofereceu a si mesmo uma vez por todas e continua intercedendo por nós à direita de Deus."
+      "comentario": "Como profeta, Cristo revela Deus e sua vontade. O sacerdote trata do sacrifício e da intercessão; o rei, do governo."
     }
   ]
 }

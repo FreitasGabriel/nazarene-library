@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte IV, Governo Local (¶100–160)",
   "questoes": [
     {
-      "enunciado": "Como o Preâmbulo ao Governo da Igreja descreve os Artigos de Fé?",
+      "enunciado": "Por que o Manual chama os Artigos de Fé de \"fio dourado\"?",
       "alternativas": [
-        "Como o fio dourado de tudo o que os nazarenos são e fazem",
-        "Como sugestões doutrinárias opcionais",
-        "Como regras administrativas",
-        "Como texto exclusivo para ministros"
+        "Porque são a essência que dá unidade a tudo o que os nazarenos fazem",
+        "Porque são o texto mais antigo do Manual, anterior à própria união de 1908",
+        "Porque são lidos em voz alta em todos os cultos das igrejas locais",
+        "Porque tratam das finanças e do patrimônio de toda a denominação"
       ],
       "correta": 0,
-      "comentario": "A unidade da denominação se apoia no Manual, e sua essência são os Artigos de Fé, chamados de fio dourado de tudo o que os nazarenos são e fazem."
+      "comentario": "O Preâmbulo ao Governo diz que a unidade se apoia no Manual, e sua essência são os Artigos de Fé."
     },
     {
-      "enunciado": "Qual é a idade mínima para votar na reunião da igreja local (¶115)?",
+      "enunciado": "Um adolescente de 14 anos, membro em plena comunhão, quer votar na reunião anual. Pode?",
       "alternativas": [
-        "15 anos",
-        "18 anos",
-        "12 anos",
-        "21 anos"
+        "Não: votam os membros ativos em plena comunhão com 15 anos ou mais",
+        "Sim: todo membro arrolado vota, qualquer que seja sua idade",
+        "Sim, desde que os pais autorizem por escrito a participação",
+        "Não: só votam os membros maiores de 18 anos, por exigência da legislação civil"
       ],
       "correta": 0,
-      "comentario": "Votam na reunião da igreja os membros ativos em plena comunhão com 15 anos ou mais."
+      "comentario": "O ¶115 define a idade de voto em 15 anos."
     },
     {
-      "enunciado": "Como um pastor é chamado por uma igreja local (¶117)?",
+      "enunciado": "Por que a chamada do pastor exige dois terços da Junta e dois terços da igreja, além da aprovação do superintendente?",
       "alternativas": [
-        "Por nomeação direta do superintendente geral",
-        "Por dois terços dos votos dos membros presentes, após aprovação do superintendente distrital e indicação da Junta",
-        "Por sorteio entre os candidatos",
-        "Por maioria simples, sem participação do distrito"
+        "Para dificultar ao máximo qualquer nova chamada e manter o pastor atual no cargo",
+        "Para garantir amplo apoio local e coerência com o distrito, no governo representativo",
+        "Porque o superintendente decide sozinho, e a votação é apenas simbólica",
+        "Porque a igreja local não tem voz e só referenda o que o distrito decide"
       ],
       "correta": 1,
-      "comentario": "A Junta indica o nome por dois terços, com aprovação do superintendente distrital, e a igreja chama o pastor por dois terços dos votos dos membros presentes."
+      "comentario": "O ¶117 combina participação local e supervisão distrital."
     },
     {
-      "enunciado": "Com que frequência mínima o pastor deve administrar a Ceia do Senhor (¶124)?",
+      "enunciado": "Qual responsabilidade do pastor no ¶124 mostra que ele não deve fazer todo o ministério sozinho?",
       "alternativas": [
-        "Pelo menos uma vez por trimestre",
-        "Pelo menos uma vez por ano",
-        "Apenas na Páscoa",
-        "Toda semana"
+        "Equipar os santos para o ministério",
+        "Celebrar a Ceia ao menos uma vez por trimestre",
+        "Visitar os doentes",
+        "Pregar a Palavra"
       ],
       "correta": 0,
-      "comentario": "Entre os deveres do pastor está administrar os sacramentos, celebrando a Ceia pelo menos uma vez por trimestre."
+      "comentario": "Todos são deveres do pastor, mas equipar os santos expressa que o ministério é de todos os crentes."
     },
     {
-      "enunciado": "Na Junta da Igreja, qual é a principal atribuição dos ecônomos?",
+      "enunciado": "Na Junta da Igreja, um membro cuida da manutenção do templo e outro do evangelismo e da compaixão. Quais funções exercem?",
       "alternativas": [
-        "Cuidar da vida espiritual, do evangelismo e da compaixão",
-        "Cuidar da propriedade",
-        "Presidir a reunião anual",
-        "Ordenar ministros"
+        "Mordomo e ecônomo, respectivamente",
+        "Ecônomo e mordomo, respectivamente",
+        "Tesoureiro e secretário",
+        "Presidente do DNI e da JNI"
       ],
       "correta": 1,
-      "comentario": "Os ecônomos cuidam da propriedade, enquanto os mordomos dão atenção à vida espiritual, ao evangelismo e à compaixão."
+      "comentario": "Ecônomos cuidam da propriedade; mordomos, da vida espiritual, do evangelismo e da compaixão."
     }
   ]
 }

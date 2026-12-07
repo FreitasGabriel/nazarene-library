@@ -2,59 +2,59 @@
   "fonte": "Artigos de Fé, I (Manual 2023, ¶1)",
   "questoes": [
     {
-      "enunciado": "Segundo o Artigo I, qual característica é destacada como marca de toda a natureza, dos atributos e dos propósitos de Deus?",
+      "enunciado": "Um professor diz na escola dominical: \"Deus é amor; a santidade é só um dos aspectos dele.\" Qual é a melhor correção à luz do Artigo I?",
       "alternativas": [
-        "A imutabilidade",
-        "A soberania sobre as nações",
-        "A santidade",
-        "A onipresença"
+        "Os dois são igualmente importantes, mas a santidade se revela no Pai e o amor se revela no Filho",
+        "O amor é o atributo central de Deus, e a santidade aparece sobretudo nos momentos de juízo",
+        "A santidade marca toda a natureza e os propósitos de Deus, e nele amor e santidade não competem",
+        "A santidade é o atributo central de Deus, e o amor é a forma como ela se suaviza diante do pecador"
       ],
       "correta": 2,
-      "comentario": "O Artigo I afirma que Deus é santo em sua natureza, em seus atributos e em seus propósitos. Essa ênfase prepara a doutrina da santificação: o Deus santo chama e torna santo o seu povo."
+      "comentario": "O Artigo I diz que Deus é santo em sua natureza, atributos e propósitos, e o descreve como amor santo. Por isso não se pode reduzir a santidade ao juízo, nem tratar o amor como suavização da santidade, nem dividir os atributos entre as pessoas da Trindade."
     },
     {
-      "enunciado": "Como o Artigo I descreve o Deus que é trino em seu ser?",
+      "enunciado": "Ao descrever Deus como \"amor santo e luz\", o Artigo I prepara qual implicação para a vida cristã?",
       "alternativas": [
-        "Como causa primeira e motor imóvel",
-        "Como poder impessoal que sustenta o mundo",
-        "Como amor santo e luz",
-        "Como juiz justo e legislador"
+        "A santidade cristã é antes de tudo separação do mundo, e o amor vem como consequência posterior",
+        "O amor de Deus deve ser imitado, mas a sua santidade é incomunicável ao ser humano",
+        "O povo de Deus é chamado a amar de modo santo, porque em Deus amor e santidade são inseparáveis",
+        "A \"luz\" indica sobretudo o conhecimento perfeito de Deus, mais do que o seu caráter moral"
       ],
       "correta": 2,
-      "comentario": "O artigo apresenta Deus como amor santo e luz, revelado como Pai, Filho e Espírito Santo. Em Deus amor e santidade não competem: seu amor é puro e sua santidade é amorosa."
+      "comentario": "O estudo liga o amor santo de Deus ao chamado do seu povo: o Deus santo torna santo o seu povo, e somos chamados a amar de modo santo. Separar santidade e amor, ou tratar a santidade como algo que Deus não comunica, contradiz essa ênfase."
     },
     {
-      "enunciado": "Qual alternativa expressa corretamente a doutrina da Trindade afirmada no Artigo I?",
+      "enunciado": "Para explicar a Trindade, alguém compara Deus à água, que pode ser gelo, líquido ou vapor. Como avaliar essa ilustração?",
       "alternativas": [
-        "Um só Deus que se manifesta em três modos sucessivos, sendo uma única pessoa",
-        "Um só Deus em três pessoas: Pai, Filho e Espírito Santo",
-        "Três deuses unidos pelo mesmo propósito",
-        "Um Deus supremo, o Pai, com dois seres divinos subordinados"
+        "É adequada, pois preserva a unidade de uma só substância sem dividir o ser de Deus em partes",
+        "Aproxima-se do modalismo, pois sugere um só sujeito em estados sucessivos, sem distinção real",
+        "Aproxima-se do triteísmo, pois sugere três realidades separadas que apenas cooperam entre si na obra",
+        "Aproxima-se do arianismo, pois coloca o Filho num estado inferior e posterior ao do Pai"
       ],
       "correta": 1,
-      "comentario": "A fé trinitária confessa um só Deus em três pessoas. Ela rejeita tanto o triteísmo (três deuses) quanto o modalismo (uma pessoa em três modos) e o subordinacionismo."
+      "comentario": "A água muda de estado, mas não é três ao mesmo tempo. A imagem sugere um Deus que alterna modos, que é o modalismo. O Artigo I afirma um só Deus trino em seu ser, com pessoas reais e distintas, e não três deuses (triteísmo) nem um Filho criado (arianismo)."
     },
     {
-      "enunciado": "Além de afirmar que há um só Deus, infinito e eterno, o Artigo I o apresenta como:",
+      "enunciado": "Uma pessoa afirma: \"Deus criou o mundo e o deixou funcionar sozinho pelas leis naturais; ele só age quando faz milagres.\" Que afirmação do Artigo I essa visão deixa de lado?",
       "alternativas": [
-        "Criador soberano e Sustentador do universo",
-        "Criador que deixou o universo seguir suas próprias leis",
-        "Um entre vários seres eternos",
-        "Força que se confunde com a natureza"
+        "Que Deus é Sustentador do universo, mantendo-o continuamente",
+        "Que Deus é infinito e eterno, sem começo nem fim no tempo e no espaço",
+        "Que somente ele é Deus, e não há outro ao lado dele",
+        "Que Deus é santo em sua natureza, atributos e propósitos"
       ],
       "correta": 0,
-      "comentario": "O artigo confessa Deus como Criador soberano e Sustentador do universo, e afirma que somente ele é Deus. Isso exclui tanto o deísmo (um Deus ausente) quanto o panteísmo (Deus confundido com a natureza)."
+      "comentario": "O Artigo I confessa Deus como Criador soberano e Sustentador. A visão descrita (deísmo) até admite um Deus eterno e único, mas nega sua ação contínua de manter o universo."
     },
     {
-      "enunciado": "Por que conhecer Deus como Trindade é importante para entender a salvação?",
+      "enunciado": "Qual descrição da conversão está mais de acordo com a visão trinitária da salvação apresentada no estudo do Artigo I?",
       "alternativas": [
-        "Porque cada pessoa da Trindade salva um grupo diferente de pessoas",
-        "Porque a salvação é obra do Pai que envia, do Filho que redime e do Espírito que aplica a obra de Cristo",
-        "Porque somente o Pai participa da salvação",
-        "Porque a Trindade só se torna relevante depois da morte"
+        "O Pai decide salvar, o Filho convence o pecador e o Espírito concede o perdão",
+        "O Pai envia, o Filho redime e o Espírito aplica ao coração a obra de Cristo",
+        "O Filho aplaca a ira do Pai, que a partir daí passa a amar o pecador",
+        "O Espírito realiza a salvação, e o Pai e o Filho apenas a confirmam"
       ],
       "correta": 1,
-      "comentario": "A salvação é obra do Deus trino: o Pai envia, o Filho redime e o Espírito aplica ao coração a obra de Cristo. Por isso tudo na fé cristã começa pela doutrina de Deus."
+      "comentario": "A salvação é obra do Deus trino: o Pai envia, o Filho redime e o Espírito aplica. Trocar os papéis, reduzir a obra a uma só pessoa ou dizer que a cruz faz o Pai começar a amar distorce a doutrina; o amor do Pai é a origem da redenção."
     }
   ]
 }

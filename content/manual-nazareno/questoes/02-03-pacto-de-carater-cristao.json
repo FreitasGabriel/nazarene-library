@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte II, Pacto de Caráter Cristão (¶21–21.3)",
   "questoes": [
     {
-      "enunciado": "Quais são os três movimentos do Pacto de Caráter Cristão?",
+      "enunciado": "Um membro diz: \"Eu cumpro todas as regras do Pacto, então mereço a salvação.\" Como o Pacto deve ser lido?",
       "alternativas": [
-        "Fazer o que a Palavra ordena, evitar o mal de toda espécie e permanecer em comunhão com a igreja",
-        "Crer, batizar-se e dizimar",
-        "Estudar, ensinar e pregar",
-        "Orar, jejuar e evangelizar"
+        "Como descrição de como a graça que salva se expressa na vida, e não como meio de merecê-la",
+        "Ele tem razão: cumprir fielmente o Pacto é o caminho pelo qual a pessoa alcança a salvação",
+        "O Pacto é uma lista de sugestões opcionais, que cada membro adota se quiser",
+        "O Pacto vale só para ministros e oficiais, e não para os membros em geral"
       ],
       "correta": 0,
-      "comentario": "O Pacto se organiza em ¶21.1 (fazer o que a Palavra ordena), ¶21.2 (evitar o mal) e ¶21.3 (permanecer em comunhão com a igreja)."
+      "comentario": "O Pacto descreve o fruto da graça na vida diária. A salvação é pela graça, mediante a fé."
     },
     {
-      "enunciado": "Em que modelo histórico se inspiram os três movimentos do Pacto?",
+      "enunciado": "De que modelo histórico vêm os três movimentos do Pacto (fazer o bem, evitar o mal, permanecer em comunhão)?",
       "alternativas": [
-        "Nas Regras Gerais das sociedades metodistas de John Wesley",
-        "Nos Dez Mandamentos apenas",
-        "No Código de Direito Canônico",
-        "Na Confissão de Westminster"
+        "Das Regras Gerais das sociedades metodistas de Wesley",
+        "Dos Dez Mandamentos, adaptados para a vida da igreja",
+        "Da Confissão de Fé de Westminster",
+        "Das regras das ordens monásticas medievais"
       ],
       "correta": 0,
-      "comentario": "Fazer o bem, evitar o mal e permanecer em comunhão seguem de perto as Regras Gerais das sociedades metodistas de Wesley."
+      "comentario": "As Regras Gerais pediam não fazer o mal, fazer o bem e usar as ordenanças de Deus."
     },
     {
-      "enunciado": "Qual destes itens está entre as coisas a evitar no ¶21.2?",
+      "enunciado": "Um membro critica publicamente as doutrinas da igreja e se recusa a participar de qualquer atividade. Qual parte do Pacto ele descumpre?",
       "alternativas": [
-        "Brigas, vingança, fofoca e calúnia",
-        "Visitar doentes e presos",
-        "Participar da Ceia do Senhor",
-        "Contribuir com dízimos e ofertas"
+        "O ¶21.3: permanecer em comunhão, sem atacar doutrinas e costumes, edificando",
+        "Nenhuma: discordar abertamente das doutrinas, em público, é sempre permitido ao membro",
+        "O ¶21.1, sobre a fidelidade nos dízimos e nas ofertas à igreja local",
+        "O ¶21.2, sobre a imoralidade sexual e a fidelidade no casamento"
       ],
       "correta": 0,
-      "comentario": "O ¶21.2 pede que se evitem brigas, vingança, fofoca e calúnia, entre outros. Dízimos, visitas e participação na Ceia são práticas positivas do ¶21.1."
+      "comentario": "Permanecer em comunhão envolve participação sincera e ativa. Discordar com respeito é diferente de atacar e se afastar."
     },
     {
-      "enunciado": "Como o Pacto de Caráter Cristão deve ser lido em relação à salvação?",
+      "enunciado": "O Pacto pede \"evidência de salvação\" de quem quer ser membro. Como essa evidência se mostra?",
       "alternativas": [
-        "Como lista de méritos que garantem a salvação",
-        "Como descrição de como a graça que salva e santifica se expressa na vida, e não como lista para conquistar a salvação",
-        "Como substituto dos Artigos de Fé",
-        "Como regras opcionais sem relação com a fé"
+        "Por um certificado de batismo emitido por uma igreja cristã reconhecida",
+        "Por comportamento santo e piedade vital, nos três movimentos do Pacto",
+        "Por uma prova escrita sobre as doutrinas da igreja",
+        "Pela aprovação da família e da comunidade em que vive"
       ],
       "correta": 1,
-      "comentario": "O Pacto não é um meio de merecer a salvação. Ele descreve o fruto da graça na vida diária."
+      "comentario": "O Pacto pede evidência de salvação, purificação (ou desejo ardente dela) e entrega a Deus, mostradas no viver."
     },
     {
-      "enunciado": "Segundo o ¶21.3, como o membro deve se relacionar com a igreja?",
+      "enunciado": "Qual item do ¶21.1 mostra que o Pacto inclui responsabilidade social, e não só piedade pessoal?",
       "alternativas": [
-        "Mantendo distância das atividades da igreja",
-        "Participando apenas de eventos especiais",
-        "Criticando publicamente os líderes",
-        "Vivendo em comunhão sincera, sem atacar suas doutrinas e costumes, e envolvendo-se em sua edificação e expansão"
+        "Participar dos meios de graça, como a Ceia do Senhor, a oração e o jejum",
+        "Evitar tomar o nome de Deus em vão e guardar o dia do Senhor",
+        "Ser cortês com todos e evitar falar mal dos outros",
+        "Fazer o bem ao corpo e à alma: alimentar, vestir, visitar doentes e presos"
       ],
       "correta": 3,
-      "comentario": "Permanecer em comunhão significa viver em comunhão sincera, sem atacar as doutrinas e costumes da igreja, e participar ativamente de sua edificação e expansão."
+      "comentario": "O Pacto une piedade pessoal e compaixão concreta pelas necessidades das pessoas."
     }
   ]
 }

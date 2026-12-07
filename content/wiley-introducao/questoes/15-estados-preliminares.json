@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XV",
   "questoes": [
     {
-      "enunciado": "Como a leitura arminiana, adotada pelos nazarenos, entende a predestinação?",
+      "enunciado": "Um amigo diz: \"Se Deus já escolheu quem será salvo, não adianta evangelizar.\" Como a leitura arminiana de Wiley responde?",
       "alternativas": [
-        "Todos serão salvos, independentemente da resposta",
-        "Ninguém é eleito, pois Deus não conhece o futuro",
-        "Deus escolheu incondicionalmente quem será salvo, e a graça é irresistível",
-        "Deus predestinou um caminho de salvação em Cristo e elege os que creem, conhecendo de antemão sua resposta"
+        "Deus escolheu incondicionalmente quem será salvo, mas evangelizamos por obediência à ordem",
+        "Ninguém é eleito, porque Deus não conhece o futuro e deixa tudo em aberto até o fim",
+        "Todos já foram salvos em Cristo, então o evangelismo serve apenas para informar as pessoas disso",
+        "Deus predestinou um caminho de salvação em Cristo e elege os que creem; a chamada é universal"
       ],
       "correta": 3,
-      "comentario": "Na visão arminiana a eleição é em Cristo e condicional à fé, e a graça pode ser resistida. A eleição incondicional e a graça irresistível pertencem à leitura calvinista."
+      "comentario": "Na visão arminiana a eleição é em Cristo e condicional à fé, conhecida de antemão. Por isso a chamada é verdadeira para todos."
     },
     {
-      "enunciado": "O que a graça preveniente NÃO faz, segundo o capítulo?",
+      "enunciado": "Uma pessoa resiste por anos ao Evangelho e depois se converte. Como a doutrina da graça preveniente explica isso?",
       "alternativas": [
-        "Forçar a pessoa a se converter",
-        "Restaurar a capacidade de responder a Deus",
-        "Agir antes de qualquer decisão humana",
-        "Alcançar todas as pessoas"
+        "A graça agiu antes e durante todo o tempo, sem forçar; a pessoa podia resistir e respondeu",
+        "A graça foi irresistível desde o início, e a demora foi só o tempo que Deus escolheu",
+        "A pessoa se converteu por esforço próprio, depois de anos buscando a Deus sem ajuda da graça",
+        "A graça só começou a agir no dia da conversão; antes disso Deus apenas observava"
       ],
       "correta": 0,
-      "comentario": "A graça preveniente vem antes, alcança todos e restaura a capacidade de responder. Ela torna possível dizer sim, mas não força ninguém."
+      "comentario": "A graça preveniente vem antes de qualquer decisão, restaura a capacidade de responder e pode ser resistida."
     },
     {
-      "enunciado": "Como o capítulo define a fé salvadora?",
+      "enunciado": "Qual é o elemento divino e o humano no arrependimento, segundo Wiley?",
       "alternativas": [
-        "A aceitação intelectual dos credos",
-        "Uma obra meritória que paga pela salvação",
-        "A confiança pessoal em Cristo como Salvador, que se apropria das promessas de Deus",
-        "Um sentimento sem relação com Cristo"
+        "A pessoa convence a si mesma; Deus apenas aprova a decisão",
+        "Deus decide pela pessoa, sem participação dela",
+        "O Espírito convence e capacita; a pessoa responde",
+        "A igreja convence; a pessoa obedece à igreja"
       ],
       "correta": 2,
-      "comentario": "A fé salvadora é confiança pessoal em Cristo. Ela é possível pela graça, mas é um ato real da pessoa."
+      "comentario": "O arrependimento é possível pela graça, mas exige uma resposta real da pessoa."
     },
     {
-      "enunciado": "O que é o estado de penitência mencionado no capítulo?",
+      "enunciado": "Alguém aceita todos os fatos sobre Jesus, mas não confia nele. Segundo o cap. XV, falta:",
       "alternativas": [
-        "A disciplina aplicada a ministros",
-        "Uma punição imposta pela igreja",
-        "O período após a morte antes do juízo",
-        "O tempo em que alguém, já despertado, busca a Deus"
+        "O batismo, que completa o que o conhecimento começou",
+        "A participação regular na Ceia do Senhor junto com a congregação",
+        "Mais informação sobre a história e os ensinos de Jesus",
+        "A fé salvadora, que é confiança pessoal em Cristo como Salvador"
       ],
       "correta": 3,
-      "comentario": "Estado de penitência é o tempo em que a pessoa, despertada pelo Espírito, busca a Deus. Nele aparecem o elemento divino (o Espírito convence e capacita) e o humano (a pessoa responde)."
+      "comentario": "A fé em geral é confiança baseada em evidência; a fé salvadora é confiança pessoal em Cristo, que se apropria das promessas."
     },
     {
-      "enunciado": "Como o capítulo descreve a conversão?",
+      "enunciado": "Uma pessoa abandona os vícios, mas não se volta para Cristo. Segundo Wiley, por que isso ainda não é conversão?",
       "alternativas": [
-        "Apenas a mudança de denominação",
-        "Um processo que só termina na morte",
-        "Somente o abandono de maus hábitos",
-        "A volta completa da pessoa para Deus: arrependimento e fé acontecendo juntos"
+        "Porque a conversão exige anos de prova antes de ser reconhecida oficialmente pela igreja",
+        "Porque a conversão é só mudança de hábitos, sem relação com a fé em Cristo",
+        "Porque a conversão depende de um ritual realizado diante da congregação",
+        "Conversão é arrependimento e fé juntos: afastar-se do pecado e voltar-se para Cristo"
       ],
       "correta": 3,
-      "comentario": "A conversão une arrependimento (afastar-se do pecado) e fé (voltar-se para Cristo). Os dois acontecem juntos."
+      "comentario": "A conversão é a volta completa para Deus. Abandonar o pecado sem fé em Cristo é reforma, não conversão."
     }
   ]
 }

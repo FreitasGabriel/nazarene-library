@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 6",
   "questoes": [
     {
-      "enunciado": "Qual a diferença entre justificação e novo nascimento, segundo Wesley?",
+      "enunciado": "Um novo convertido percebe orgulho e vontade própria e conclui que sua conversão foi falsa. Como o sermão \"Sobre o pecado nos crentes\" o ajuda?",
       "alternativas": [
-        "A justificação é real e o novo nascimento é relativo",
-        "São a mesma obra",
-        "O novo nascimento vem anos depois da justificação",
-        "A justificação é o que Deus faz por nós (mudança relativa); o novo nascimento é o que Deus faz em nós (mudança real)"
+        "Confirma que a conversão foi falsa, porque o novo nascimento elimina toda inclinação ao mal",
+        "Diz que essas inclinações não são pecado, apenas traços de temperamento que ele deve aprender a aceitar",
+        "Diz que ele precisa ser batizado de novo para que o novo nascimento se complete",
+        "No convertido o pecado não reina, mas permanece como inclinação; daí a esperança da santificação"
       ],
       "correta": 3,
-      "comentario": "As duas obras acontecem ao mesmo tempo, mas são distintas: a justificação trata da culpa e muda nossa relação com Deus; o novo nascimento trata do poder do pecado e inicia a santificação."
+      "comentario": "Wesley corrige quem dizia que o convertido está totalmente purificado, e evita o desânimo de quem percebe o pecado que permanece."
     },
     {
-      "enunciado": "Quais são as marcas do novo nascimento apontadas por Wesley no Sermão 18?",
+      "enunciado": "Qual afirmação descreve corretamente a relação entre justificação e novo nascimento?",
       "alternativas": [
-        "Batismo, Ceia e membresia",
-        "Fé, esperança e amor",
-        "Conhecimento, eloquência e liderança",
-        "Línguas, profecia e curas"
+        "A justificação muda a natureza da pessoa; o novo nascimento muda sua relação com Deus",
+        "Ocorrem juntos, mas a justificação muda a relação e o novo nascimento muda a pessoa",
+        "O novo nascimento acontece anos depois da justificação, como uma segunda obra da graça",
+        "São a mesma obra de Deus, descrita com dois nomes diferentes nas Escrituras"
       ],
       "correta": 1,
-      "comentario": "No sermão As marcas do novo nascimento, Wesley aponta fé, esperança e amor."
+      "comentario": "Justificação é o que Deus faz por nós; novo nascimento, o que ele faz em nós."
     },
     {
-      "enunciado": "O que Wesley ensina no sermão Sobre o pecado nos crentes?",
+      "enunciado": "Um homem batizado na infância vive em pecado e diz: \"Já nasci de novo no batismo.\" Como Wesley responderia?",
       "alternativas": [
-        "Que o convertido já está totalmente purificado",
-        "Que o crente continua pecando voluntariamente",
-        "Que no convertido o pecado não reina mais, mas ainda permanece como inclinação",
-        "Que não existe pecado original"
+        "Ele tem razão: o batismo recebido na infância garante o novo nascimento para sempre, aconteça o que for",
+        "Ele precisa ser rebatizado como adulto para que o novo nascimento aconteça de fato",
+        "Adultos que vivem em pecado precisam nascer de novo, mesmo batizados: o sinal não é a realidade",
+        "O novo nascimento não existe como experiência; é só uma forma de falar do batismo"
       ],
       "correta": 2,
-      "comentario": "Wesley corrige quem dizia que o convertido já está totalmente purificado. Orgulho, vontade própria e amor ao mundo permanecem como inclinações, o que abre a esperança da inteira santificação."
+      "comentario": "Wesley aceitava a linguagem anglicana sobre crianças batizadas, mas insistia na vida nova."
     },
     {
-      "enunciado": "Como Wesley relacionava novo nascimento e batismo?",
+      "enunciado": "Em que sentido quem nasceu de Deus \"não comete pecado\" (1 João 3.9), segundo Wesley?",
       "alternativas": [
-        "Rejeitava o batismo infantil",
-        "Dizia que o batismo é o próprio novo nascimento para adultos",
-        "Ensinava que o batismo dispensa o novo nascimento em qualquer idade",
-        "Aceitava que crianças batizadas são regeneradas, mas insistia que adultos que vivem em pecado precisam nascer de novo"
+        "Não pode mais cair da graça, porque a vida nova é permanente e não pode ser perdida",
+        "Não tem mais nenhuma falha, erro de julgamento ou fraqueza no seu dia a dia",
+        "Não pode mais ser tentado, porque a natureza velha foi removida no novo nascimento",
+        "Não transgride voluntariamente uma lei conhecida enquanto permanece na fé e no amor"
       ],
       "correta": 3,
-      "comentario": "O sinal não substitui a realidade: adultos em pecado precisam nascer de novo, mesmo tendo sido batizados."
+      "comentario": "O privilégio é real, mas condicionado à permanência e limitado ao pecado voluntário."
     },
     {
-      "enunciado": "Em que sentido Wesley afirmava que quem nasceu de Deus não comete pecado (1 João 3.9)?",
+      "enunciado": "Por que Wesley compara o novo nascimento ao nascimento de um bebê?",
       "alternativas": [
-        "Não tem mais nenhuma falha ou erro",
-        "Não comete transgressão voluntária de uma lei conhecida, enquanto permanecer na fé e no amor, pela graça",
-        "Não pode mais ser tentado",
-        "Não pode perder a salvação"
+        "Porque o crente perde a memória da vida anterior e começa tudo do zero",
+        "Porque os sentidos espirituais despertam e a pessoa passa a perceber Deus",
+        "Porque o crente deixa de ter responsabilidade pelo que faz depois",
+        "Porque a conversão verdadeira acontece sempre na infância"
       ],
       "correta": 1,
-      "comentario": "O privilégio é não cometer pecado no sentido estrito de transgressão voluntária, pela graça e enquanto se permanece na fé e no amor. Não significa ausência de falhas ou de tentação."
+      "comentario": "O novo nascimento é santificação inicial: começa a restauração da imagem moral, com fé, esperança e amor."
     }
   ]
 }

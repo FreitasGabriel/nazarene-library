@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. IX",
   "questoes": [
     {
-      "enunciado": "Qual a diferença entre imagem natural e imagem moral de Deus, segundo Wiley?",
+      "enunciado": "Mesmo pessoas sem fé têm razão, consciência e capacidade de amar. Como Wiley explica isso depois da queda?",
       "alternativas": [
-        "São a mesma coisa com nomes diferentes",
-        "As duas foram totalmente perdidas e nunca são restauradas",
-        "A natural foi perdida e a moral permaneceu intacta",
-        "A natural (razão, liberdade, consciência) permanece danificada após a queda; a moral (retidão e santidade) foi perdida e é restaurada pela graça"
+        "A imagem de Deus ficou intacta em todos, e a queda afetou só o corpo",
+        "A imagem de Deus foi totalmente destruída, e essas capacidades humanas são só aparência",
+        "Essas capacidades vêm do batismo, que restaura a imagem perdida na queda",
+        "A imagem natural permanece, ainda que danificada; foi a imagem moral que se perdeu"
       ],
       "correta": 3,
-      "comentario": "A imagem natural inclui razão, liberdade, consciência moral e capacidade de amar; ela permanece, embora danificada. A imagem moral, a santidade original, foi perdida e é restaurada em Cristo."
+      "comentario": "Wiley distingue a imagem natural (razão, liberdade, consciência), que permanece danificada, da imagem moral (santidade), perdida na queda e restaurada pela graça."
     },
     {
-      "enunciado": "Qual teoria sobre a origem da alma ajuda, segundo o capítulo, a explicar a transmissão do pecado original?",
+      "enunciado": "Qual implicação ética decorre da unidade da raça humana ensinada no capítulo?",
       "alternativas": [
-        "Reencarnação",
-        "Traducianismo",
-        "Criacionismo",
-        "Preexistência"
+        "Separação entre as raças, entendida como vontade de Deus na criação",
+        "Igualdade e solidariedade de todos os povos, que têm uma origem comum",
+        "Responsabilidade moral apenas por quem pertence ao mesmo povo e nação",
+        "Diferenças de valor entre os povos, conforme a ordem em que surgiram"
       ],
       "correta": 1,
-      "comentario": "O traducianismo afirma que a alma é transmitida pelos pais junto com o corpo, o que ajuda a explicar a transmissão da depravação. A preexistência é rejeitada; o criacionismo diz que Deus cria cada alma diretamente."
+      "comentario": "Todos descendem de uma origem comum. Isso fundamenta a igualdade e a solidariedade entre os povos."
     },
     {
-      "enunciado": "Qual era o fundamento da santidade original de Adão, segundo o capítulo?",
+      "enunciado": "Por que a teoria do traducianismo interessa à doutrina do pecado?",
       "alternativas": [
-        "Apenas uma possibilidade neutra de ser santo",
-        "O conhecimento perfeito de todas as coisas",
-        "Uma santidade ética já amadurecida pela prova",
-        "A presença do Espírito Santo"
+        "Porque prova que as almas existiam antes do corpo e foram unidas a ele depois",
+        "Porque ensina que Deus cria cada alma pura diretamente, no momento da concepção de cada pessoa",
+        "Porque nega a existência da alma e explica o ser humano apenas pelo corpo",
+        "Se a alma é transmitida pelos pais, isso ajuda a explicar a transmissão do pecado original"
       ],
       "correta": 3,
-      "comentario": "A santidade original não era só possibilidade nem já santidade ética amadurecida: era real e sustentada pela presença do Espírito. Isso prepara a ligação entre inteira santificação e plenitude do Espírito."
+      "comentario": "O traducianismo afirma que a alma vem dos pais com o corpo. A preexistência é rejeitada, e o criacionismo diz que Deus cria cada alma diretamente."
     },
     {
-      "enunciado": "O que a unidade da raça humana fundamenta, segundo o capítulo?",
+      "enunciado": "Como era a santidade de Adão antes da queda, segundo Wiley?",
       "alternativas": [
-        "A superioridade de alguns povos",
-        "A separação entre raças",
-        "A ideia de várias criações independentes",
-        "A igualdade e a solidariedade de todos os povos"
+        "Apenas uma possibilidade neutra de ser santo, sem nenhuma inclinação natural para o bem",
+        "Uma santidade ética já provada e madura, que a queda depois destruiu",
+        "Uma santidade que dependia de conhecimento perfeito de todas as coisas",
+        "Uma santidade real, sustentada pelo Espírito, mas ainda não amadurecida pela prova"
       ],
       "correta": 3,
-      "comentario": "Todos os seres humanos descendem de uma origem comum. Isso fundamenta a igualdade e a solidariedade entre os povos."
+      "comentario": "Wiley rejeita os dois extremos: não era mera possibilidade, nem santidade já amadurecida. Isso prepara a ligação entre salvação, restauração da imagem moral e plenitude do Espírito."
     },
     {
-      "enunciado": "Qual visão sobre a constituição humana entende o ser humano como corpo, alma e espírito, três elementos distintos?",
+      "enunciado": "Qual leitura das duas narrativas da criação (Gênesis 1 e 2) está de acordo com o capítulo?",
       "alternativas": [
-        "Monismo materialista",
-        "Tricotomia",
-        "Traducianismo",
-        "Dicotomia"
+        "A segunda é só alegoria moral, enquanto a primeira é relato histórico",
+        "São complementares: a primeira mostra a imagem de Deus; a segunda detalha a formação do casal",
+        "São contraditórias entre si, e por isso uma delas deve ser descartada pelo leitor atento",
+        "Descrevem duas criações diferentes da humanidade, em épocas distintas"
       ],
       "correta": 1,
-      "comentario": "A tricotomia distingue corpo, alma e espírito. A dicotomia vê duas partes: corpo material e alma/espírito imaterial. Traducianismo trata da origem da alma, não da sua composição."
+      "comentario": "Wiley as trata como narrativas complementares, que juntas mostram o ser humano como ponto alto da criação."
     }
   ]
 }

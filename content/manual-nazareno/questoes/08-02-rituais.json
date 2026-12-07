@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte VIII, Rituais (¶703–709)",
   "questoes": [
     {
-      "enunciado": "Qual a diferença entre os rituais do Manual e os sacramentos?",
+      "enunciado": "Pais em dúvida entre batizar o filho ou apresentá-lo na dedicação pedem orientação. O que o Manual indica?",
       "alternativas": [
-        "Não há diferença",
-        "Os rituais substituem os sacramentos",
-        "Os rituais não são sacramentos, mas expressam publicamente a fé e os compromissos da comunidade",
-        "Os rituais são sacramentos de segunda categoria"
+        "A Junta da Igreja decide pelos pais, depois de ouvir o pastor",
+        "Só a dedicação é permitida, e o batismo fica para quando a criança puder crer e confessar",
+        "Os pais escolhem com orientação do pastor; em ambos, família e igreja se comprometem a ensinar",
+        "Só o batismo é permitido, e a dedicação foi retirada do Manual"
       ],
       "correta": 2,
-      "comentario": "Além dos dois sacramentos (batismo e Ceia), o Manual oferece rituais para momentos importantes, como dedicação de crianças, recepção de membros e matrimônio. Eles não são sacramentos."
+      "comentario": "O Manual oferece o batismo de crianças (¶702) e a dedicação (¶703)."
     },
     {
-      "enunciado": "No ritual de recepção de membros (¶704), o que a igreja reafirma?",
+      "enunciado": "No ritual de recepção de membros (¶704), qual documento a igreja reafirma?",
       "alternativas": [
-        "O regimento interno da igreja local",
-        "Apenas o Credo Niceno",
+        "O Credo Atanasiano, recitado na íntegra",
+        "O regimento interno da Junta Geral",
         "A Declaração de Fé Convencionada (¶20)",
-        "A lista de oficiais eleitos"
+        "A ata da última reunião anual da igreja"
       ],
       "correta": 2,
-      "comentario": "A igreja reafirma a Declaração de Fé Convencionada, e os candidatos confessam Cristo e se comprometem com os Pactos de Caráter e de Conduta Cristãos e com a missão da igreja."
+      "comentario": "Os candidatos confessam Cristo e se comprometem com os Pactos e com a missão da igreja."
     },
     {
-      "enunciado": "Diante da escolha entre batismo de criança (¶702) e dedicação (¶703), como os pais decidem?",
+      "enunciado": "A dedicação de um templo é um sacramento?",
       "alternativas": [
-        "Quem decide é a Junta da Igreja",
-        "A dedicação é obrigatória e o batismo é proibido",
-        "O batismo é obrigatório e a dedicação é proibida",
-        "Escolhem com orientação do pastor; em ambos os casos família e igreja se comprometem a ensinar a criança"
+        "Sim, porque consagra o edifício e o torna um lugar de graça especial para a congregação",
+        "Não, porque não tem nenhum valor espiritual, só administrativo",
+        "Sim: é o terceiro sacramento reconhecido pela Igreja do Nazareno",
+        "Não: é um ritual que expressa publicamente a fé e os compromissos da comunidade"
       ],
       "correta": 3,
-      "comentario": "O Manual oferece as duas opções. Os pais escolhem com orientação pastoral, e em ambos os casos espera-se a confissão pessoal de fé no futuro."
+      "comentario": "Os sacramentos são dois. Os rituais marcam momentos importantes da vida da igreja."
     },
     {
-      "enunciado": "Qual é o sentido do ofício fúnebre (¶706)?",
+      "enunciado": "Qual é o propósito do ofício fúnebre (¶706)?",
       "alternativas": [
         "Confortar os enlutados e proclamar a esperança da ressurreição",
-        "Apenas cumprir uma formalidade civil",
-        "Encomendar a alma ao purgatório",
-        "Garantir a salvação do falecido"
+        "Garantir a salvação do falecido",
+        "Encomendar a alma do falecido a um estado de purificação",
+        "Cumprir uma formalidade civil"
       ],
       "correta": 0,
-      "comentario": "O ofício fúnebre conforta os enlutados e proclama a esperança da ressurreição."
+      "comentario": "O ofício fúnebre consola e anuncia a ressurreição."
     },
     {
-      "enunciado": "Qual ritual constitui oficialmente uma nova congregação?",
+      "enunciado": "O que o ritual de recepção de membros revela sobre a identidade nazarena?",
       "alternativas": [
-        "Organização de uma igreja local (¶708)",
-        "Posse de oficiais (¶707)",
-        "Dedicação de templos (¶709)",
-        "Recepção de membros (¶704)"
+        "Ser membro envolve fé pessoal, a Declaração de Fé e o compromisso de amar em comunidade",
+        "Ser membro é apenas um registro administrativo, necessário para fins de votação",
+        "Ser membro exige uma vida sem falhas, comprovada antes da recepção",
+        "Ser membro depende de a família já pertencer à igreja local"
       ],
       "correta": 0,
-      "comentario": "O ritual do ¶708 organiza oficialmente uma igreja local. A dedicação de templos consagra um edifício, e a posse de oficiais instala os obreiros."
+      "comentario": "O ritual é momento de ensino e de compromisso comunitário."
     }
   ]
 }

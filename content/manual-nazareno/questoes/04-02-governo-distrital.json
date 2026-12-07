@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte IV, Governo Distrital (¶200–241)",
   "questoes": [
     {
-      "enunciado": "Com que frequência se reúne a assembleia distrital?",
+      "enunciado": "Um candidato ao ministério quer saber quem examina sua preparação e caráter antes da licença. Qual junta distrital faz isso?",
       "alternativas": [
-        "A cada dois anos",
-        "Mensalmente",
-        "Anualmente",
-        "A cada quatro anos"
+        "A Junta Distrital do DNI",
+        "A Junta Consultiva Distrital",
+        "A Junta de Credenciais Ministeriais",
+        "A Junta de Propriedades do distrito"
       ],
       "correta": 2,
-      "comentario": "A assembleia distrital se reúne anualmente, presidida por um superintendente geral ou por um presbítero que ele nomear."
-    },
-    {
-      "enunciado": "Qual é a duração do primeiro mandato do superintendente distrital (¶208)?",
-      "alternativas": [
-        "Um ano",
-        "Quatro anos",
-        "Dois anos de assembleia",
-        "Mandato vitalício"
-      ],
-      "correta": 2,
-      "comentario": "O superintendente distrital é um presbítero eleito pela assembleia (ou nomeado pelo superintendente geral), com primeiro mandato de dois anos de assembleia e possibilidade de reeleição."
-    },
-    {
-      "enunciado": "Qual junta distrital é o principal órgão de apoio ao superintendente entre as assembleias?",
-      "alternativas": [
-        "Junta de Estudos Ministeriais",
-        "Junta de Propriedades",
-        "Junta de Credenciais Ministeriais",
-        "Junta Consultiva"
-      ],
-      "correta": 3,
-      "comentario": "A Junta Consultiva apoia o superintendente entre as assembleias. A de Credenciais examina candidatos ao ministério, e a de Estudos acompanha sua formação."
-    },
-    {
-      "enunciado": "Qual destas funções é da assembleia distrital?",
-      "alternativas": [
-        "Eleger candidatos à ordenação e eleger delegados à Assembleia Geral",
-        "Aprovar emendas à Constituição sozinha",
-        "Eleger os superintendentes gerais",
-        "Escrever os Artigos de Fé"
-      ],
-      "correta": 0,
-      "comentario": "A assembleia distrital recebe relatórios, elege oficiais e juntas, elege candidatos à ordenação, concede licenças e elege delegados à Assembleia Geral."
+      "comentario": "A Junta de Credenciais examina candidatos; a de Estudos Ministeriais acompanha a formação; a Consultiva apoia o superintendente."
     },
     {
       "enunciado": "Por que o distrito é chamado de elo entre a igreja local e a igreja geral?",
       "alternativas": [
-        "Porque é a autoridade doutrinária máxima",
-        "Porque substitui a igreja local",
-        "Porque administra as finanças de todas as igrejas",
-        "Porque nele o ministro é licenciado e ordenado, novas igrejas nascem e as igrejas locais encontram apoio e prestação de contas"
+        "Porque substitui a igreja local nas decisões sobre membros e pastores",
+        "Porque é a autoridade doutrinária máxima da igreja, acima da própria Assembleia Geral",
+        "Nele ministros são licenciados e ordenados, igrejas nascem e as locais têm apoio e prestação de contas",
+        "Porque administra diretamente as finanças de todas as igrejas da região"
+      ],
+      "correta": 2,
+      "comentario": "O distrito conecta os níveis local e geral do governo representativo."
+    },
+    {
+      "enunciado": "Qual afirmação sobre o superintendente distrital está correta?",
+      "alternativas": [
+        "Pode ser qualquer membro leigo com experiência de liderança, eleito pela assembleia",
+        "É escolhido pela igreja local mais antiga do distrito, entre os seus pastores",
+        "É eleito pela Assembleia Geral para um mandato de quatro anos, renovável uma vez",
+        "Presbítero eleito pela assembleia (ou nomeado pelo superintendente geral), com primeiro mandato de dois anos"
       ],
       "correta": 3,
-      "comentario": "O distrito conecta a igreja local à geral: licencia e ordena ministros, organiza novas igrejas e oferece apoio e prestação de contas."
+      "comentario": "O ¶208 define o primeiro mandato e a possibilidade de reeleição."
+    },
+    {
+      "enunciado": "Quem participa da Assembleia Distrital como representante das igrejas locais?",
+      "alternativas": [
+        "Delegados leigos eleitos pelas igrejas, com os ministros e os líderes distritais",
+        "Apenas os pastores e os ministros ordenados do distrito, sem leigos",
+        "Todos os membros de todas as igrejas, que votam diretamente",
+        "Apenas o superintendente e a Junta Consultiva, que representam as igrejas do distrito"
+      ],
+      "correta": 0,
+      "comentario": "O ¶201 inclui ministros, oficiais, presidentes distritais e delegados leigos."
+    },
+    {
+      "enunciado": "Como os distritos se desenvolvem, segundo o Manual?",
+      "alternativas": [
+        "Todos começam já como Fase 3, com plenos direitos",
+        "Por decisão anual da igreja local mais forte da região",
+        "Por sorteio entre os distritos candidatos, realizado a cada quadriênio",
+        "Em fases (1, 2 e 3), conforme crescem em membros, liderança e sustento"
+      ],
+      "correta": 3,
+      "comentario": "As fases refletem maturidade do distrito em membros, liderança e autossustento."
     }
   ]
 }

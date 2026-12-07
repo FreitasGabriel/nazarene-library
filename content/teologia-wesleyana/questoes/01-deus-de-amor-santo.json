@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 1",
   "questoes": [
     {
-      "enunciado": "Por onde Wesley começa a doutrina de Deus?",
+      "enunciado": "Uma igreja prega um Deus que \"aceita tudo\" e nunca chama à mudança. Que desequilíbrio Collins aponta em Wesley?",
       "alternativas": [
-        "Pelas provas filosóficas da existência de Deus",
-        "Pela teoria do conhecimento",
-        "Pelo caráter de Deus revelado na Escritura, especialmente Deus é amor",
-        "Pela doutrina da predestinação"
+        "Santidade sem amor vira um juiz distante, sem misericórdia nenhuma",
+        "Excesso de doutrina da Trindade, que afasta o Deus próximo",
+        "Amor sem santidade vira indulgência, um Deus que tolera tudo",
+        "Ênfase exagerada na providência, que anula a liberdade"
       ],
       "correta": 2,
-      "comentario": "Wesley começa pelo caráter de Deus revelado na Bíblia. Deus é amor (1 Jo 4.8) dá o tom aos demais atributos, mas esse amor é sempre santo."
+      "comentario": "Para Wesley o amor de Deus é sempre santo. No Deus de amor santo, o perdão vem com o poder de mudar."
     },
     {
-      "enunciado": "Segundo a leitura de Wesley, o que aconteceria com um amor sem santidade?",
+      "enunciado": "Outra igreja prega só o juízo de Deus, sem graça. Qual o desequilíbrio, na leitura wesleyana?",
       "alternativas": [
-        "Viraria um juiz distante",
-        "Seria o ideal da vida cristã",
-        "Tornaria a salvação impossível",
-        "Viraria indulgência: um Deus que tolera tudo"
+        "Amor sem santidade vira indulgência que tolera tudo",
+        "Falta de ênfase nos sacramentos como meios de graça",
+        "Excesso de ênfase na experiência pessoal do crente",
+        "Santidade sem amor vira um juiz distante, sem graça"
       ],
       "correta": 3,
-      "comentario": "Amor sem santidade vira indulgência; santidade sem amor vira um juiz distante. No Deus de amor santo, o perdão vem com o poder de mudar."
+      "comentario": "O amor santo mantém juntos o que esses extremos separam."
     },
     {
-      "enunciado": "Como Wesley entendia a providência de Deus em relação à liberdade humana?",
+      "enunciado": "Alguém pergunta: \"Se Deus governa tudo, por que não força as pessoas a amá-lo?\" Como Wesley responderia?",
       "alternativas": [
-        "Deus governa como Governador sábio, respeitando a liberdade que restaurou pela graça, porque amor forçado não é amor",
-        "Deus não interfere no mundo",
-        "Deus é a causa de tudo o que acontece",
-        "A liberdade humana anula a providência"
+        "Deus governa como Governador sábio e respeita a liberdade que restaurou: amor forçado não é amor",
+        "Deus força os eleitos a crer e abandona os demais, porque sua vontade soberana não pode ser resistida",
+        "Deus não governa o mundo diretamente; ele deixou a história seguir pelas escolhas humanas",
+        "A liberdade humana é ilusão, porque tudo o que acontece já foi decretado por Deus"
       ],
       "correta": 0,
-      "comentario": "Wesley rejeitava a predestinação incondicional. Deus governa sem forçar ninguém a amá-lo."
+      "comentario": "Wesley rejeitava a predestinação incondicional. A providência trabalha para o bem sem anular a liberdade."
     },
     {
-      "enunciado": "Como Wesley tratava a doutrina da Trindade?",
+      "enunciado": "Por que Wesley começa a doutrina de Deus pelo caráter revelado na Escritura, e não por provas filosóficas?",
       "alternativas": [
-        "Como central, admitindo que o como é mistério, mas enfatizando o que: o Pai cria e envia, o Filho redime, o Espírito aplica a salvação",
-        "Como doutrina que deveria ser explicada racionalmente em detalhe",
-        "Como doutrina rejeitada",
-        "Como especulação dispensável"
+        "Porque \"Deus é amor\" dá o tom a todos os atributos, e esse amor é sempre santo",
+        "Porque a filosofia já havia provado tudo o que se pode saber sobre Deus",
+        "Porque considerava a razão inútil para pensar sobre o ser de Deus",
+        "Porque não acreditava que Deus tivesse atributos realmente distintos uns dos outros"
       ],
       "correta": 0,
-      "comentario": "Para Wesley a experiência cristã é trinitária: somos aceitos pelo Pai, por meio do Filho, no Espírito."
+      "comentario": "O ponto de partida de Wesley é o Deus revelado, não a teoria do conhecimento."
     },
     {
-      "enunciado": "Como Wesley definia a religião verdadeira?",
+      "enunciado": "Como Wesley tratava o mistério da Trindade?",
       "alternativas": [
-        "Cumprimento exato dos rituais",
-        "Adesão intelectual às doutrinas",
-        "Experiências espirituais extraordinárias",
-        "Amor a Deus e ao próximo brotando de um coração purificado"
+        "Rejeitava a doutrina da Trindade por ser misteriosa demais para o povo simples",
+        "Explicava o \"como\" da Trindade em detalhes racionais, para convencer os céticos",
+        "Considerava a Trindade irrelevante para a experiência cristã e por isso evitava pregar sobre ela",
+        "Admitia que o \"como\" é mistério, mas afirmava o \"que\": o Pai cria, o Filho redime, o Espírito aplica"
       ],
       "correta": 3,
-      "comentario": "Para Wesley a religião verdadeira é amor a Deus e ao próximo que brota de um coração purificado, reflexo do Deus de amor santo."
+      "comentario": "Para Wesley a experiência cristã é trinitária: aceitos pelo Pai, por meio do Filho, no Espírito."
     }
   ]
 }
