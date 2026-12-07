@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte II, A Igreja (¶17–20)",
   "questoes": [
     {
-      "enunciado": "Como a Constituição define a Igreja universal (¶17)?",
+      "enunciado": "Um cristão de outra denominação, regenerado, faz parte da Igreja universal segundo o ¶17?",
       "alternativas": [
-        "Todas as pessoas batizadas em qualquer igreja",
-        "Os membros da Igreja do Nazareno",
-        "Todas as pessoas espiritualmente regeneradas, cujos nomes estão escritos no céu",
-        "As congregações oficialmente organizadas"
+        "Não: só os membros da Igreja do Nazareno fazem parte da Igreja de Deus",
+        "Só se tiver sido batizado por imersão, conforme o modelo descrito no Novo Testamento",
+        "Sim: a Igreja universal é formada por todas as pessoas espiritualmente regeneradas",
+        "Só se aceitar todos os 16 Artigos de Fé como estão no Manual"
       ],
       "correta": 2,
-      "comentario": "A Constituição distingue três sentidos: a Igreja universal (todos os regenerados), as igrejas individuais (¶18) e a Igreja do Nazareno (¶19)."
+      "comentario": "O ¶17 define a Igreja universal pela regeneração, não pela denominação. A Igreja do Nazareno (¶19) é uma associação voluntária dentro dela."
     },
     {
-      "enunciado": "Por que a Declaração de Fé Convencionada (¶20) é mais curta que os 16 Artigos de Fé?",
+      "enunciado": "Por que a Declaração de Fé Convencionada exige menos do que os 16 Artigos para a membresia?",
       "alternativas": [
-        "Porque vale apenas para ministros",
-        "Porque foi escrita antes dos Artigos",
-        "Porque marca o mínimo necessário para alguém ser recebido como membro, já que a membresia se baseia na regeneração",
-        "Porque substitui os Artigos de Fé"
+        "Porque os 16 Artigos de Fé foram revogados e substituídos pela Declaração",
+        "Porque os membros não precisam conhecer a doutrina da igreja para serem recebidos em plena comunhão",
+        "A membresia se baseia na regeneração, e a Declaração marca o mínimo ligado a essa experiência",
+        "Porque a Declaração vale só para crianças e adolescentes recebidos como membros"
       ],
       "correta": 2,
-      "comentario": "O direito de ser membro se baseia na regeneração, por isso a igreja exige apenas uma declaração ligada à experiência cristã. Os 16 Artigos são o padrão doutrinário da denominação e de seus ministros."
+      "comentario": "Os 16 Artigos são o padrão doutrinário da denominação e de seus ministros; a Declaração é o mínimo para receber membros."
     },
     {
-      "enunciado": "Quantas afirmações compõem a Declaração de Fé Convencionada?",
+      "enunciado": "Qual destes propósitos aparece na definição da Igreja do Nazareno no ¶19?",
       "alternativas": [
-        "Doze",
-        "Oito",
-        "Três",
-        "Dezesseis"
+        "A conquista de influência política para defender valores cristãos",
+        "A inteira santificação dos crentes e sua edificação em santidade",
+        "A preservação dos costumes culturais de cada comunidade",
+        "A formação de uma igreja nacional forte em cada país"
       ],
       "correta": 1,
-      "comentario": "A Declaração tem oito afirmações breves, de Deus Trino até a volta do Senhor, a ressurreição e o juízo final."
+      "comentario": "O ¶19 inclui comunhão santa, conversão dos pecadores, inteira santificação, edificação em santidade, simplicidade e poder da igreja do NT e pregação a toda criatura."
     },
     {
-      "enunciado": "Qual destas afirmações faz parte da Declaração de Fé Convencionada?",
+      "enunciado": "Uma candidata à membresia ainda não foi inteiramente santificada, mas crê que os crentes devem ser santificados pela fé. Ela pode afirmar a Declaração?",
       "alternativas": [
-        "Somente os eleitos podem ser salvos",
-        "O batismo deve ser por imersão",
-        "Os crentes, depois da regeneração, devem ser inteiramente santificados pela fé",
-        "O dízimo é condição para a salvação"
+        "Não: a Declaração de Fé não fala de santificação, só de arrependimento e fé",
+        "Sim, mas só como membro associado, até que ela seja inteiramente santificada",
+        "Sim: a Declaração afirma que, depois da regeneração, os crentes devem ser santificados pela fé",
+        "Não: só quem já foi inteiramente santificado pode ser recebido como membro pleno da igreja local"
       ],
       "correta": 2,
-      "comentario": "Entre as oito afirmações estão a inteira santificação pela fé depois da regeneração e o testemunho do Espírito sobre o novo nascimento e a inteira santificação."
+      "comentario": "A Declaração expressa crença, não exige que a experiência já tenha ocorrido. O Pacto de Caráter fala em estar purificado ou desejar ardentemente estar."
     },
     {
-      "enunciado": "Ao receber novos membros, o que o pastor deve explicar (¶109.1)?",
+      "enunciado": "O que o pastor deve explicar aos candidatos antes da recepção, segundo o ¶109.1?",
       "alternativas": [
-        "A história de cada superintendente geral",
-        "O regimento da assembleia distrital",
-        "Os Artigos de Fé, o Pacto de Caráter Cristão e o Pacto de Conduta Cristã",
-        "Apenas o horário dos cultos"
+        "Apenas a história da denominação e de seus fundadores",
+        "O regimento interno da Junta Geral e de seus comitês",
+        "Os Artigos de Fé e os Pactos de Caráter e de Conduta Cristã",
+        "As regras sobre as finanças e o patrimônio da igreja local e do distrito"
       ],
       "correta": 2,
-      "comentario": "O Manual pede que o pastor explique os Artigos de Fé, o Pacto de Caráter Cristão e o Pacto de Conduta Cristã aos que serão recebidos como membros.",
+      "comentario": "A recepção é momento de ensino da doutrina e da vida esperada de um membro.",
       "fonte": "Manual 2023, ¶20 e ¶109.1"
     }
   ]

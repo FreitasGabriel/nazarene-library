@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. VI",
   "questoes": [
     {
-      "enunciado": "Em quais três grupos Wiley organiza os atributos de Deus?",
+      "enunciado": "Um pregador fala tanto do amor de Deus que diz: \"Deus não se importa com o pecado, só quer que você seja feliz.\" Que princípio do cap. VI ele esquece?",
       "alternativas": [
-        "Naturais, sobrenaturais e humanos",
-        "Absolutos, relativos e morais",
-        "Físicos, mentais e espirituais",
-        "Comunicáveis, incomunicáveis e ocultos"
+        "Que Deus é onipresente e, por isso, vê também o que fazemos em segredo",
+        "Santidade e amor andam juntos: um amor sem santidade seria indulgente",
+        "Que Deus é eterno, e por isso sua paciência com o pecado não tem fim",
+        "Que os atributos de Deus são apenas nomes humanos, sem realidade em Deus"
       ],
       "correta": 1,
-      "comentario": "Os absolutos descrevem Deus em si mesmo, os relativos descrevem Deus em relação à criação e os morais descrevem seu caráter em relação a seres morais."
+      "comentario": "Wiley alerta que um Deus só de poder seria assustador, e um amor sem santidade seria indulgente. A Bíblia mostra um Deus que ama santamente."
     },
     {
-      "enunciado": "Qual destes é um atributo relativo, isto é, descreve Deus em relação à criação?",
+      "enunciado": "Uma pessoa diz: \"Deus em parte é amor e em parte é justiça; às vezes uma parte vence a outra.\" Qual erro Wiley aponta?",
       "alternativas": [
-        "Eternidade",
-        "Imutabilidade",
-        "Onipresença",
-        "Infinitude"
+        "Afirmar que Deus é amor, como faz a primeira carta de João",
+        "Afirmar que Deus é justo e retribui segundo a verdade",
+        "Separar os atributos como partes independentes, quando cada um descreve o mesmo Deus",
+        "Estudar os atributos a partir do que a própria Bíblia diz sobre Deus e suas obras"
       ],
       "correta": 2,
-      "comentario": "Onipresença, onipotência, onisciência, sabedoria e bondade são relativos. Eternidade, imutabilidade e infinitude são atributos absolutos."
+      "comentario": "Atributos não são partes de Deus. Separá-los como se competissem, ou reduzi-los a nomes vazios, são os dois erros que Wiley aponta."
     },
     {
-      "enunciado": "Por que santidade e amor precisam ser pensados juntos, segundo o capítulo?",
+      "enunciado": "Qual par de atributos pertence ao mesmo grupo na classificação de Wiley?",
       "alternativas": [
-        "Porque o amor anula a santidade",
-        "Porque um Deus só de poder seria assustador e um amor sem santidade seria indulgente: a Bíblia mostra um Deus santo que ama",
-        "Porque a santidade pertence ao Antigo Testamento e o amor ao Novo",
-        "Porque são o mesmo atributo com nomes diferentes"
+        "Onipresença e santidade moral",
+        "Eternidade e imutabilidade",
+        "Onisciência e justiça",
+        "Imensidade e graça"
       ],
       "correta": 1,
-      "comentario": "Santidade e amor andam juntos em Deus. É por isso que o Manual fala de amor santo: Deus ama santamente e é santo em seu amor."
+      "comentario": "Eternidade e imutabilidade são absolutos (Deus em si mesmo). Onipresença e onisciência são relativos (em relação à criação); santidade, justiça e graça são morais."
     },
     {
-      "enunciado": "Qual erro Wiley alerta ao falar dos atributos de Deus?",
+      "enunciado": "Alguém pergunta: \"Se Deus sabe o que vou escolher amanhã, então não sou livre.\" Como o cap. VI responde?",
       "alternativas": [
-        "Afirmar que Deus é santo",
-        "Separá-los como partes independentes ou reduzi-los a meros nomes sem realidade",
-        "Relacioná-los com a vida cristã",
-        "Estudá-los pela Bíblia"
+        "Deus não conhece o futuro, justamente para que sejamos realmente livres",
+        "Deus conhece todas as coisas, inclusive o futuro, sem anular a liberdade humana",
+        "O conhecimento que Deus tem do futuro determina todas as escolhas humanas",
+        "A liberdade humana é apenas uma ilusão, porque tudo já está conhecido e fixado por Deus"
       ],
       "correta": 1,
-      "comentario": "Atributos não são partes de Deus: cada um descreve o mesmo Deus sob um ângulo diferente. Separá-los ou esvaziá-los distorce a doutrina."
+      "comentario": "Wiley afirma a onisciência e a liberdade ao mesmo tempo: conhecer de antemão não é o mesmo que causar."
     },
     {
-      "enunciado": "Como o capítulo entende a onisciência de Deus em relação à liberdade humana?",
+      "enunciado": "Por que a santidade é chamada, no estudo, de atributo central da tradição de santidade?",
       "alternativas": [
-        "O conhecimento de Deus determina todas as escolhas humanas",
-        "Deus não conhece o futuro para preservar a liberdade",
-        "A liberdade humana é apenas aparente",
-        "Deus conhece todas as coisas, inclusive o futuro, sem que isso anule a liberdade humana"
+        "Porque é o único atributo moral de Deus, e todos os demais são atributos naturais",
+        "Porque substitui o amor como chave para compreender quem Deus é",
+        "Porque é um atributo relativo, que só existe em relação à criação",
+        "Porque Deus é puro e separado de todo mal e chama seu povo a ser santo"
       ],
       "correta": 3,
-      "comentario": "Para Wiley, Deus conhece todas as coisas, inclusive o futuro, e esse conhecimento não causa nem anula as escolhas livres das pessoas."
+      "comentario": "A santidade descreve o caráter de Deus e fundamenta o chamado à santificação. Ela não exclui o amor nem é o único atributo moral."
     }
   ]
 }

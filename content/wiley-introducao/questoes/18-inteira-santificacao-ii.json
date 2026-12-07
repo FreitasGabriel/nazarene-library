@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XVIII",
   "questoes": [
     {
-      "enunciado": "Quais são os dois lados da inteira santificação, segundo Wiley?",
+      "enunciado": "Um irmão desanima: \"Se fosse inteiramente santificado, eu não seria mais tentado.\" Como Wiley responde?",
       "alternativas": [
-        "Justificação e adoção",
-        "Batismo e Ceia",
-        "Arrependimento e penitência",
-        "Purificação do pecado e consagração positiva a Deus"
+        "Ele tem razão: sentir tentação prova que a santificação ainda não aconteceu de fato",
+        "A tentação acaba com a santificação, mas os erros de julgamento continuam acontecendo",
+        "A perfeição cristã é perfeição absoluta, como a de Deus, por isso a dúvida faz sentido",
+        "A perfeição cristã não é ausência de tentação, mas amor perfeito, sem pecado interior rival"
       ],
       "correta": 3,
-      "comentario": "O lado negativo é a purificação da depravação herdada (algo é removido); o lado positivo é a consagração e o enchimento do Espírito e do amor (algo é dado)."
+      "comentario": "Wiley começa pelo que a perfeição não é: não é absoluta, adâmica ou angelical, nem ausência de erros, enfermidades ou tentações."
     },
     {
-      "enunciado": "Qual destas afirmações sobre a perfeição cristã está correta?",
+      "enunciado": "Na inteira santificação, qual é o lado \"negativo\" e o \"positivo\"?",
       "alternativas": [
-        "É amor perfeito, um coração inteiramente voltado a amar a Deus e ao próximo",
-        "É ausência de erros e tentações",
-        "É um estado do qual não se pode cair",
-        "É perfeição absoluta, igual à de Deus"
+        "Negativo: purificação da depravação; positivo: consagração e enchimento do Espírito",
+        "Negativo: perda do medo de perder a salvação; positivo: recebimento de novos dons",
+        "Negativo: abandono das atividades da igreja; positivo: adoção da vida contemplativa",
+        "Negativo: arrependimento dos pecados pessoais; positivo: batismo nas águas"
       ],
       "correta": 0,
-      "comentario": "Wiley define a perfeição cristã como amor perfeito. Ela não é perfeição absoluta, angelical ou adâmica, não elimina erros, enfermidades ou tentações e não é um estado do qual não se pode cair."
+      "comentario": "Algo é removido (o pecado interior) e algo é dado (o Espírito e o amor)."
     },
     {
-      "enunciado": "Qual é a relação entre pureza e maturidade na perfeição cristã?",
+      "enunciado": "Um jovem recém-santificado ainda é imaturo em muitas áreas. Isso contradiz sua experiência?",
       "alternativas": [
-        "A maturidade é instantânea e a pureza é gradual",
-        "São sinônimos",
-        "Não são a mesma coisa: um coração pode ser puro e ainda imaturo",
-        "A pureza só vem depois da maturidade completa"
+        "Sim: pureza e maturidade chegam juntas, no mesmo momento",
+        "Sim: a imaturidade espiritual prova que faltou a santificação",
+        "Não: pureza e maturidade são diferentes; o coração pode ser puro e ainda imaturo",
+        "Não, porque a maturidade espiritual é irrelevante para a vida de santidade"
       ],
       "correta": 2,
-      "comentario": "A pureza vem num instante; a maturidade vem com o crescimento na graça. É o mesmo ensino do Artigo X.1."
+      "comentario": "O Artigo X.1 e Wiley distinguem pureza (instantânea) e maturidade (crescimento na graça)."
     },
     {
-      "enunciado": "Na inteira santificação, qual é o papel humano e qual é o papel divino?",
+      "enunciado": "Na inteira santificação, qual é a relação entre consagração humana e ação divina?",
       "alternativas": [
-        "Não há papel humano algum",
-        "O ser humano purifica-se e Deus aprova",
-        "Deus consagra e o ser humano purifica",
-        "O ser humano consagra-se e crê; Deus purifica e enche"
+        "Deus faz tudo sozinho, sem consagração nem fé",
+        "A consagração completa já é, por si, a santificação",
+        "A pessoa se purifica pelo esforço, e Deus confirma",
+        "A pessoa se consagra e crê; Deus purifica e enche"
       ],
       "correta": 3,
-      "comentario": "A consagração e a fé precedem, mas é Deus quem santifica: ele purifica o coração e o enche com seu Espírito e com amor."
+      "comentario": "A consagração precede, mas quem santifica é Deus. A fé é o meio de recebê-la."
     },
     {
-      "enunciado": "Quando a perfeição cristã pode ser recebida, segundo o capítulo?",
+      "enunciado": "Por que a inteira santificação é a razão de existir da Igreja do Nazareno?",
       "alternativas": [
-        "Nesta vida, pela fé, agora",
-        "Somente após a ressurreição",
-        "Somente após anos de ministério",
-        "Somente na hora da morte"
+        "Porque a denominação existe para preservar e propagar a santidade cristã",
+        "Porque foi uma doutrina nova, criada pelos fundadores nazarenos",
+        "Porque é a única doutrina que a igreja ensina de forma oficial",
+        "Porque a igreja exige perfeição absoluta de todos os seus membros desde a recepção"
       ],
       "correta": 0,
-      "comentario": "A perfeição cristã é uma experiência atual, para esta vida, recebida pela fé, e não apenas na hora da morte."
+      "comentario": "Wiley encerra a Parte V lembrando que a santidade não é troféu, mas liberdade de amar, e que a denominação existe para preservá-la e propagá-la."
     }
   ]
 }

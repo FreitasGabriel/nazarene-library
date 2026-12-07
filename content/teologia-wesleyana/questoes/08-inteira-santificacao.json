@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 8",
   "questoes": [
     {
-      "enunciado": "Como Wesley se referia à perfeição cristã em relação ao metodismo?",
+      "enunciado": "Uma irmã inteiramente santificada ora: \"Perdoa as nossas dívidas.\" Isso é contraditório?",
       "alternativas": [
-        "Como doutrina secundária",
-        "Como ideia emprestada dos calvinistas",
-        "Como algo reservado aos ministros",
-        "Como o grande depósito confiado aos metodistas"
+        "Sim: quem foi inteiramente santificado não precisa mais pedir perdão a Deus por nada",
+        "Sim: pedir perdão prova que ela ainda não foi inteiramente santificada",
+        "Não, porque a oração do Pai Nosso é só uma formalidade do culto",
+        "Não: erros e fraquezas continuam, e mesmo o santificado depende do sangue de Cristo"
       ],
       "correta": 3,
-      "comentario": "Wesley dizia que a perfeição cristã era o grande depósito confiado aos metodistas, e que Deus os levantou principalmente para propagá-la. A Igreja do Nazareno herdou essa ênfase."
+      "comentario": "A perfeição cristã não é absoluta. Por isso o santificado continua dependendo de Cristo."
     },
     {
-      "enunciado": "Por que até quem é inteiramente santificado precisa do sangue de Cristo e ora perdoa as nossas dívidas?",
+      "enunciado": "Um crente diz: \"A santificação é só um processo; não existe momento de purificação.\" Como Wesley responderia?",
       "alternativas": [
-        "Porque a inteira santificação não purifica o coração",
-        "Porque ignorância, erros de julgamento e fraquezas continuam",
-        "Porque continua pecando voluntariamente",
-        "Porque a oração é só uma formalidade"
+        "Concorda: a santificação é só gradual, sem nenhum momento definido ao longo da vida",
+        "Há processo antes, purificação instantânea pela fé e crescimento depois",
+        "Diz que ela é só instantânea, sem crescimento antes nem depois",
+        "Diz que a inteira santificação só acontece no momento da morte"
       ],
       "correta": 1,
-      "comentario": "A perfeição cristã não é absoluta: erros, enganos e fraquezas permanecem. Por isso o santificado continua dependendo de Cristo."
+      "comentario": "Wesley une crise e processo, outro exemplo do teólogo do \"e\"."
     },
     {
-      "enunciado": "Como Wesley une os aspectos instantâneo e gradual da inteira santificação?",
+      "enunciado": "Uma igreja reduz a santidade a uma lista de proibições. Que risco Collins identifica?",
       "alternativas": [
-        "Há processo antes, purificação instantânea pela fé e crescimento contínuo depois",
-        "O aspecto instantâneo acontece apenas na morte",
-        "Só existe o aspecto instantâneo, sem crescimento depois",
-        "Só existe o aspecto gradual"
+        "O legalismo, que reduz a santidade a regras externas",
+        "O esquecimento da doutrina pelas novas gerações",
+        "O entusiasmo, que confia em impressões sem fruto",
+        "O quietismo, que espera passivamente sem usar os meios"
       ],
       "correta": 0,
-      "comentario": "Depois do novo nascimento o crente cresce e se arrepende do pecado que permanece; a purificação do coração é recebida pela fé, num instante; e o amor continua amadurecendo para sempre."
+      "comentario": "Os dois riscos são legalismo e esquecimento. A santidade é amar com o amor de Deus, e não só evitar o mal."
     },
     {
-      "enunciado": "Quando Wesley pregava que se deve esperar a inteira santificação?",
+      "enunciado": "Por que a inteira santificação é chamada de \"a excelência do amor\"?",
       "alternativas": [
-        "Agora, pela fé",
-        "Apenas no céu",
-        "Apenas na hora da morte",
-        "Somente após anos de ministério"
+        "Porque une pureza de coração e amor que transborda em boas obras",
+        "Porque é uma experiência reservada a líderes e ministros",
+        "Porque é uma emoção intensa que o crente sente ao ser santificado",
+        "Porque é só a ausência de pecado, sem nenhum conteúdo positivo"
       ],
       "correta": 0,
-      "comentario": "Wesley pregava que a inteira santificação deve ser esperada agora, pela fé, e não apenas na hora da morte."
+      "comentario": "A santidade não é só \"não fazer o mal\": é amar a Deus e ao próximo."
     },
     {
-      "enunciado": "Quais dois riscos a doutrina da santidade corre, segundo o capítulo?",
+      "enunciado": "A inteira santificação pode ser perdida, segundo Wesley?",
       "alternativas": [
-        "A ênfase na graça e a ênfase no amor",
-        "O batismo infantil e a Ceia frequente",
-        "O legalismo (reduzi-la a regras externas) e o esquecimento (deixar de pregá-la)",
-        "O excesso de oração e o excesso de estudo"
+        "Não, nunca",
+        "Só se o crente abandonar a igreja formalmente",
+        "Sim, pelo pecado e pela negligência",
+        "Só por pecados graves cometidos em público"
       ],
       "correta": 2,
-      "comentario": "O caminho wesleyano é anunciar o amor perfeito como promessa possível e alegre, sem reduzi-lo a regras e sem silenciá-lo."
+      "comentario": "Wesley diz que ela não é estado final nem impossível de perder. Depois dela, o amor continua crescendo."
     }
   ]
 }

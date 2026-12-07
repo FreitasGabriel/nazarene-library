@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Preâmbulo e Parte I, Declaração Histórica",
   "questoes": [
     {
-      "enunciado": "Quais foram os três marcos teológicos do avivamento wesleyano, segundo a Declaração Histórica?",
+      "enunciado": "Alguém diz que a Igreja do Nazareno \"rompeu com a tradição cristã para começar algo novo\". Como a Declaração Histórica responde?",
       "alternativas": [
-        "Batismo, Ceia e cura divina",
-        "Predestinação, perseverança e eleição",
-        "Escritura, tradição e razão",
-        "Justificação pela graça mediante a fé; santificação ou perfeição cristã pela fé; testemunho do Espírito"
+        "Concorda: a igreja rejeita tudo o que veio antes de Wesley e recomeça a partir dele",
+        "Diz que a igreja é a continuação direta da Igreja Católica medieval, por sucessão ininterrupta de bispos",
+        "Diz que a igreja só reconhece a sua própria história a partir da união de 1908",
+        "Ela se vê como ramo da Igreja una, santa, universal e apostólica, e aceita os credos antigos"
       ],
       "correta": 3,
-      "comentario": "O Manual aponta três marcos: justificação pela graça mediante a fé, santificação ou perfeição cristã também pela fé, e o testemunho do Espírito, que dá certeza da graça."
+      "comentario": "A Declaração começa situando os nazarenos na Igreja universal, partilhando Palavra, sacramentos e ministério. O que os distingue é a ênfase na vida santa e na inteira santificação."
     },
     {
-      "enunciado": "Qual é a declaração de missão da Igreja do Nazareno?",
+      "enunciado": "Qual combinação de ênfases marcou teologicamente o avivamento wesleyano, segundo o Manual?",
       "alternativas": [
-        "Unir todas as denominações cristãs",
-        "Fazer discípulos à semelhança de Cristo nas nações",
-        "Preservar a cultura metodista",
-        "Construir templos em todos os países"
+        "Predestinação, perseverança dos santos e eleição incondicional dos salvos",
+        "Justificação pela fé, perfeição cristã pela fé e testemunho do Espírito",
+        "Escritura, tradição e razão como fontes de igual autoridade",
+        "Sacramentos, liturgia solene e governo episcopal por sucessão"
       ],
       "correta": 1,
-      "comentario": "A missão é fazer discípulos à semelhança de Cristo nas nações. O objetivo principal é fazer avançar o Reino de Deus preservando e propagando a santidade cristã."
+      "comentario": "Os três marcos são justificação, santificação e testemunho do Espírito. A contribuição de Wesley foi enfatizar a inteira santificação como provisão para esta vida."
     },
     {
-      "enunciado": "Quais são os três valores fundamentais da Igreja do Nazareno?",
+      "enunciado": "Por que o avivamento wesleyano organizava sociedades, classes e bandas?",
       "alternativas": [
-        "Adoração, evangelismo e compaixão",
-        "Fé, esperança e amor",
-        "Cristãos, santos e missionais",
-        "Oração, jejum e oferta"
+        "Para separar ricos e pobres em reuniões diferentes",
+        "Para formar apenas pregadores que depois seriam ordenados",
+        "Para discipular as pessoas em pequenos grupos, com cuidado mútuo",
+        "Para substituir a Igreja da Inglaterra por uma nova igreja independente"
       ],
       "correta": 2,
-      "comentario": "O Preâmbulo resume a identidade nazarena em três valores: somos cristãos, santos e missionais."
+      "comentario": "O avivamento contou com pregadores leigos e pequenos grupos de discipulado. O metodismo era movimento de renovação, não uma nova igreja."
     },
     {
-      "enunciado": "Quem liderava em Nova Iorque as reuniões de terça-feira para a promoção da santidade?",
+      "enunciado": "Por que, segundo a Declaração, a Igreja do Nazareno nasceu?",
       "alternativas": [
-        "Phineas F. Bresee",
-        "Anna S. Hanscome",
-        "Timothy Merritt",
-        "Phoebe Palmer"
+        "De uma missão enviada da Inglaterra para plantar igrejas na América",
+        "De uma divisão entre metodistas por questões de governo da igreja",
+        "Da iniciativa de um único fundador, que reuniu seguidores ao redor de si",
+        "Do desejo de unir muitas organizações de santidade numa só igreja"
       ],
       "correta": 3,
-      "comentario": "Phoebe Palmer liderava as reuniões de terça-feira e tornou-se oradora e escritora influente. Timothy Merritt editava um periódico dedicado à perfeição cristã."
+      "comentario": "O movimento de santidade do século XIX gerou várias igrejas, missões e associações; a igreja nasceu do desejo de uni-las."
     },
     {
-      "enunciado": "Qual foi a contribuição específica de Wesley destacada pela Declaração Histórica?",
+      "enunciado": "Uma igreja local investe muito em compaixão, mas não ensina santidade. À luz do objetivo principal do Preâmbulo, o que falta?",
       "alternativas": [
-        "Fundar a Igreja do Nazareno",
-        "Abolir os sacramentos",
-        "Enfatizar a inteira santificação como provisão da graça para esta vida",
-        "Criar o batismo por imersão"
+        "Mais reuniões administrativas, para fortalecer o governo da igreja",
+        "Nada, porque a compaixão já é uma das sete características da igreja",
+        "Preservar e propagar a santidade cristã, objetivo principal para fazer avançar o Reino",
+        "Mais liturgia, para aproximar o culto das raízes anglicanas de Wesley e dar mais solenidade"
       ],
       "correta": 2,
-      "comentario": "Wesley enfatizou a inteira santificação como provisão da graça para esta vida. O avivamento também tinha pregadores leigos e pequenos grupos chamados sociedades, classes e bandas."
+      "comentario": "A compaixão é uma das características nazarenas, mas o objetivo principal é fazer avançar o Reino preservando e propagando a santidade cristã."
     }
   ]
 }

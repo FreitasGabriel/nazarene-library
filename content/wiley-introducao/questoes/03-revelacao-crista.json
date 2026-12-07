@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. III",
   "questoes": [
     {
-      "enunciado": "Qual é a limitação da revelação geral, segundo Wiley?",
+      "enunciado": "Alguém afirma: \"Quem observa a natureza já tem tudo o que precisa para ser salvo.\" Como Wiley avalia isso?",
       "alternativas": [
-        "É suficiente para a salvação de quem a segue",
-        "É falsa e enganosa",
-        "Só alcança os povos que já conhecem a Bíblia",
-        "É real, mas insuficiente para salvar: deixa o ser humano sem desculpa, mas não mostra o caminho da redenção"
+        "A revelação geral é falsa e não revela nada de Deus, apenas projeções humanas",
+        "A natureza só revela Deus a quem já conhece a Bíblia e lê o mundo à luz dela",
+        "Está correto, porque a natureza revela plenamente a Deus a quem a observa com atenção",
+        "A revelação geral é real, mas não salva: deixa sem desculpa, sem mostrar a redenção"
       ],
       "correta": 3,
-      "comentario": "Deus se revela na natureza, na consciência e na história. Essa revelação geral é verdadeira, mas não revela o caminho da redenção, que vem pela revelação especial em Cristo."
+      "comentario": "Deus se revela na natureza, na consciência e na história. Essa revelação é verdadeira, mas o caminho da redenção vem pela revelação especial, que culmina em Cristo."
     },
     {
-      "enunciado": "Qual teoria da inspiração o livro adota?",
+      "enunciado": "Os estilos de Paulo e de João são muito diferentes. Qual teoria da inspiração explica isso sem negar que a Bíblia é Palavra de Deus?",
       "alternativas": [
-        "Inspiração apenas dos conceitos, sem relação com o texto",
-        "Mecânica ou ditado",
-        "Dinâmica: Deus agiu sobre homens santos usando suas faculdades, estilo e contexto",
-        "Intuição ou iluminação"
+        "A da iluminação, em que a inspiração é só uma percepção religiosa mais elevada",
+        "Nenhuma: a diferença de estilos prova que a Bíblia não é inspirada",
+        "A dinâmica, em que Deus usou as faculdades, o estilo e o contexto de cada autor",
+        "A mecânica, em que os autores escreveram como ditado"
       ],
       "correta": 2,
-      "comentario": "A teoria mecânica ignora a personalidade dos autores, e a da iluminação reduz a autoridade da Bíblia. A dinâmica une a ação de Deus e a participação real dos escritores."
+      "comentario": "A teoria mecânica não explica estilos diferentes, e a da iluminação diminui a autoridade bíblica. A dinâmica une a ação divina e a personalidade real dos escritores."
     },
     {
-      "enunciado": "Qual distinção Wiley faz entre revelação e inspiração?",
+      "enunciado": "Qual a diferença entre revelação e inspiração, segundo Wiley?",
       "alternativas": [
         "Na revelação Deus comunica a verdade; na inspiração garante o registro fiel dela",
-        "São sinônimos",
-        "A inspiração vem antes da revelação",
-        "A revelação é humana e a inspiração é divina"
+        "Na revelação Deus garante o registro; na inspiração comunica a verdade",
+        "A inspiração é mais ampla que a revelação e inclui toda a literatura religiosa edificante",
+        "Não há diferença: são sinônimos"
       ],
       "correta": 0,
-      "comentario": "Revelação é a comunicação da verdade por Deus; inspiração é a ação do Espírito que garante que o registro dessa verdade seja fiel e seja Palavra de Deus."
+      "comentario": "Revelação é Deus dar a conhecer a verdade; inspiração é a ação do Espírito sobre os escritores para que o registro seja fiel."
     },
     {
-      "enunciado": "Qual destas NÃO está entre as credenciais da revelação especial apresentadas no capítulo?",
+      "enunciado": "Uma pessoa diz que Jesus foi apenas um grande mestre humano. Qual credencial da revelação especial Wiley usaria contra isso?",
       "alternativas": [
-        "O testemunho do Espírito Santo",
-        "A profecia cumprida",
-        "O consenso dos filósofos",
-        "Os milagres"
+        "O consenso dos filósofos antigos e modernos sobre a sabedoria de Jesus",
+        "A beleza literária dos evangelhos, superior à dos outros textos da época",
+        "A personalidade única de Cristo, cuja vida e ensino não se explicam por causas humanas",
+        "A antiguidade e a grande quantidade dos manuscritos que preservaram os evangelhos até hoje"
       ],
       "correta": 2,
-      "comentario": "As quatro credenciais são os milagres, a profecia cumprida, a personalidade única de Cristo e o testemunho do Espírito Santo."
+      "comentario": "As quatro credenciais são milagres, profecia cumprida, a personalidade única de Cristo e o testemunho do Espírito. A personalidade de Cristo responde diretamente à objeção."
     },
     {
-      "enunciado": "Qual crítica o livro faz à teoria mecânica (ou do ditado) da inspiração?",
+      "enunciado": "O que Wiley quer dizer com a ideia de \"homens santos e Bíblia santa\"?",
       "alternativas": [
-        "Diminui a autoridade da Bíblia ao torná-la comum",
-        "Torna a Bíblia dependente da Igreja",
-        "Ignora a personalidade e o estilo de cada escritor",
-        "Nega que Deus tenha agido na Escritura"
+        "A Bíblia torna santos automaticamente os que a possuem e a leem",
+        "Só pessoas santas conseguem ler a Bíblia",
+        "Deus usou pessoas consagradas para produzir um livro santo",
+        "Os autores eram perfeitos e sem pecado"
       ],
       "correta": 2,
-      "comentario": "A teoria mecânica trata os autores como instrumentos passivos e ignora sua personalidade e estilo. Já a teoria da iluminação é criticada por diminuir a autoridade da Bíblia."
+      "comentario": "O capítulo termina destacando que a inspiração envolveu pessoas consagradas a Deus, e o resultado foi um livro santo."
     }
   ]
 }

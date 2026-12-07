@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte XI, Apêndice (¶914–929)",
   "questoes": [
     {
-      "enunciado": "Segundo o ¶926, qual é a única evidência da inteira santificação?",
+      "enunciado": "Um visitante pergunta se os nazarenos são pentecostais, já que falam em \"batismo com o Espírito\". Qual resposta reflete o ¶926?",
       "alternativas": [
-        "A purificação do coração pela fé, manifestada no fruto do Espírito e no testemunho do Evangelho",
-        "Realizar curas e milagres",
-        "Falar em línguas",
-        "Ter visões e sonhos"
+        "Para os nazarenos, o batismo com o Espírito é a inteira santificação, vista na pureza e no fruto",
+        "Não, porque os nazarenos não creem na obra atual do Espírito Santo na Igreja",
+        "Sim, porque a palavra pentecostal estava no nome oficial da igreja até 1919",
+        "Sim, porque os nazarenos exigiam o falar em línguas como evidência do batismo com o Espírito"
       ],
       "correta": 0,
-      "comentario": "O ¶926 afirma que falar em línguas não é evidência do batismo com o Espírito. A evidência é o coração purificado pela fé, que produz o fruto do Espírito."
+      "comentario": "O ¶926 separa a doutrina nazarena da santidade da doutrina pentecostal clássica."
     },
     {
-      "enunciado": "Por que o ¶926 é especialmente importante para a identidade nazarena?",
+      "enunciado": "Um jovem nazareno tem objeção de consciência ao serviço militar. Como o ¶923 o trata?",
       "alternativas": [
-        "Porque cria um novo sacramento",
-        "Porque muda os Artigos de Fé",
-        "Porque separa claramente a doutrina nazarena da santidade da doutrina pentecostal clássica",
-        "Porque proíbe a oração em línguas"
+        "Deve servir obrigatoriamente, porque a igreja exige obediência ao Estado em todas as situações",
+        "Deve deixar a igreja, porque a igreja proíbe o serviço militar",
+        "A igreja não obriga a consciência e defende os objetores, tendo a paz como ideal",
+        "A igreja não tem posição sobre o tema e deixa tudo à decisão pessoal"
       ],
       "correta": 2,
-      "comentario": "Para os nazarenos, o batismo com o Espírito é a inteira santificação, e sua marca é um coração puro que produz o fruto do Espírito."
+      "comentario": "O ¶923 respeita a consciência dos membros."
     },
     {
-      "enunciado": "Qual é a posição da igreja sobre a criação (¶924)?",
+      "enunciado": "Um estudante de biologia teme que a ciência contradiga sua fé. O que o ¶924 diz sobre a criação?",
       "alternativas": [
-        "Não tem posição sobre o tema",
-        "Crê no relato bíblico da criação, está aberta a explicações científicas e se opõe a interpretações que rejeitem Deus como Criador",
-        "Considera o relato bíblico apenas mito",
-        "Rejeita toda explicação científica"
+        "A igreja rejeita toda explicação científica sobre a origem do mundo e da vida",
+        "Crê no relato bíblico, está aberta à ciência e rejeita só leituras que neguem o Criador",
+        "A igreja trata Gênesis como mito, sem relação com a história real",
+        "A igreja não tem posição sobre o tema e deixa a questão em aberto"
       ],
       "correta": 1,
-      "comentario": "O ¶924 equilibra fé e ciência: aberto às explicações científicas, mas contrário a qualquer leitura que rejeite Deus como Criador."
+      "comentario": "O ¶924 une fé e abertura científica, com um limite: Deus é o Criador."
     },
     {
-      "enunciado": "Qual é a posição do ¶923 sobre guerra e serviço militar?",
+      "enunciado": "Qual a diferença entre as declarações do Apêndice e o texto constitucional?",
       "alternativas": [
-        "Todo serviço militar é pecado",
-        "Todo membro deve prestar serviço militar",
-        "A igreja apoia qualquer guerra do seu país",
-        "A paz é o ideal; a igreja não obriga a consciência dos membros e defende os objetores de consciência"
+        "Têm a mesma força e o mesmo processo de mudança dos Artigos de Fé e dos Pactos",
+        "As declarações não têm nenhuma autoridade e servem só como sugestão aos membros e às igrejas",
+        "As declarações valem apenas para os ministros, e não para os membros leigos",
+        "Orientam a igreja, mas não são constitucionais e podem ser atualizadas com mais facilidade"
       ],
       "correta": 3,
-      "comentario": "A paz é o ideal cristão. A igreja não obriga a consciência dos membros quanto ao serviço militar e defende os objetores de consciência."
+      "comentario": "Isso permite responder a temas contemporâneos. O ¶925, sobre cuidado com a criação, foi acrescentado em 2023."
     },
     {
-      "enunciado": "Qual é a situação das declarações do Apêndice em relação à Constituição?",
+      "enunciado": "Qual declaração do Apêndice incentiva os membros a considerar uma ação concreta de amor ao próximo após a morte?",
       "alternativas": [
-        "Fazem parte da Constituição e exigem ratificação distrital",
-        "Valem apenas para ministros",
-        "Foram revogadas em 2023",
-        "Não fazem parte da Constituição, mas orientam a igreja e podem ser atualizadas com mais facilidade"
+        "Uso da linguagem (¶918)",
+        "Bem-estar (¶929)",
+        "Modéstia no vestuário (¶928)",
+        "Doação de órgãos (¶914)"
       ],
       "correta": 3,
-      "comentario": "As declarações da Assembleia Geral no Apêndice orientam a igreja sobre temas morais e sociais, mas não são constitucionais. Por isso podem ser atualizadas mais facilmente; o ¶925 (cuidado com a criação) foi acrescentado em 2023."
+      "comentario": "O ¶914 incentiva os membros a considerar a doação de órgãos."
     }
   ]
 }

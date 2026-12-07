@@ -4,59 +4,59 @@
     {
       "enunciado": "Num grupo de mensagens da igreja, circulam comentários sobre um casal que se afastou. Qual é o caminho indicado pelo Pacto e pela Bíblia?",
       "alternativas": [
-        "Remover o casal da membresia imediatamente",
-        "Ignorar o casal e o assunto",
-        "Expor o casal para servir de exemplo",
+        "Manter distância do casal até que ele se arrependa publicamente diante da igreja",
+        "Expor o caso para alertar os demais membros",
+        "Pedir à Junta que remova o casal da membresia",
         "Evitar mexericos e buscar a restauração com mansidão (Gálatas 6.1)"
       ],
       "correta": 3,
-      "comentario": "O ¶21.2 pede que se evitem mexericos e calúnia, e o ¶21.1 pede apoio mútuo em amor. Diante do erro, o caminho é a restauração com mansidão, não a exposição.",
+      "comentario": "O ¶21.2 pede que se evitem mexericos e calúnia, e o ¶21.1 pede apoio mútuo em amor. Diante do erro, o caminho é a restauração, não a exposição.",
       "fonte": "Manual 2023, ¶21.1–21.2; Gálatas 6.1"
     },
     {
-      "enunciado": "Um membro perdeu parte da renda e pensa em suspender o dízimo. Qual orientação está de acordo com o Manual?",
+      "enunciado": "Um membro perdeu parte da renda e pensa em suspender o dízimo. Qual orientação está mais de acordo com o Manual?",
       "alternativas": [
-        "Fazer empréstimo para manter o dízimo a qualquer custo",
-        "Deixar a igreja até a situação melhorar",
-        "Conversar com o pastor, lembrando que o dízimo é obrigação mínima e prioridade, e que a igreja também é chamada a socorrer os necessitados",
-        "Suspender sem falar com ninguém"
+        "Substituir o dízimo por trabalho voluntário na igreja até a situação melhorar",
+        "Suspender o dízimo sem conversar com ninguém, pois é assunto pessoal dele com Deus",
+        "Conversar com o pastor: o dízimo é prioridade, mas a igreja também socorre quem passa necessidade",
+        "Manter o dízimo integral mesmo que precise se endividar, como prova de fidelidade"
       ],
       "correta": 2,
-      "comentario": "Mordomia é confiança em Deus. O dízimo é obrigação mínima (¶21.1.6; ¶32.1), mas em crise o membro deve conversar com o pastor, e a igreja deve socorrer os necessitados (¶21.1.5).",
+      "comentario": "Mordomia é confiança em Deus. Em crise, o membro conversa com o pastor, e a igreja também cuida dos necessitados (¶21.1.5).",
       "fonte": "Manual 2023, ¶21.1, ¶32.1"
-    },
-    {
-      "enunciado": "Com o que a lista de práticas do Pacto de Caráter Cristão começa?",
-      "alternativas": [
-        "Com o dízimo",
-        "Com as proibições",
-        "Com o amor a Deus e ao próximo",
-        "Com a frequência aos cultos"
-      ],
-      "correta": 2,
-      "comentario": "A primeira prática é amar a Deus de todo o coração e ao próximo como a si mesmo. O Pacto descreve uma vida moldada pelo amor santo, e não um regulamento de proibições."
     },
     {
       "enunciado": "Uma recém-convertida ainda luta contra um hábito que prejudica a saúde e deseja ser membro. Qual princípio deve orientar a igreja?",
       "alternativas": [
+        "Recusar a membresia até que ela abandone totalmente o hábito",
+        "Receber sem tocar no assunto, para não constrangê-la",
         "Acompanhar o processo de santificação com graça e verdade",
-        "Expor publicamente a dificuldade",
-        "Recusar a membresia até que ela esteja perfeita",
-        "Ignorar o hábito para não constrangê-la"
+        "Receber como membro, mas proibi-la de servir até nova ordem"
       ],
-      "correta": 0,
-      "comentario": "O Pacto pede evidência de entrega a Deus e o desejo sincero de purificação. A igreja acompanha o crescimento com graça e verdade, sem fingir que o problema não existe e sem rejeitar quem está a caminho."
+      "correta": 2,
+      "comentario": "O Pacto pede entrega a Deus e o desejo sincero de purificação. A igreja acompanha o crescimento sem fingir que o problema não existe e sem rejeitar quem está a caminho."
     },
     {
       "enunciado": "Um comerciante pergunta se abrir a loja aos domingos fere o Pacto. Qual princípio o material propõe?",
       "alternativas": [
-        "A decisão cabe apenas à lei civil",
-        "O tema não tem relação com o Pacto",
-        "Discernimento diante de Deus, com o pastor e a comunidade, e não uma resposta mecânica",
-        "Uma resposta fixa válida para todos os casos, sem conversa"
+        "Discernimento diante de Deus, com o pastor e a comunidade, não uma resposta mecânica",
+        "Seguir apenas o que a lei civil permite, já que o Manual não trata desse caso específico",
+        "Deixar a decisão inteiramente à Junta da Igreja, que conhece o caso",
+        "Uma regra fixa e igual para todos os casos, para evitar favoritismo"
+      ],
+      "correta": 0,
+      "comentario": "O ¶21.2 pede que não se profane o dia do Senhor com atividades desnecessárias. O material propõe discernimento comunitário."
+    },
+    {
+      "enunciado": "Por que o material destaca que a lista de práticas do Pacto começa pelo amor a Deus e ao próximo?",
+      "alternativas": [
+        "Para indicar que as proibições foram abolidas na última revisão do Manual",
+        "Porque o amor é a única exigência do Pacto, e o restante é recomendação",
+        "Para mostrar que o Pacto descreve uma vida moldada pelo amor santo, não proibições",
+        "Porque a ordem dos itens no Pacto é apenas alfabética, sem nenhuma intenção teológica"
       ],
       "correta": 2,
-      "comentario": "O ¶21.2 pede que não se profane o dia do Senhor com atividades desnecessárias. O material propõe discernimento com o pastor e a comunidade, em vez de aplicar regras de forma mecânica."
+      "comentario": "Fazer o bem, evitar o mal e permanecer em comunhão partem do amor."
     }
   ]
 }

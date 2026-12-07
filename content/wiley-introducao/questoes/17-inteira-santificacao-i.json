@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XVII",
   "questoes": [
     {
-      "enunciado": "Como as visões calvinistas entendem a santificação, segundo o capítulo?",
+      "enunciado": "Um amigo reformado diz: \"Ninguém será inteiramente santificado antes da morte.\" Qual posição Wiley apresenta em contraste?",
       "alternativas": [
-        "Reservada a poucos por meio dos sacramentos",
-        "Instantânea e completa na conversão",
-        "Sempre gradual e nunca completa nesta vida",
-        "Recebida pela fé como segunda obra da graça"
+        "A católica: a perfeição é reservada a poucos santos, alcançada por meio dos sacramentos",
+        "A mística: a união perfeita com Deus é possível, mas só para os contemplativos",
+        "A wesleyana: Deus pode purificar o coração e enchê-lo de amor nesta vida, pela fé",
+        "Nenhuma: Wiley concorda com o amigo que a perfeição é impossível nesta vida"
       ],
       "correta": 2,
-      "comentario": "A visão calvinista vê a santificação como sempre gradual e nunca completa nesta vida. Wesley ensina que Deus pode purificar o coração e enchê-lo de amor nesta vida, pela fé."
+      "comentario": "O capítulo mostra a visão calvinista (gradual e nunca completa) e a wesleyana (obra da graça nesta vida)."
     },
     {
-      "enunciado": "Qual argumento bíblico para a inteira santificação Wiley tira dos tempos verbais gregos?",
+      "enunciado": "Qual argumento bíblico Wiley usa a partir do fato de que Deus \"ordenou\" a santidade ao seu povo?",
       "alternativas": [
-        "O grego não tem palavra para santidade",
-        "Os verbos estão sempre no futuro, indicando que a santificação só vem após a morte",
-        "Os textos usam o imperfeito, que indica processo sem fim",
-        "Muitos textos usam o aoristo, que indica ação completa, apontando para um ato definido de Deus"
+        "Deus ordena coisas que só se cumprem no céu",
+        "Os mandamentos são apenas ideais inalcançáveis",
+        "A ordem vale só para Israel",
+        "Deus não ordena o impossível"
       ],
       "correta": 3,
-      "comentario": "Wiley observa que muitos textos sobre santificação usam o aoristo grego, que indica uma ação completa. Isso aponta para um ato definido de Deus."
+      "comentario": "A santidade é o padrão do NT: Deus a quer, a promete e a ordena. Como Deus não ordena o impossível, a santidade é possível."
     },
     {
-      "enunciado": "Qual é o papel de cada pessoa da Trindade na inteira santificação, segundo o capítulo?",
+      "enunciado": "Wiley observa que muitos textos sobre santificação usam o aoristo grego. Por que isso importa?",
       "alternativas": [
-        "Só o Espírito participa",
-        "O Pai planeja, o Filho provê pelo seu sangue e o Espírito realiza",
-        "O Filho planeja e o Pai realiza",
-        "Cada pessoa santifica uma parte do ser humano"
+        "O aoristo indica um processo contínuo, sem ponto de conclusão",
+        "O aoristo indica ação completa, o que aponta para um ato definido de Deus",
+        "O aoristo indica algo que acontece só no futuro, na glorificação",
+        "O aoristo é usado só em textos poéticos e por isso não tem peso doutrinário"
       ],
       "correta": 1,
-      "comentario": "O Pai planeja, o Filho provê pelo seu sangue e o Espírito realiza. A Palavra e a fé são os meios."
+      "comentario": "O uso do aoristo sustenta a ideia de um ato definido de Deus na santificação."
     },
     {
-      "enunciado": "Como a santificação gradual e a instantânea se relacionam, segundo Wiley?",
+      "enunciado": "Um crente regenerado percebe orgulho e vontade própria ainda presentes em seu coração. Como o cap. XVII interpreta isso?",
       "alternativas": [
-        "Há crescimento antes e depois, mas a purificação em si é um ato de Deus",
-        "Uma exclui a outra",
-        "Só existe a instantânea, sem crescimento posterior",
-        "Só existe a santificação gradual"
+        "Mostra o pecado que permanece no regenerado, que a inteira santificação purifica",
+        "Prova que ele nunca foi de fato regenerado e que precisa se converter de novo",
+        "É algo que nunca será resolvido nesta vida, só na glorificação",
+        "É uma fraqueza física ou emocional, sem nenhuma relação com o pecado"
       ],
       "correta": 0,
-      "comentario": "O processo prepara e o crescimento continua, mas a purificação do coração é um ato instantâneo de Deus. Por isso as duas não se contradizem."
+      "comentario": "Wiley afirma que a experiência e a Bíblia mostram uma inclinação interior para o mal no regenerado. Por isso a inteira santificação é posterior à regeneração."
     },
     {
-      "enunciado": "Qual a diferença entre justificação e inteira santificação quanto ao pecado?",
+      "enunciado": "Como Wiley harmoniza a santificação gradual e a instantânea?",
       "alternativas": [
-        "A justificação trata da corrupção; a santificação, da culpa",
-        "Não há diferença",
-        "A justificação trata da culpa dos pecados cometidos; a inteira santificação, da corrupção interior",
-        "As duas tratam apenas dos pecados futuros"
+        "Só existe o processo gradual; a ideia de um momento instantâneo é ilusão",
+        "Só existe o momento instantâneo; depois dele não há mais crescimento na graça",
+        "Há crescimento antes e depois, mas a purificação do coração é um ato de Deus",
+        "O gradual acontece durante esta vida, e o instantâneo só no momento da morte"
       ],
       "correta": 2,
-      "comentario": "A justificação resolve a culpa dos pecados cometidos; a inteira santificação purifica a corrupção interior (o pecado original) que ainda permanece no regenerado."
+      "comentario": "O processo prepara e o crescimento continua, mas a purificação em si é instantânea."
     }
   ]
 }

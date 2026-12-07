@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte II, Artigos de Organização e Governo (¶22–27)",
   "questoes": [
     {
-      "enunciado": "Que tipo de governo a Igreja do Nazareno adota (¶22)?",
+      "enunciado": "Uma igreja local quer escolher seu pastor sem nenhuma participação do distrito; outra quer que o distrito decida tudo por ela. O que o ¶22 estabelece?",
       "alternativas": [
-        "Congregacional, com igrejas totalmente independentes",
-        "Presbiteriano, com presbitérios regionais soberanos",
-        "Representativo, nem puramente episcopal nem totalmente congregacional",
-        "Episcopal, com decisões só dos bispos"
+        "Livre: cada igreja local define seu próprio modelo de governo e de escolha do pastor",
+        "Congregacional: a igreja local decide tudo sozinha, inclusive o pastor, sem qualquer supervisão distrital",
+        "Representativo: a superintendência apoia, mas não interfere na igreja organizada, que escolhe seu pastor",
+        "Episcopal: as decisões, inclusive a escolha de pastores, cabem só à superintendência"
       ],
       "correta": 2,
-      "comentario": "O governo é representativo: leigos e ministros têm igual autoridade nos órgãos deliberativos, há superintendência e a igreja local mantém direitos próprios."
+      "comentario": "O ¶22 equilibra superintendência e direitos da igreja local. A escolha do pastor segue normas que envolvem o superintendente."
     },
     {
-      "enunciado": "Como é formada a Assembleia Geral (¶25)?",
+      "enunciado": "Por que leigos e ministros têm igual autoridade nos órgãos deliberativos?",
       "alternativas": [
-        "Por delegados ministeriais e leigos em número igual, eleitos pelas assembleias distritais, além de membros ex officio",
-        "Apenas pelos superintendentes distritais",
-        "Por todos os membros da igreja",
-        "Apenas por ministros ordenados"
+        "Porque o governo representativo valoriza a participação de toda a igreja, não só do clero",
+        "Porque os ministros não têm formação suficiente para decidir sozinhos",
+        "Porque os leigos sustentam financeiramente a igreja e por isso devem decidir",
+        "Porque a lei civil exige a presença de leigos nas decisões das associações religiosas registradas"
       ],
       "correta": 0,
-      "comentario": "A Assembleia Geral reúne delegados ministeriais e leigos em número igual, presidida pelos superintendentes gerais. É a autoridade máxima em doutrina, legislação e eleições e se reúne a cada quatro anos."
+      "comentario": "O governo nazareno não é puramente episcopal nem totalmente congregacional; a representação igual expressa esse equilíbrio."
     },
     {
-      "enunciado": "O que é necessário para emendar a Constituição (¶26–27)?",
+      "enunciado": "Qual é a diferença entre os três órgãos legislativos e as regiões?",
       "alternativas": [
-        "Voto da maioria das igrejas locais",
-        "Dois terços da Assembleia Geral e ratificação por dois terços das assembleias distritais",
-        "Decisão unânime da Junta Geral",
-        "Maioria simples da Assembleia Geral"
+        "As regiões são o órgão legislativo mais alto, acima da própria Assembleia Geral",
+        "Os órgãos legislativos (local, distrital e geral) decidem; as regiões são unidades administrativas",
+        "Não há diferença: regiões e distritos são dois nomes para o mesmo nível de governo",
+        "As regiões substituem os distritos e passam a exercer as mesmas funções legislativas que eles tinham"
       ],
       "correta": 1,
-      "comentario": "Mudanças constitucionais exigem dois terços da Assembleia Geral e ratificação por dois terços das assembleias distritais. Isso protege a estabilidade das doutrinas e do governo."
+      "comentario": "O ¶22 menciona três órgãos legislativos e define as regiões como unidades administrativas."
     },
     {
-      "enunciado": "Segundo o ¶22, qual é o limite da superintendência em relação a uma igreja organizada?",
+      "enunciado": "Por que mudar a Constituição exige dois terços da Assembleia Geral e de dois terços das assembleias distritais?",
       "alternativas": [
-        "Pode nomear o pastor sem consulta à igreja",
-        "Não interfere na ação independente da igreja organizada, que escolhe pastor, elege delegados e administra suas finanças",
-        "Controla diretamente as finanças locais",
-        "Pode dissolver a Junta a qualquer momento"
+        "Para impedir qualquer mudança nos artigos para sempre",
+        "Para proteger a estabilidade das doutrinas e do governo",
+        "Para dar poder de veto individual a cada igreja local",
+        "Para tornar o processo de mudança mais rápido e simples"
       ],
       "correta": 1,
-      "comentario": "A superintendência encoraja, administra e ajuda, mas não interfere na ação independente de uma igreja organizada, que escolhe seu pastor dentro das normas, elege delegados e cuida de suas finanças."
+      "comentario": "O processo exigente protege o que é fundamental, mas permite mudanças com amplo consenso."
     },
     {
-      "enunciado": "Com que frequência a Assembleia Geral se reúne?",
+      "enunciado": "Qual é a autoridade da Assembleia Geral, segundo o ¶25?",
       "alternativas": [
-        "A cada dois anos",
-        "A cada quatro anos",
-        "Todo ano",
-        "A cada dez anos"
+        "Autoridade direta sobre as finanças de cada igreja local do mundo",
+        "Autoridade máxima em doutrina, legislação e eleições, sujeita à Constituição",
+        "Autoridade apenas consultiva, cabendo às assembleias distritais as decisões finais",
+        "Autoridade para nomear todos os pastores de todas as igrejas locais"
       ],
       "correta": 1,
-      "comentario": "A Assembleia Geral se reúne a cada quatro anos. Entre as assembleias, servem a Junta de Superintendentes Gerais e a Junta Geral."
+      "comentario": "A Assembleia Geral, com delegados leigos e ministeriais em número igual, é a autoridade máxima, mas está sujeita à Constituição."
     }
   ]
 }

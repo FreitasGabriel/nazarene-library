@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Assembleia Distrital (¶201–205)",
   "questoes": [
     {
-      "enunciado": "Num distrito com menos de 5.000 membros, quantos delegados leigos tem uma igreja com até 75 membros (¶201.1)?",
+      "enunciado": "Uma igreja com 130 membros está num distrito com 3.000 membros. Quantos delegados leigos ela envia à Assembleia Distrital?",
       "alternativas": [
-        "3",
         "5",
-        "2",
-        "1"
+        "3",
+        "4",
+        "2"
       ],
       "correta": 2,
-      "comentario": "Em distritos com menos de 5.000 membros, igrejas com até 75 membros têm 2 delegados; em distritos com 5.000 ou mais, têm 1. Cada 50 membros a mais acrescenta um delegado."
+      "comentario": "Em distritos com menos de 5.000 membros, igrejas de 126 a 175 membros têm 4 delegados. Em distritos maiores, teriam 3."
     },
     {
-      "enunciado": "Os membros associados contam para calcular a representação da igreja na Assembleia Distrital (¶205.24)?",
+      "enunciado": "Uma igreja tem muitos membros associados e quer contá-los para ter mais delegados. Pode?",
       "alternativas": [
-        "Sim, se o pastor aprovar",
-        "Não",
-        "Sim, se tiverem mais de 15 anos",
-        "Sim, sempre"
+        "Sim, sempre: todo membro arrolado conta igualmente para o cálculo",
+        "Não: membros associados não contam para a representação (¶205.24)",
+        "Sim, desde que tenham mais de 15 anos de idade",
+        "Sim, desde que o pastor autorize a inclusão deles"
       ],
       "correta": 1,
-      "comentario": "A representação é calculada pelos membros efetivos. Membros associados não contam."
+      "comentario": "A representação considera os membros efetivos."
     },
     {
-      "enunciado": "Em que prazo devem ser eleitos os delegados à Assembleia Geral (¶205.23)?",
+      "enunciado": "Por que votar com seriedade na reunião anual é exercer o governo representativo?",
       "alternativas": [
-        "Nos 16 meses anteriores à Assembleia Geral (24 meses onde há dificuldade com vistos)",
-        "Uma semana antes",
-        "Na própria Assembleia Geral",
-        "Nos 4 anos anteriores"
+        "Os delegados eleitos ali decidem no distrito e, por meio dele, na igreja global",
+        "Porque a reunião anual pode mudar a Constituição da igreja",
+        "Porque a reunião anual da igreja local também ordena os ministros do distrito",
+        "Porque a reunião anual elege diretamente os superintendentes gerais"
       ],
       "correta": 0,
-      "comentario": "A eleição ocorre nos 16 meses anteriores (ou 24, onde há dificuldade com vistos). Distritos de Fase 3 enviam número igual de leigos e ministros."
+      "comentario": "Cada membro participa das decisões maiores por meio de seus delegados."
     },
     {
-      "enunciado": "Quem pode ser eleito delegado leigo da igreja local à Assembleia Distrital?",
+      "enunciado": "Quem pode ser indicado pela Comissão de Recomendações da Assembleia Distrital (¶203)?",
       "alternativas": [
-        "Qualquer frequentador da igreja",
-        "Somente ministros locais",
-        "Membros ativos com 15 anos ou mais",
-        "Somente membros da Junta"
+        "Qualquer membro do distrito, desde que maior de idade",
+        "Apenas os pastores e os ministros ordenados do distrito, por serem os representantes",
+        "Só os que professam a inteira santificação e estão em harmonia com a igreja",
+        "Apenas quem já foi delegado em assembleias anteriores"
       ],
       "correta": 2,
-      "comentario": "Os delegados são eleitos por cédula na reunião anual e devem ser membros ativos com 15 anos ou mais (¶109.3; ¶115.13)."
+      "comentario": "As indicações seguem o mesmo critério de identidade e caráter pedido aos oficiais."
     },
     {
-      "enunciado": "Qual destas decisões é tomada pela Assembleia Distrital (¶205)?",
+      "enunciado": "Num distrito de Fase 3, como se compõe a delegação à Assembleia Geral?",
       "alternativas": [
-        "Eleger para a ordenação e conceder licenças ministeriais",
-        "Chamar o pastor de cada igreja local",
-        "Eleger os superintendentes gerais",
-        "Aprovar emendas ao Pacto de Conduta Cristã"
+        "Número igual de leigos e ministros, com o superintendente distrital entre os ministros",
+        "Só leigos, já que os ministros participam de outra instância",
+        "Dois terços de ministros e um terço de leigos, todos eleitos pela própria assembleia",
+        "Só ministros ordenados, que representam as igrejas do distrito"
       ],
       "correta": 0,
-      "comentario": "A Assembleia Distrital recebe relatórios, concede licenças, elege para a ordenação, elege juntas e delegados à Assembleia Geral. Superintendentes gerais e emendas são da Assembleia Geral; a chamada do pastor é da igreja local."
+      "comentario": "O ¶205.23 garante representação igual; os demais ministros devem ser ordenados."
     }
   ]
 }

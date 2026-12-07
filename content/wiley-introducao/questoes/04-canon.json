@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. IV",
   "questoes": [
     {
-      "enunciado": "O que significa a palavra cânon aplicada à Bíblia?",
+      "enunciado": "Um livro popular afirma que \"um concílio inventou a Bíblia votando quais livros entrariam\". Como Wiley responde?",
       "alternativas": [
-        "Comentário autorizado das Escrituras",
-        "Régua ou medida: a lista dos livros reconhecidos como Escritura inspirada",
-        "Tradução oficial da Bíblia",
-        "Lei eclesiástica criada por um concílio"
+        "Está correto: o cânon foi decidido por votação dos bispos reunidos em concílio",
+        "Os concílios reconheceram o que as igrejas já liam como Escritura; não criaram o cânon",
+        "Os concílios acrescentaram livros novos aos que as igrejas já usavam no culto",
+        "O cânon só foi fixado de fato na Reforma, quando os reformadores definiram a lista oficial dos livros"
       ],
       "correta": 1,
-      "comentario": "Cânon significa régua ou medida. Indica a lista dos livros reconhecidos como Escritura inspirada e, por isso, regra de fé e prática da Igreja."
+      "comentario": "Os escritos apostólicos já circulavam e eram lidos no culto, e listas antigas aparecem desde o século II. Os concílios reconheceram, não inventaram."
     },
     {
-      "enunciado": "Qual foi o papel dos concílios na formação do cânon do Novo Testamento?",
+      "enunciado": "Qual evidência confirma o cânon do Antigo Testamento, segundo o cap. IV?",
       "alternativas": [
-        "Escreveram novos livros para completar a Bíblia",
-        "Reconheceram oficialmente os livros que as igrejas já usavam",
-        "Criaram o cânon escolhendo livros por votação",
-        "Retiraram livros que as igrejas usavam"
+        "Um concílio judeu reunido no século XX o aprovou oficialmente",
+        "Jesus e os apóstolos usaram e citaram o Antigo Testamento como Palavra de Deus",
+        "Ele foi escrito todo por um único autor inspirado, o que garante a sua unidade interna",
+        "Ele inclui os livros apócrifos, aceitos por todas as tradições cristãs"
       ],
       "correta": 1,
-      "comentario": "Os concílios não criaram o cânon: reconheceram oficialmente o que as igrejas já liam como Escritura. Desde o século II já existiam listas de livros reconhecidos."
+      "comentario": "As testemunhas do cânon do AT incluem o uso que Jesus e os apóstolos fizeram dele. Jesus mencionou suas divisões: Lei, Profetas e Salmos."
     },
     {
-      "enunciado": "Em quais divisões a Bíblia hebraica organiza seus livros?",
+      "enunciado": "O que significa dizer que \"o Novo está oculto no Antigo, e o Antigo é revelado no Novo\"?",
       "alternativas": [
-        "Evangelhos, Cartas e Apocalipse",
-        "História, Poesia e Sabedoria apenas",
-        "Pentateuco e Apócrifos",
-        "Lei, Profetas e Escritos"
+        "O Antigo Testamento perdeu sua validade",
+        "O Novo Testamento é apenas uma repetição do Antigo com outras palavras",
+        "Os Testamentos tratam de deuses diferentes",
+        "Os Testamentos se relacionam como promessa e cumprimento"
       ],
       "correta": 3,
-      "comentario": "A Bíblia hebraica divide seus livros em Lei, Profetas e Escritos, divisão que o próprio Jesus menciona como Lei, Profetas e Salmos."
+      "comentario": "Os dois Testamentos formam uma única norma de fé. O Antigo prepara; o Novo cumpre."
     },
     {
-      "enunciado": "Como o livro descreve a relação entre o Antigo e o Novo Testamentos?",
+      "enunciado": "Qual das evidências de confiabilidade do cânon trata da transmissão fiel do texto ao longo dos séculos?",
       "alternativas": [
-        "O Novo Testamento anula o Antigo",
-        "Como dois livros sem relação",
-        "Como promessa e cumprimento: o Novo está oculto no Antigo, e o Antigo é revelado no Novo",
-        "O Antigo Testamento é superior ao Novo"
+        "Genuinidade do Antigo Testamento",
+        "Autenticidade do Novo Testamento",
+        "Integridade das Escrituras",
+        "Canonicidade conciliar"
       ],
       "correta": 2,
-      "comentario": "Os dois Testamentos se relacionam como promessa e cumprimento. Juntos formam a única norma de fé."
+      "comentario": "Wiley cita genuinidade e autenticidade (os livros vêm do tempo e dos autores atribuídos) e integridade (o texto foi transmitido com fidelidade substancial)."
     },
     {
-      "enunciado": "Qual é a posição protestante, apresentada no capítulo, sobre os livros apócrifos?",
+      "enunciado": "Por que os protestantes leem os livros apócrifos com interesse, mas não como Escritura?",
       "alternativas": [
-        "Não são aceitos como inspirados, embora tenham valor histórico",
-        "São inspirados apenas no Novo Testamento",
-        "São inspirados e têm a mesma autoridade dos demais",
-        "Devem ser destruídos"
+        "Porque têm valor histórico, mas não são reconhecidos como inspirados",
+        "Porque contradizem toda a Bíblia e não têm nenhum valor para o estudo",
+        "Porque foram proibidos pelos reformadores, que vetaram a sua leitura",
+        "Porque foram escritos depois do Novo Testamento, já na era dos pais da Igreja"
       ],
       "correta": 0,
-      "comentario": "Os protestantes não aceitam os apócrifos como Escritura inspirada, mas reconhecem seu valor histórico. Por isso o Artigo IV fala em 66 livros."
+      "comentario": "Os apócrifos não fazem parte do cânon protestante, mas têm valor histórico. Por isso o Artigo IV fala em 66 livros."
     }
   ]
 }

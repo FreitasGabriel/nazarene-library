@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte VII, Administração Judicial (¶600–615)",
   "questoes": [
     {
-      "enunciado": "Qual é o propósito da disciplina na igreja, segundo o ¶600?",
+      "enunciado": "Uma igreja quer usar a disciplina para \"dar exemplo\" e humilhar quem errou. O que o ¶600 diz?",
       "alternativas": [
-        "Expulsar rapidamente os que erram",
-        "Manter a integridade da igreja, proteger os inocentes e levar o culpado à salvação e reabilitação, sem fins punitivos ou de vingança",
-        "Proteger apenas a reputação dos líderes",
-        "Punir os culpados exemplarmente"
+        "A disciplina serve para proteger principalmente a autoridade dos líderes",
+        "O propósito não é punir nem vingar: visa integridade, proteção, correção e reabilitação",
+        "A disciplina deve ser exemplar e pública, para que os outros temam",
+        "A disciplina deve ser evitada sempre, porque contradiz a graça e o perdão que a igreja prega"
       ],
       "correta": 1,
-      "comentario": "O Manual diz que o propósito não é punitivo nem de vingança. Os transgressores devem ser tratados com benignidade e firmeza, visando a reabilitação."
+      "comentario": "Os objetivos incluem proteger inocentes, corrigir e levar o culpado à salvação e reabilitação, com benignidade e firmeza."
     },
     {
-      "enunciado": "O que deve acontecer antes de um processo formal em caso de conflito (¶603)?",
+      "enunciado": "Dois membros discordam seriamente sobre um projeto. O que o ¶603 recomenda antes de qualquer processo formal?",
       "alternativas": [
-        "Uma votação na reunião anual",
-        "Uma denúncia pública imediata",
-        "A suspensão automática dos envolvidos",
-        "Um processo informal de oração, conselho e aproximação humilde, com mediação se necessário"
+        "Fazer uma votação na congregação para decidir quem tem razão",
+        "Pedir a exclusão de um deles para preservar a paz da congregação",
+        "Levar o caso imediatamente à Junta da Igreja para um julgamento formal das partes",
+        "Um processo informal de oração, conselho e aproximação humilde, com mediação"
       ],
       "correta": 3,
-      "comentario": "Desacordos fazem parte da vida da igreja. Antes de processos formais vem um caminho informal de oração e aproximação, e depois mediação por pessoas maduras e imparciais. O alvo é a reconciliação."
+      "comentario": "Desacordos fazem parte da vida da igreja. O alvo é sempre a reconciliação."
     },
     {
-      "enunciado": "Quem deve responder a uma possível má conduta de um leigo (¶601)?",
+      "enunciado": "Um membro recebe informação confiável de má conduta de um ministro, mas não tem autoridade para agir. O que deve fazer?",
       "alternativas": [
-        "O superintendente geral",
-        "A Assembleia Geral",
-        "O pastor",
-        "A Junta Internacional de Educação"
+        "Divulgar o caso na congregação para pressionar",
+        "Ignorar, já que não tem autoridade para agir",
+        "Comunicar a quem tem autoridade para agir",
+        "Investigar pessoalmente antes de contar a alguém"
       ],
       "correta": 2,
-      "comentario": "O ¶601 define quem responde em cada caso: o pastor para leigos, o superintendente distrital com a Junta Consultiva para o clero, o superintendente geral para superintendentes distritais."
+      "comentario": "O ¶601 diz que quem não tem autoridade deve comunicar a quem tem."
     },
     {
-      "enunciado": "Com que atitude os membros que transgridem os Pactos devem ser tratados?",
+      "enunciado": "Quando há má conduta de alguém em posição de confiança, qual cuidado o ¶602 pede?",
       "alternativas": [
-        "Com sigilo absoluto, sem qualquer medida",
-        "Com indiferença",
-        "Com dureza e exclusão imediata",
-        "Com benignidade e firmeza, de acordo com a gravidade da falta"
+        "Proteger primeiro a reputação da igreja, evitando que o caso se torne público",
+        "Cuidar apenas do acusado, que tem direito a defesa e presunção de inocência",
+        "Esperar a decisão da justiça civil antes de tomar qualquer providência",
+        "Evitar mais danos e cuidar das vítimas, do acusado e sua família, e da igreja"
       ],
       "correta": 3,
-      "comentario": "O ¶600 pede benignidade e firmeza, proporcionais à gravidade da falta."
+      "comentario": "A resposta deve proteger as vítimas e cuidar de todos os envolvidos."
     },
     {
-      "enunciado": "Que garantias o Manual oferece para que os processos disciplinares sejam justos?",
+      "enunciado": "Por que a igreja exige que seus ministros sejam ortodoxos na doutrina e santos na vida?",
       "alternativas": [
-        "Julgamento por tribunais civis",
-        "Regras de procedimento, tribunais de apelação e uma seção de garantia de direitos",
-        "Nenhuma garantia formal",
-        "Apenas a decisão final do pastor"
+        "Por exigência da lei civil sobre os dirigentes religiosos",
+        "Porque a santidade de coração e de vida é o padrão do Novo Testamento",
+        "Porque os leigos não precisam disso, e os ministros sim",
+        "Por tradição administrativa herdada das igrejas de santidade que se uniram em 1908"
       ],
       "correta": 1,
-      "comentario": "Há regras de procedimento, tribunais de apelação (distrital, regional e geral) e garantia de direitos, respeitando a dignidade de todos os envolvidos."
+      "comentario": "O ¶600 liga as exigências ao padrão de santidade do NT."
     }
   ]
 }

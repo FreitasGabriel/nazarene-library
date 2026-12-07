@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte I, Declaração Histórica",
   "questoes": [
     {
-      "enunciado": "Qual data é tida como o nascimento oficial da denominação unida?",
+      "enunciado": "Para os fundadores da Associação de Igrejas Pentecostais da América (1894–95), o que significava a palavra \"pentecostal\"?",
       "alternativas": [
-        "13 de outubro de 1908, em Pilot Point (Texas)",
-        "Outubro de 1895, em Los Angeles",
-        "1919, na Quinta Assembleia Geral",
-        "1784, na organização da Igreja Metodista Episcopal"
+        "Era sinônimo de \"santidade\"",
+        "Referia-se a falar em línguas",
+        "Indicava origem na festa judaica",
+        "Referia-se a um estilo de culto informal"
       ],
       "correta": 0,
-      "comentario": "Na Segunda Assembleia Geral, em Pilot Point, em 13 de outubro de 1908, a união com a Igreja de Cristo de Santidade foi aprovada por unanimidade."
+      "comentario": "Para os fundadores, pentecostal significava santidade. Quando a palavra passou a ser associada ao movimento de línguas, foi retirada do nome em 1919."
     },
     {
-      "enunciado": "Por que a palavra Pentecostal foi retirada do nome da igreja em 1919?",
+      "enunciado": "Por que o governo desenhado em Chicago, em 1907, equilibrou superintendência e direitos da congregação local?",
       "alternativas": [
-        "Porque a igreja deixou de crer no Espírito Santo",
-        "Porque a igreja se uniu aos metodistas",
-        "Por exigência do governo americano",
-        "Porque tinha ganhado novos significados ligados ao movimento de línguas"
+        "Para concentrar todo o poder nos bispos e assim garantir a unidade doutrinária de toda a igreja",
+        "Para tornar cada igreja local totalmente independente, sem supervisão nenhuma",
+        "Para imitar o modelo de governo civil americano, conhecido pelos fundadores",
+        "Para unir grupos de tradições diferentes, com supervisão que não anula a autonomia local"
       ],
       "correta": 3,
-      "comentario": "Para os fundadores, pentecostal era sinônimo de santidade. Como a palavra passou a ser associada ao movimento de línguas, a Quinta Assembleia Geral mudou o nome para Igreja do Nazareno."
+      "comentario": "A união reuniu grupos com experiências diversas. O resultado foi um governo que equilibra superintendência e direitos locais."
     },
     {
-      "enunciado": "Que equilíbrio de governo foi desenhado na união de Chicago, em 1907?",
+      "enunciado": "Qual característica marcou a Igreja de Cristo de Santidade, no sul dos EUA, segundo a Declaração Histórica?",
       "alternativas": [
-        "Entre igrejas urbanas e rurais",
-        "Entre superintendência e direitos da congregação local",
-        "Entre bispos e papas",
-        "Entre Estado e Igreja"
+        "Rejeição da participação de mulheres no ministério ordenado",
+        "Forte ministério aos marginalizados, órfãos e mães solteiras",
+        "Foco quase exclusivo em missões estrangeiras e envio de missionários",
+        "Ênfase na construção de grandes templos nos centros urbanos"
       ],
       "correta": 1,
-      "comentario": "Em Chicago, a Associação de Igrejas Pentecostais e a Igreja do Nazareno criaram um governo que equilibra superintendência e direitos da igreja local. Bresee e Reynolds foram eleitos superintendentes gerais."
+      "comentario": "A Igreja de Cristo de Santidade (1904) tinha forte ministério de compaixão. Mary Lee Cagle, uma mulher, levou o trabalho ao Texas."
     },
     {
-      "enunciado": "Quem organizou a Igreja do Nazareno em Los Angeles, em 1895?",
+      "enunciado": "A Igreja Pentecostal da Escócia, que se uniu em 1915, surgiu porque:",
       "alternativas": [
-        "C. B. Jernigan e Mary Lee Cagle",
-        "George Sharpe e J. O. McClurkan",
-        "Phineas F. Bresee e Joseph P. Widney",
-        "John e Charles Wesley"
+        "Bresee viajou pessoalmente à Escócia para fundar ali a primeira congregação",
+        "Missionários americanos enviados pela Junta Geral a fundaram em Glasgow",
+        "George Sharpe foi excluído de sua igreja em Glasgow por pregar a santidade",
+        "Uma igreja metodista inteira da Escócia decidiu mudar de nome e de filiação"
       ],
       "correta": 2,
-      "comentario": "Bresee e Widney, com cerca de 100 pessoas, organizaram a Igreja do Nazareno em Los Angeles, com a convicção de que cristãos santificados devem seguir Cristo e pregar aos pobres."
+      "comentario": "A igreja escocesa nasceu da exclusão de Sharpe por pregar a santidade. Em 1915 uniram-se também a Missão Pentecostal de McClurkan, em Nashville."
     },
     {
-      "enunciado": "Quem foi a primeira mulher ordenada na família nazarena, em 1892?",
+      "enunciado": "Qual convicção motivou Bresee e Widney a organizar a Igreja do Nazareno em Los Angeles?",
       "alternativas": [
-        "Mary Lee Cagle",
-        "Anna S. Hanscome",
-        "Nina G. Gunter",
-        "Phoebe Palmer"
+        "Era preciso criar uma igreja voltada à elite influente da cidade",
+        "Cristãos santificados devem seguir o exemplo de Cristo e pregar aos pobres",
+        "Era preciso separar-se de todos os outros cristãos para manter a pureza",
+        "Era preciso fundar primeiro uma escola teológica para formar os pregadores da nova igreja"
       ],
       "correta": 1,
-      "comentario": "Anna S. Hanscome foi ordenada em 1892 na Nova Inglaterra. Nina G. Gunter seria, em 2005, a primeira mulher eleita superintendente geral."
+      "comentario": "A igreja de Los Angeles (1895) nasceu com essa convicção, que une santidade e compaixão."
     }
   ]
 }

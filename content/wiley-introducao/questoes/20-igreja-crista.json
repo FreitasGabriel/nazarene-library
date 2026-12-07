@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XX",
   "questoes": [
     {
-      "enunciado": "Quais são as quatro características clássicas da Igreja?",
+      "enunciado": "Um membro diz: \"A Igreja do Nazareno é a única igreja verdadeira.\" Qual característica clássica da Igreja contesta isso?",
       "alternativas": [
-        "Visível, invisível, militante e triunfante",
-        "Local, distrital, regional e geral",
-        "Pura, rica, forte e unida",
-        "Una, santa, universal e apostólica"
+        "Apostólica: só as igrejas fundadas pelos apóstolos fazem parte dela",
+        "Santa: só os inteiramente santificados são de fato membros da verdadeira Igreja",
+        "Organizada: a Igreja verdadeira tem uma única forma de governo",
+        "Universal: a Igreja é uma só e inclui todos os crentes, não uma denominação"
       ],
       "correta": 3,
-      "comentario": "As características clássicas, presentes no Credo Niceno, são: una, santa, universal (católica no sentido original) e apostólica."
+      "comentario": "As características clássicas são una, santa, universal e apostólica. A universalidade aponta para todos os crentes em Cristo."
     },
     {
-      "enunciado": "Como o capítulo define um sacramento?",
+      "enunciado": "Um irmão diz que os sacramentos são \"só ritos\". Como Wiley define o sacramento?",
       "alternativas": [
-        "Uma cerimônia que salva automaticamente",
-        "Uma tradição criada pelos concílios",
-        "Qualquer ritual praticado pela igreja",
-        "Um sinal visível de uma graça invisível, instituído por Cristo"
+        "Qualquer cerimônia realizada pela igreja em seu culto",
+        "Ritual que transmite a salvação por si mesmo, sem fé",
+        "Tradição criada pela Igreja medieval e mantida até hoje por costume",
+        "Sinal visível de uma graça invisível, instituído por Cristo"
       ],
       "correta": 3,
-      "comentario": "Sacramento é sinal visível de uma graça invisível, instituído por Cristo. Os protestantes reconhecem dois: o batismo e a Ceia do Senhor."
+      "comentario": "O sacramento tem sinal visível e graça invisível, e é instituído por Cristo. Os protestantes reconhecem dois: batismo e Ceia."
     },
     {
-      "enunciado": "Como a tradição wesleyana entende a presença de Cristo na Ceia, segundo Wiley?",
+      "enunciado": "Qual visão da presença de Cristo na Ceia é a de Wiley e da tradição wesleyana?",
       "alternativas": [
-        "Cristo está presente apenas para o ministro",
-        "Não há presença alguma: é mera lembrança",
-        "Os elementos se transformam no corpo e sangue físicos",
+        "Os elementos se transformam no corpo e no sangue físicos de Cristo",
+        "Não há presença alguma de Cristo na Ceia, apenas a memória da cruz",
+        "Cristo está presente só no momento em que o ministro consagra os elementos",
         "Cristo está presente espiritualmente e alimenta a fé dos que participam"
       ],
       "correta": 3,
-      "comentario": "A Ceia não é mera lembrança nem transformação dos elementos. Cristo está presente espiritualmente, como também afirma o Artigo XIII."
+      "comentario": "A Ceia não é mera lembrança nem transformação dos elementos. Isso coincide com o Artigo XIII."
     },
     {
-      "enunciado": "Qual é a função da Igreja, segundo o capítulo?",
+      "enunciado": "Uma igreja local só faz cultos e reuniões internas, sem alcançar ninguém de fora. Qual função da Igreja ela negligencia?",
       "alternativas": [
-        "Preservar costumes culturais",
-        "Acumular bens",
-        "Adorar, edificar os crentes e evangelizar o mundo",
-        "Governar o Estado"
+        "Adorar",
+        "Edificar os crentes",
+        "Evangelizar o mundo",
+        "Celebrar os sacramentos"
       ],
       "correta": 2,
       "comentario": "Wiley resume a função da Igreja em adorar, edificar os crentes e evangelizar o mundo."
     },
     {
-      "enunciado": "Como Wiley descreve o batismo?",
+      "enunciado": "Por que o capítulo considera o dia do Senhor um meio de graça?",
       "alternativas": [
-        "Como costume opcional sem instituição de Cristo",
-        "Como rito reservado apenas a adultos por imersão",
-        "Como sinal e selo da nova aliança e da fé em Cristo",
-        "Como o ato que regenera automaticamente"
+        "Porque o culto dominical substitui a necessidade da oração diária",
+        "Porque guardar o dia do Senhor garante a salvação de quem o observa",
+        "Porque o descanso e o culto nesse dia são canais pelos quais Deus alimenta seu povo",
+        "Porque é uma lei civil que o cristão deve respeitar como bom cidadão do seu país"
       ],
       "correta": 2,
-      "comentario": "O batismo foi instituído na Grande Comissão e é sinal e selo da nova aliança. A tradição wesleyana aceita aspersão, efusão ou imersão, e batiza crentes e crianças a pedido dos pais."
+      "comentario": "O dia de descanso e culto aparece ao lado da Palavra, da oração, da comunhão e do jejum como meios de graça."
     }
   ]
 }

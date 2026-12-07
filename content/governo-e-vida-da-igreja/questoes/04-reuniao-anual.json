@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Reuniões da igreja (¶115–116)",
   "questoes": [
     {
-      "enunciado": "Quando deve acontecer a reunião anual da igreja (¶115.7)?",
+      "enunciado": "Um membro que viaja a trabalho quer deixar seu voto por procuração para a reunião anual. Pode?",
       "alternativas": [
-        "Dentro dos 90 dias antes da Assembleia Distrital",
-        "Logo depois da Assembleia Geral",
-        "Em qualquer data escolhida pelo tesoureiro",
-        "Sempre no primeiro domingo do ano"
+        "Não: não há voto por ausência, mas pode haver votação eletrônica aprovada pela Junta Consultiva",
+        "Sim, se o pastor autorizar previamente o voto de quem estiver viajando",
+        "Sim, por meio de procuração assinada para outro membro votar em seu lugar",
+        "Sim: basta enviar o voto por carta ao secretário da igreja antes da reunião"
       ],
       "correta": 0,
-      "comentario": "A reunião anual ocorre nos 90 dias anteriores à Assembleia Distrital, com aviso de pelo menos duas semanas."
+      "comentario": "O ¶115.2 proíbe voto por ausência e prevê o meio eletrônico."
     },
     {
-      "enunciado": "É permitido voto por ausência na reunião da igreja (¶115.2)?",
+      "enunciado": "A Assembleia Distrital será em junho. Quando a reunião anual deve acontecer?",
       "alternativas": [
-        "Sim, por procuração assinada",
-        "Não; mas reuniões e votações eletrônicas são possíveis por processo aprovado pela Junta Consultiva",
-        "Sim, por carta ao secretário",
-        "Sim, desde que o pastor autorize"
+        "Em qualquer data do ano, conforme a conveniência da igreja",
+        "Nos 90 dias anteriores, com aviso de pelo menos duas semanas",
+        "Logo depois da Assembleia Distrital, para seguir suas decisões",
+        "Exatamente um ano depois da reunião anual anterior"
       ],
       "correta": 1,
-      "comentario": "Não existe voto por ausência. Reuniões e votações eletrônicas são possíveis por processo aprovado pela Junta Consultiva."
+      "comentario": "O ¶115.7 fixa a janela de 90 dias e o aviso prévio."
     },
     {
-      "enunciado": "Como é formada a Comissão de Recomendações da reunião anual (¶115.10)?",
+      "enunciado": "Na reunião anual, alguém sugere do plenário um nome para mordomo. O que pode acontecer?",
       "alternativas": [
-        "Por 12 membros eleitos pela igreja",
-        "Pelo superintendente distrital e seus assessores",
-        "De 3 a 7 membros, incluindo o pastor, que a preside; nomeada pelo pastor e aprovada pela Junta",
-        "Por todos os membros da Junta"
+        "O pastor decide sozinho se o nome pode entrar na cédula de votação",
+        "O nome é eleito automaticamente, por ter sido indicado pela própria reunião",
+        "Por maioria, o nome pode ir à Comissão de Recomendações para verificar o ¶33",
+        "O nome é rejeitado de imediato, por não ter vindo da Comissão de Recomendações"
       ],
       "correta": 2,
-      "comentario": "A Comissão de Recomendações tem de 3 a 7 membros, é presidida pelo pastor e propõe nomes que cumpram as qualificações do ¶33."
+      "comentario": "A Comissão de Recomendações garante que os indicados cumpram as qualificações."
     },
     {
-      "enunciado": "Quem preside a reunião da igreja (¶115.5)?",
+      "enunciado": "Por que a Comissão de Recomendações pede que os indicados afirmem cumprir o ¶33?",
       "alternativas": [
-        "O pastor, como presidente ex officio, ou o superintendente distrital ou geral, ou alguém que eles nomearem",
-        "O tesoureiro",
-        "O membro mais antigo",
-        "Um leigo eleito na hora"
+        "Para que os oficiais professem a inteira santificação, vivam a graça e apoiem a igreja",
+        "Para limitar os cargos aos membros mais antigos e experientes da igreja local",
+        "Para dar ao pastor controle total sobre quem pode ser eleito",
+        "Por exigência da lei civil sobre a diretoria de associações"
       ],
       "correta": 0,
-      "comentario": "O pastor é o presidente ex officio. O secretário da Junta secretaria a reunião."
+      "comentario": "O ¶33 define o perfil dos oficiais da igreja local."
     },
     {
-      "enunciado": "Qual é a duração normal do mandato dos oficiais eleitos na reunião anual (¶115.11)?",
+      "enunciado": "Uma igreja quer mandatos de dois anos para a Junta. O que é preciso?",
       "alternativas": [
-        "Um ano, com possibilidade de dois anos onde a lei permitir e com aprovação do superintendente",
-        "Seis meses",
-        "Mandato vitalício",
-        "Quatro anos"
+        "Que a lei permita, aprovação escrita do superintendente e voto da maioria",
+        "Apenas a decisão do pastor, depois de ouvir a Junta da Igreja",
+        "Aprovação da Assembleia Geral, que trata do patrimônio de toda a igreja no mundo",
+        "Não é permitido em nenhum caso, por se tratar de patrimônio da igreja"
       ],
       "correta": 0,
-      "comentario": "Em regra o mandato é de um ano. A igreja pode aprovar mandatos de dois anos ou renovação parcial da Junta, com aprovação escrita do superintendente distrital e voto da maioria."
+      "comentario": "O ¶115.11 prevê mandatos de dois anos ou renovação parcial nessas condições."
     }
   ]
 }

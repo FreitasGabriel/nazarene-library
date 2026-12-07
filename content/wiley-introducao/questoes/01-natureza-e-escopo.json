@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. I",
   "questoes": [
     {
-      "enunciado": "Por que Wiley afirma que a sinceridade não basta no estudo da doutrina?",
+      "enunciado": "Um jovem diz: \"Não importa o que você crê, desde que seja sincero.\" Como Wiley responderia?",
       "alternativas": [
-        "Porque crer sinceramente numa coisa falsa continua sendo perigoso: o que cremos molda o que fazemos e nos tornamos",
-        "Porque somente teólogos profissionais podem ser sinceros",
-        "Porque a doutrina não tem relação com a vida prática",
-        "Porque a sinceridade é um sentimento sem importância para Deus"
+        "O que cremos molda quem nos tornamos; crer sinceramente numa coisa falsa continua sendo perigoso",
+        "Diria que a doutrina só importa para pastores e teólogos, e não para o crente comum",
+        "Concordaria, porque Deus olha apenas para a sinceridade do coração, e não para o que se crê",
+        "Diria que a sinceridade não tem valor algum na vida cristã, e que só a doutrina correta importa para Deus"
       ],
       "correta": 0,
-      "comentario": "Wiley abre o livro afirmando que ideias viram atos, atos viram hábitos e hábitos formam o caráter. Por isso a sinceridade é importante, mas não substitui o conhecimento da verdade."
+      "comentario": "Wiley valoriza a sinceridade, mas mostra que ideias viram atos, hábitos e caráter. Por isso o estudo da doutrina é dever de leigos e pastores, e não luxo de especialistas."
     },
     {
-      "enunciado": "Como Wiley define a teologia cristã?",
+      "enunciado": "Um estudante muito inteligente lê teologia, mas não ora nem pratica o que aprende. Segundo o cap. I, o que lhe falta?",
       "alternativas": [
-        "A história das denominações protestantes",
-        "A filosofia da religião em geral",
-        "O estudo sistemático das grandes realidades da fé cristã",
-        "A coleção das opiniões pessoais dos teólogos"
+        "Uma ordenação ministerial, que habilita a pessoa a interpretar a doutrina",
+        "Nada além de inteligência, porque a teologia depende apenas do raciocínio",
+        "Requisitos espirituais: coração sedento, vontade obediente, humildade e oração",
+        "Conhecimento das línguas originais, sem o qual não se pode fazer teologia séria"
       ],
       "correta": 2,
-      "comentario": "A definição traz duas palavras-chave: sistemático (organiza as verdades de modo coerente) e realidades (trata do que Deus revelou, não de opiniões soltas)."
+      "comentario": "Wiley diz que a teologia pede mente desperta, coração sedento e vontade obediente. Só os limpos de coração veem a Deus."
     },
     {
-      "enunciado": "Segundo o livro, quais requisitos o estudo da teologia exige além da inteligência?",
+      "enunciado": "Por que a definição de Wiley fala em \"realidades\" da fé cristã, e não em \"opiniões\"?",
       "alternativas": [
-        "Pertencer ao clero ordenado",
-        "Diploma em filosofia",
-        "Conhecimento de grego e hebraico, apenas",
-        "Mente desperta, coração sedento e vontade obediente"
+        "Porque a teologia só aceita como verdadeiro o que pode ser comprovado em laboratório, como as outras ciências",
+        "Porque cada teólogo define suas próprias realidades conforme a sua experiência",
+        "Porque a teologia é, no fundo, o mesmo que a filosofia da religião com outro nome",
+        "Porque trata do que Deus revelou, sobretudo em Cristo e nas Escrituras, e não de ideias soltas"
       ],
       "correta": 3,
-      "comentario": "Wiley lembra que a teologia pede fé pessoal, humildade, oração e disposição de praticar o que se aprende: mente desperta, coração sedento e vontade obediente."
+      "comentario": "A teologia recebe seu conteúdo da revelação. \"Sistemático\" indica a organização coerente; \"realidades\" indica que o objeto foi revelado por Deus."
     },
     {
-      "enunciado": "Qual divisão da teologia estuda como a Igreja entendeu e formulou a fé ao longo dos séculos?",
+      "enunciado": "Um seminarista estuda o sentido de uma palavra grega em Romanos e depois prepara um sermão sobre ela. Que divisões da teologia ele usou, em ordem?",
       "alternativas": [
-        "Teologia natural",
-        "Teologia histórica",
-        "Teologia prática",
-        "Teologia exegética"
+        "Teologia sistemática e depois teologia histórica",
+        "Teologia exegética e depois teologia prática",
+        "Teologia histórica e depois teologia natural",
+        "Teologia natural e depois teologia sistemática"
       ],
       "correta": 1,
-      "comentario": "A teologia histórica acompanha o desenvolvimento das doutrinas na Igreja. A exegética estuda o texto bíblico, a natural trata do que se conhece de Deus pela criação e a prática aplica a fé ao ministério."
+      "comentario": "A teologia exegética estuda o texto bíblico e suas línguas; a teologia prática aplica a fé na pregação, no ensino e no cuidado pastoral."
     },
     {
-      "enunciado": "Como o livro relaciona teologia e religião?",
+      "enunciado": "Qual afirmação descreve corretamente a relação entre teologia e Igreja no cap. I?",
       "alternativas": [
-        "São a mesma coisa",
-        "A religião é a vida de comunhão com Deus; a teologia é a reflexão sobre essa vida",
-        "A religião é a reflexão; a teologia é a prática",
-        "A teologia substitui a religião"
+        "A teologia é independente da Igreja e a julga de fora, com neutralidade",
+        "A teologia nasce dentro da comunidade de fé e serve a ela",
+        "A Igreja existe para servir à teologia acadêmica",
+        "Teologia e Igreja não têm relação direta"
       ],
       "correta": 1,
-      "comentario": "Para Wiley, a religião é a vida de comunhão com Deus, e a teologia reflete sobre essa vida. A teologia também recebe seu conteúdo da revelação e nasce dentro da Igreja, servindo a ela."
+      "comentario": "Wiley relaciona a teologia com a religião (reflete a vida com Deus), com a revelação (recebe dela o conteúdo) e com a Igreja (nasce nela e a serve)."
     }
   ]
 }

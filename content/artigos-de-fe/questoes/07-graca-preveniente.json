@@ -2,59 +2,59 @@
   "fonte": "Artigos de Fé, VII (Manual 2023, ¶7)",
   "questoes": [
     {
-      "enunciado": "Segundo o Artigo VII, a quem a graça de Deus em Cristo é dada?",
+      "enunciado": "Um pregador diz: \"Qualquer pessoa pode decidir seguir a Deus por sua própria força de vontade, basta querer.\" O que o Artigo VII corrige?",
       "alternativas": [
-        "Livremente a todas as pessoas",
-        "Somente a quem já busca a Deus",
-        "Somente aos eleitos",
-        "Somente aos membros da Igreja"
+        "Pela queda, ninguém volta para Deus por suas próprias forças; a graça é que capacita a querer",
+        "Nada: o artigo ensina que a vontade humana é livre por natureza, mesmo depois da queda",
+        "Que só os eleitos por Deus conseguem querer segui-lo, e os demais não têm essa possibilidade real",
+        "Que a vontade humana não participa em nada da salvação, pois Deus age sozinho em tudo"
       ],
       "correta": 0,
-      "comentario": "A graça de Deus em Cristo é dada livremente a todas as pessoas. Ela capacita todos os que querem a se arrepender, crer e praticar boas obras agradáveis a Deus."
+      "comentario": "O artigo afirma incapacidade natural (pela queda) e responsabilidade real (pela graça). A frase do pregador ignora a primeira; a ideia de que só os eleitos podem querer, ou de que a vontade não participa, ignora a segunda."
     },
     {
-      "enunciado": "Quais duas verdades o Artigo VII mantém juntas?",
+      "enunciado": "Um missionário encontra uma pessoa que nunca ouviu falar de Cristo, mas sente fome de Deus e culpa pelo mal que fez. Como a graça preveniente interpreta isso?",
       "alternativas": [
-        "Incapacidade natural do ser humano caído e responsabilidade real diante da graça",
-        "Predestinação incondicional e perseverança garantida",
-        "Liberdade natural plena e ausência de pecado original",
-        "Salvação pelas obras e salvação pela fé"
+        "Deus já estava agindo nela antes do Evangelho chegar",
+        "É apenas religiosidade natural, sem relação com a graça",
+        "É prova de que ela já está salva",
+        "É sinal de que foi eleita desde a eternidade"
       ],
       "correta": 0,
-      "comentario": "Sem a graça ninguém consegue buscar a Deus (incapacidade natural); com a graça todos podem responder (responsabilidade real). A graça preveniente é a ponte entre as duas verdades."
+      "comentario": "A graça preveniente vem antes e é dada a todos; ela desperta desejo de Deus e consciência do pecado. Isso não é salvação em si, que vem pelo arrependimento e pela fé em Cristo."
     },
     {
-      "enunciado": "Por que o ser humano caído não pode voltar-se para Deus por suas próprias forças?",
+      "enunciado": "Qual diferença entre a graça preveniente wesleyana e a graça irresistível calvinista está correta?",
       "alternativas": [
-        "Porque nunca teve capacidade de escolha",
-        "Porque Deus decidiu não salvar alguns",
-        "Porque falta a ele conhecimento suficiente",
-        "Porque, pela queda, tornou-se depravado"
+        "A preveniente salva todos automaticamente; a irresistível salva só os que foram eleitos",
+        "As duas são dadas a todos, mas só a irresistível pode ser recusada por quem a recebe",
+        "Não há diferença real entre elas, apenas nomes distintos usados por tradições diferentes",
+        "A preveniente capacita todos e pode ser resistida; a irresistível só alcança os eleitos"
       ],
       "correta": 3,
-      "comentario": "O artigo afirma que o ser humano foi criado com capacidade de escolha, mas pela queda tornou-se depravado e não pode, por si mesmo, voltar-se para Deus. Só a graça devolve essa capacidade."
+      "comentario": "A graça preveniente é universal e não força ninguém; a graça irresistível do calvinismo é particular e eficaz. A preveniente não salva por si mesma."
     },
     {
-      "enunciado": "O que significa dizer que a graça preveniente vem antes?",
+      "enunciado": "Por que o Artigo VII fala da criação à imagem de Deus antes de falar da queda?",
       "alternativas": [
-        "Que vem antes do nascimento e define o destino de cada um",
-        "Que precede qualquer decisão humana e devolve a liberdade de responder a Deus, sem forçar ninguém",
-        "Que vem antes do batismo e é concedida por ele",
-        "Que vem antes da justificação e a torna dispensável"
+        "Para afirmar que a imagem de Deus permaneceu intacta no ser humano e não foi afetada pela queda",
+        "Para mostrar que o ser humano foi criado capaz de escolher e, por isso, é responsável",
+        "Para ensinar que a queda enfraqueceu o ser humano, mas não produziu depravação",
+        "Para mostrar que a responsabilidade moral só começa no batismo, e não antes dele"
       ],
       "correta": 1,
-      "comentario": "A graça preveniente age antes de qualquer resposta humana e restaura a capacidade de dizer sim a Deus. Ela não é irresistível: a pessoa continua livre para responder."
+      "comentario": "O artigo funda a responsabilidade na criação à imagem de Deus, com capacidade de escolha, e depois afirma que a queda produziu depravação. A graça é a ponte entre as duas verdades."
     },
     {
-      "enunciado": "Qual expressão resume a esperança que a graça preveniente dá à pregação wesleyana?",
+      "enunciado": "Qual atitude evangelística decorre do otimismo da graça?",
       "alternativas": [
-        "Pessimismo da natureza",
-        "Graça irresistível",
-        "Otimismo da graça",
-        "Eleição incondicional"
+        "Pregar apenas a quem demonstra interesse, porque só esses foram escolhidos",
+        "Evitar pregar a quem rejeitou uma vez, porque a graça se retira",
+        "Pregar a todos com esperança, porque ninguém está além do alcance de Deus",
+        "Pregar sem esperança, porque a depravação impede qualquer resposta"
       ],
       "correta": 2,
-      "comentario": "O otimismo da graça wesleyano afirma que ninguém está além do alcance de Deus. Por isso o Evangelho pode ser pregado a todos com esperança."
+      "comentario": "O otimismo da graça afirma que a graça alcança todos e capacita a resposta. Por isso o Evangelho é pregado a todos com esperança."
     }
   ]
 }

@@ -2,59 +2,60 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XXI",
   "questoes": [
     {
-      "enunciado": "O que o livro conclui sobre o estado intermediário dos mortos em Cristo?",
+      "enunciado": "Uma pessoa diz que seu avô crente, que morreu, está \"dormindo inconsciente\" até a ressurreição. Qual a conclusão de Wiley?",
       "alternativas": [
-        "Passam pelo purgatório",
-        "Dormem inconscientes até a ressurreição",
-        "Reencarnam em outros corpos",
-        "Estão conscientemente com o Senhor, aguardando a ressurreição do corpo"
+        "Estão inconscientes, num sono da alma que dura até o juízo final",
+        "Estão sendo purificados no purgatório até estarem prontos para entrar no céu",
+        "Já receberam o corpo ressuscitado e glorificado logo após a morte",
+        "Os mortos em Cristo estão conscientemente com o Senhor, aguardando a ressurreição"
       ],
       "correta": 3,
-      "comentario": "Depois de analisar o sono da alma, o purgatório e outras opiniões, Wiley conclui que os mortos em Cristo estão conscientemente com o Senhor, aguardando a ressurreição."
+      "comentario": "Wiley analisa o sono da alma e o purgatório e conclui que os crentes estão conscientes com o Senhor."
     },
     {
-      "enunciado": "Como será a volta de Cristo, segundo o capítulo?",
+      "enunciado": "Alguém afirma que a volta de Cristo é apenas um símbolo do progresso da humanidade. O que Wiley ensina?",
       "alternativas": [
-        "Pessoal, visível, gloriosa e repentina",
-        "Somente por meio de acontecimentos históricos",
-        "Apenas espiritual, no coração dos crentes",
-        "Secreta e invisível a todos"
+        "Cristo voltará em pessoa, de modo visível, glorioso e repentino",
+        "A volta de Cristo acontece só no coração dos crentes",
+        "A volta de Cristo já aconteceu no ano 70",
+        "A volta de Cristo é uma metáfora para a morte de cada pessoa"
       ],
       "correta": 0,
-      "comentario": "Cristo voltará em pessoa, de maneira visível, gloriosa e repentina, para completar a redenção, ressuscitar os mortos, julgar e estabelecer plenamente seu reino."
+      "comentario": "Wiley afirma a volta pessoal do Senhor, não apenas espiritual ou por meio de acontecimentos históricos."
     },
     {
-      "enunciado": "Qual é a posição da Igreja do Nazareno sobre as teorias do milênio?",
+      "enunciado": "Por que Wiley apresenta as teorias do milênio com equilíbrio?",
       "alternativas": [
-        "Exige o pós-milenismo",
-        "Rejeita qualquer ideia de milênio",
-        "Exige o pré-milenismo dispensacionalista",
-        "Não define uma posição milenarista obrigatória"
+        "Porque a Bíblia não fala da volta de Cristo de modo claro o bastante",
+        "Porque todas as teorias milenaristas são igualmente erradas e devem ser evitadas",
+        "Porque o milênio já terminou e a discussão perdeu o sentido para a Igreja",
+        "Porque a Igreja do Nazareno não define uma posição milenarista obrigatória"
       ],
       "correta": 3,
-      "comentario": "Wiley apresenta pós-milenismo, pré-milenismo e amilenismo com equilíbrio. A Igreja do Nazareno não impõe uma posição."
+      "comentario": "O livro apresenta pós-milenismo, pré-milenismo e amilenismo sem impor nenhum deles."
     },
     {
-      "enunciado": "Qual a diferença entre a primeira e a segunda vindas de Cristo?",
+      "enunciado": "Qual destes NÃO é um propósito da volta de Cristo, segundo Wiley?",
       "alternativas": [
-        "A primeira foi espiritual; a segunda será física",
-        "A primeira foi em humildade; a segunda será em glória",
-        "Não há diferença",
-        "A primeira foi para julgar; a segunda será para salvar"
+        "Completar a redenção de seu povo e da criação",
+        "Oferecer nova chance de salvação após a morte",
+        "Ressuscitar os mortos e realizar o juízo final",
+        "Estabelecer plenamente o seu reino sobre tudo"
       ],
       "correta": 1,
-      "comentario": "Na primeira vinda Cristo veio em humildade; na segunda virá em glória, para julgar e consumar seu reino."
+      "comentario": "O livro não ensina segunda chance após a morte. Os propósitos citados são redenção completa, ressurreição, juízo e reino."
     },
     {
-      "enunciado": "Qual destes NÃO é apresentado como propósito da volta de Cristo?",
+      "enunciado": "Como a revisão do Artigo XV em 2023 completa o quadro de Wiley?",
       "alternativas": [
-        "Estabelecer plenamente seu reino",
-        "Ressuscitar os mortos",
-        "Completar a redenção",
-        "Oferecer uma segunda chance de salvação após a morte"
+        "Com o cálculo de uma data provável para a volta de Cristo",
+        "Com a definição de uma posição milenarista oficial e obrigatória para a igreja",
+        "Com a negação do arrebatamento dos crentes na volta de Cristo",
+        "Com a esperança cósmica de novos céus e nova terra, sem dor nem morte"
       ],
       "correta": 3,
-      "comentario": "Os propósitos citados são completar a redenção, ressuscitar os mortos, julgar e estabelecer plenamente o reino. O livro não ensina segunda chance após a morte."
+      "comentario": "O Artigo XV revisado enfatiza a renovação da criação, completando a escatologia de Wiley.",
+      "fonte": "Wiley & Culbertson, cap. XXI; Artigos de Fé, XV"
     }
   ]
 }

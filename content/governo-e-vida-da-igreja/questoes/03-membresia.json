@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Membresia (¶109–114)",
   "questoes": [
     {
-      "enunciado": "Quem deve ser consultado antes que alguém seja recebido em plena comunhão (¶112.8)?",
+      "enunciado": "Um pastor quer receber um novo membro sem consultar a Comissão de Evangelismo e Lista de Membros. Pode?",
       "alternativas": [
-        "O superintendente geral",
-        "Toda a congregação, por voto",
-        "A Assembleia Distrital",
-        "A Comissão de Evangelismo e Lista de Membros"
+        "Sim: o pastor tem autoridade para decidir sozinho",
+        "Sim, desde que a Junta aprove depois, na reunião ordinária seguinte",
+        "Sim, desde que o candidato já tenha sido batizado",
+        "Não: ninguém é recebido em plena comunhão sem essa consulta (¶112.8)"
       ],
       "correta": 3,
-      "comentario": "O pastor consulta a Comissão de Evangelismo e Lista de Membros. Ninguém é recebido em plena comunhão sem essa consulta."
+      "comentario": "O processo inclui interesse, orientação, consulta à Comissão, recepção pública e integração."
     },
     {
-      "enunciado": "Quando um membro pode ser considerado inativo (¶111.2)?",
+      "enunciado": "Um membro ficou seis meses sem ir à igreja sem justificativa. O que deve acontecer antes de declará-lo inativo?",
       "alternativas": [
-        "Quando muda de cidade",
-        "Quando falta a um culto sem avisar",
-        "Quando deixa de dizimar por um mês",
-        "Quando fica ausente de todos os cultos por seis meses seguidos sem justificativa aceita"
+        "Uma votação aberta na reunião anual da congregação",
+        "Apenas o envio de uma carta automática ao último endereço conhecido do membro",
+        "A remoção imediata da lista pelo secretário da igreja",
+        "Tentativas de reaproximação, recomendação da Comissão e ação da Junta"
       ],
       "correta": 3,
-      "comentario": "A inatividade exige seis meses de ausência sem justificativa, tentativas de reaproximação, recomendação da Comissão e ação da Junta. O membro pode pedir para voltar à lista ativa."
+      "comentario": "O processo de inatividade é pastoral. O membro pode pedir por escrito a volta à lista ativa."
     },
     {
-      "enunciado": "O que o membro associado (¶110) NÃO pode fazer?",
+      "enunciado": "Um membro vai se mudar para outra cidade e se unir a uma Igreja do Nazareno lá. Qual instrumento se aplica?",
       "alternativas": [
-        "Participar da Ceia",
-        "Receber cuidado pastoral",
-        "Participar dos cultos",
-        "Votar e ocupar cargos"
+        "Certificado de recomendação, válido por um ano",
+        "Carta de despedida, sem prazo de validade",
+        "Nenhum: ele continua membro das duas igrejas",
+        "Transferência (¶113), válida por três meses"
       ],
       "correta": 3,
-      "comentario": "O membro associado, onde o distrito aprova essa categoria, tem todos os privilégios de membro, exceto votar e ocupar cargos."
+      "comentario": "A transferência é para outra Igreja do Nazareno; o certificado de recomendação, para outra igreja evangélica; a carta de despedida, para quem sai a pedido."
     },
     {
-      "enunciado": "Qual instrumento é usado quando um membro vai para outra igreja evangélica, que não seja nazarena?",
+      "enunciado": "Uma igreja recebe novos membros, mas nunca os envolve em nada. Que orientação do ¶109 ela esquece?",
       "alternativas": [
-        "Transferência, válida por três meses",
-        "Carta de despedida com voto da Junta",
-        "Nenhum; ele continua membro",
-        "Certificado de recomendação, e ele deixa de ser membro imediatamente"
+        "Exigir do novo membro o compromisso com o dízimo logo no primeiro mês",
+        "Aplicar uma prova de doutrina antes da recepção em plena comunhão",
+        "Eleger o novo membro para a Junta, para que ele se sinta logo parte da igreja",
+        "Colocar cada membro num ministério de serviço e num grupo de cuidado mútuo"
       ],
       "correta": 3,
-      "comentario": "Para outra Igreja do Nazareno usa-se a transferência (¶113), válida por três meses. Para outra igreja evangélica, o certificado de recomendação (¶113.1), com efeito imediato."
+      "comentario": "A integração é o último passo do caminho de membresia."
     },
     {
-      "enunciado": "Após quanto tempo de inatividade a Junta pode remover o nome de um membro da lista (¶114.3)?",
+      "enunciado": "Qual a diferença prática entre um membro associado e um membro em plena comunhão com 15 anos ou mais?",
       "alternativas": [
-        "Seis meses",
-        "Cinco anos",
-        "Uma semana",
-        "Pelo menos um ano"
+        "Não há diferença prática entre membro pleno e membro associado na igreja local",
+        "O associado não pode participar da Ceia do Senhor com a igreja",
+        "O associado não recebe cuidado pastoral nem visita do pastor",
+        "O associado tem os privilégios de membro, exceto votar e ocupar cargos"
       ],
       "correta": 3,
-      "comentario": "Depois de declarado inativo, o membro recebe carta do pastor em até 7 dias e pode pedir a volta; após pelo menos um ano de inatividade, a Junta pode remover o nome."
+      "comentario": "O ¶110 define o membro associado, onde o distrito aprova essa categoria."
     }
   ]
 }

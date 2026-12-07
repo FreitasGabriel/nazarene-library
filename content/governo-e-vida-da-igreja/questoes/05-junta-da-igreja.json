@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Junta da Igreja (¶137–145)",
   "questoes": [
     {
-      "enunciado": "Com que frequência mínima a Junta da Igreja deve se reunir (¶138)?",
+      "enunciado": "A Junta vai votar a compra de um imóvel que pertence ao irmão de um dos membros. O que o ¶138.1 exige?",
       "alternativas": [
-        "Apenas quando houver crise",
-        "Uma vez por ano",
-        "Pelo menos a cada dois meses",
-        "Toda semana"
+        "Que ele presida a votação para esclarecer as dúvidas",
+        "Que a votação seja adiada até a próxima reunião anual",
+        "Que o membro declare o conflito de interesses e não vote",
+        "Que ele vote normalmente, pois é membro eleito da Junta da Igreja"
       ],
       "correta": 2,
-      "comentario": "A Junta assume no início do ano eclesiástico e se reúne pelo menos a cada dois meses, podendo também reunir-se e votar eletronicamente."
+      "comentario": "Quem tem interesse pessoal, ou família direta, declara e se abstém."
     },
     {
-      "enunciado": "Qual destas pessoas NÃO pode ser membro da Junta da Igreja?",
+      "enunciado": "A igreja contrata um secretário administrativo pago, que também é muito ativo. Ele pode ser membro da Junta?",
       "alternativas": [
-        "O presidente da JNI",
-        "Um mordomo eleito",
-        "Um empregado pago da igreja local",
-        "O presidente do DNI"
+        "Sim, porque é membro ativo e pode ser eleito para qualquer cargo",
+        "Sim, desde que seja eleito pela congregação na reunião anual",
+        "Não: empregados pagos da igreja local não podem ser membros da Junta",
+        "Sim, desde que não vote nos assuntos ligados ao seu próprio salário e benefícios"
       ],
       "correta": 2,
-      "comentario": "Empregados pagos da igreja local não podem ser membros da Junta. A Junta tem no máximo 25 membros regulares."
+      "comentario": "O ¶137 exclui empregados pagos da Junta."
     },
     {
-      "enunciado": "O que deve fazer um membro da Junta que tem interesse pessoal num assunto em votação (¶138.1)?",
+      "enunciado": "Um membro está insatisfeito com o pastor e leva a queixa direto à reunião da Junta. O que o ¶132.1 orienta?",
       "alternativas": [
-        "Pedir que o assunto seja adiado indefinidamente",
-        "Declarar o conflito de interesses e não votar",
-        "Presidir a votação",
-        "Votar normalmente"
+        "Levar direto à Junta da Igreja, que é a instância correta para tratar desse assunto",
+        "Conversar face a face com o pastor; depois buscar um ou dois maduros; só então a Junta",
+        "Escrever diretamente ao superintendente geral responsável pela região",
+        "Expor o problema à congregação, para que todos possam orar e opinar"
       ],
       "correta": 1,
-      "comentario": "Quem tiver interesse pessoal, ou sua família direta, deve declarar o conflito e não votar."
+      "comentario": "O Manual aplica Mateus 18 à relação pastor–igreja."
     },
     {
-      "enunciado": "Quantas pessoas, no mínimo, devem contar e registrar as ofertas (¶139.22)?",
+      "enunciado": "Por que a contagem das ofertas deve ser feita por pelo menos duas pessoas?",
       "alternativas": [
-        "Toda a Junta",
-        "Uma",
-        "Duas",
-        "Cinco"
+        "Por desconfiança da honestidade do tesoureiro da igreja local",
+        "Por exigência da Assembleia Geral, sem razão pastoral específica",
+        "Para proteger quem serve e honrar quem oferta, com transparência",
+        "Porque uma pessoa sozinha não consegue contar as ofertas a tempo"
       ],
       "correta": 2,
-      "comentario": "O Manual pede uma comissão de pelo menos duas pessoas para contar o dinheiro. Isso protege quem serve e honra quem oferta."
+      "comentario": "Os controles financeiros não indicam desconfiança: protegem as pessoas."
     },
     {
-      "enunciado": "Segundo o ¶132.1, qual é o primeiro passo para resolver uma diferença com o pastor?",
+      "enunciado": "Um membro da Junta não está mais em harmonia com o ¶33. Como pode ser removido?",
       "alternativas": [
-        "Conversar face a face com o pastor",
-        "Comentar com os demais membros",
-        "Escrever ao superintendente geral",
-        "Levar o caso diretamente à Junta"
+        "Por dois terços da Junta, após consulta, tentativas de restauração e aprovação escrita do superintendente",
+        "Por decisão do pastor, que comunica a Junta e a congregação depois de decidir",
+        "Por maioria simples da Junta, sem necessidade de consultar o superintendente distrital",
+        "Só na reunião anual, por votação secreta de todos os membros em plena comunhão"
       ],
       "correta": 0,
-      "comentario": "Aplicando Mateus 18: primeiro conversa face a face; depois, um ou dois membros maduros; só então a Junta, buscando reconciliação."
+      "comentario": "O ¶137.2 exige processo cuidadoso, com tentativas de restauração."
     }
   ]
 }

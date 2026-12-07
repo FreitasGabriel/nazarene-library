@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte I, Declaração Histórica (linha do tempo)",
   "questoes": [
     {
-      "enunciado": "Qual é a ordem cronológica correta destes marcos da Igreja do Nazareno?",
+      "enunciado": "Qual é a ordem cronológica correta destes marcos?",
       "alternativas": [
         "Los Angeles (1895), Chicago (1907), Pilot Point (1908), mudança de nome (1919)",
         "Chicago (1907), Los Angeles (1895), mudança de nome (1919), Pilot Point (1908)",
-        "Mudança de nome (1919), Pilot Point (1908), Chicago (1907), Los Angeles (1895)",
-        "Pilot Point (1908), Los Angeles (1895), Chicago (1907), mudança de nome (1919)"
+        "Pilot Point (1908), Los Angeles (1895), Chicago (1907), mudança de nome (1919)",
+        "Los Angeles (1895), Pilot Point (1908), Chicago (1907), mudança de nome (1919)"
       ],
       "correta": 0,
-      "comentario": "Bresee e Widney organizam a igreja em Los Angeles em 1895; em Chicago, 1907, nasce a Igreja Pentecostal do Nazareno; em Pilot Point, 1908, ocorre a união celebrada como nascimento oficial; em 1919 o nome passa a ser Igreja do Nazareno."
+      "comentario": "Bresee e Widney organizam a igreja em 1895; em Chicago, 1907, nasce a Igreja Pentecostal do Nazareno; em Pilot Point, 1908, ocorre a união celebrada como nascimento oficial; em 1919 o nome muda."
     },
     {
-      "enunciado": "Em quais países a igreja já tinha trabalho antes mesmo da união de 1908?",
+      "enunciado": "Que lição a presença de trabalho na Índia (1899) e em Cabo Verde (1901) ensina sobre a igreja?",
       "alternativas": [
-        "Índia e Cabo Verde",
-        "Nigéria e Austrália",
-        "Brasil e Portugal",
-        "Japão e Coreia"
+        "A vocação internacional existe desde antes da união de 1908",
+        "A igreja só se tornou internacional após 1980",
+        "A igreja começou fora dos Estados Unidos",
+        "Esses trabalhos foram fundados por outras denominações e só depois incorporados"
       ],
       "correta": 0,
-      "comentario": "Depois da união dos grupos de Hillery e Hoople (1896), começaram trabalhos na Índia (1899) e em Cabo Verde (1901), mostrando a vocação internacional desde o início."
+      "comentario": "As três lições da linha do tempo são unidade em torno da santidade, mulheres no ministério desde o início e vocação internacional."
     },
     {
-      "enunciado": "Em 2017, que marco histórico aconteceu na Junta de Superintendentes Gerais?",
+      "enunciado": "Por que 2017 é um marco na liderança geral?",
       "alternativas": [
-        "Foi eleita a primeira mulher superintendente geral",
-        "A Junta foi extinta",
-        "Pela primeira vez metade da Junta nasceu fora da América do Norte",
-        "Foi eleito o primeiro superintendente brasileiro"
+        "Foi eleita a primeira mulher para a Junta de Superintendentes Gerais da igreja",
+        "A igreja retirou a palavra \"Pentecostal\" do seu nome oficial",
+        "Pela primeira vez, metade da Junta de Superintendentes nasceu fora da América do Norte",
+        "Foi adotada oficialmente a política de internacionalização"
       ],
       "correta": 2,
-      "comentario": "Com a eleição de Filimão M. Chambo (Moçambique) e Carla D. Sunberg em 2017, metade da Junta passou a ter nascido fora da América do Norte. A primeira mulher eleita foi Nina G. Gunter, em 2005."
+      "comentario": "Com Filimão Chambo e Carla Sunberg, a Junta passou a refletir a igreja global. A primeira mulher eleita foi Nina Gunter, em 2005."
     },
     {
-      "enunciado": "Qual destas é uma das três lições da linha do tempo destacadas no material?",
+      "enunciado": "Um aluno diz que a Igreja do Nazareno nasceu de uma divisão. O que a linha do tempo mostra?",
       "alternativas": [
-        "A igreja nasceu de uma divisão do metodismo",
-        "A igreja nasceu de uniões, não de divisões",
-        "A igreja só se tornou internacional após 1980",
-        "As mulheres só puderam ser ordenadas depois de 2005"
+        "Ela nasceu de uma divisão do metodismo americano, na conferência de Baltimore em 1784",
+        "Ela nasceu de uniões sucessivas de grupos de santidade, e não de divisões",
+        "Ela nasceu da separação de um grupo da antiga Igreja Pentecostal",
+        "Ela nasceu de um conflito doutrinário na reunião de Pilot Point"
       ],
       "correta": 1,
-      "comentario": "As três lições são: unidade em torno da santidade (uniões, não divisões), mulheres no ministério desde o início e vocação internacional."
+      "comentario": "A primeira lição é unidade em torno da santidade, com uniões de 1896 a 1958 e além."
     },
     {
-      "enunciado": "Quem liderou a igreja nigeriana que se uniu ao corpo internacional em 1988?",
+      "enunciado": "Quais são, respectivamente, o primeiro marco da internacionalização formal e a primeira eleição de um superintendente geral nascido fora da América do Norte?",
       "alternativas": [
-        "J. O. McClurkan",
-        "Eugénio R. Duarte",
-        "George Sharpe",
-        "Jeremiah U. Ekaidem"
+        "Comissão de 1976 e eleição de Christian Sarmiento para a Junta",
+        "União de Pilot Point (1908) e eleição de Bresee como superintendente",
+        "Missão na Índia (1899) e eleição de Nina Gunter para a Junta, em 2005",
+        "Assembleia de 1980 e eleição de Eugénio Duarte (Cabo Verde), em 2009"
       ],
       "correta": 3,
-      "comentario": "A igreja nigeriana, liderada por Jeremiah U. Ekaidem, uniu-se em 1988. George Sharpe liderou a igreja da Escócia (1915), McClurkan a Missão Pentecostal de Nashville, e Eugénio Duarte foi eleito superintendente geral em 2009."
+      "comentario": "A Assembleia de 1980 adotou a internacionalização; Eugénio Duarte foi eleito em 2009, seguido por Crocker (2013), Chambo (2017) e Sarmiento (2023)."
     }
   ]
 }

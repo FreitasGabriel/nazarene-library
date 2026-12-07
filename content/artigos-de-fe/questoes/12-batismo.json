@@ -2,59 +2,59 @@
   "fonte": "Artigos de Fé, XII (Manual 2023, ¶12)",
   "questoes": [
     {
-      "enunciado": "Quais formas de batismo a Igreja do Nazareno aceita, segundo o Artigo XII?",
+      "enunciado": "Um irmão diz: \"O batismo é só um símbolo; não acontece nada nele.\" Qual resposta reflete o Artigo XII?",
       "alternativas": [
-        "Somente aspersão",
-        "Somente imersão",
-        "Somente efusão",
-        "Aspersão, efusão ou imersão"
+        "Ele tem razão: o batismo é apenas um ato público em que o crente testemunha sua fé",
+        "O batismo salva por si mesmo, pela própria realização do rito, sem depender da fé",
+        "O batismo tem valor espiritual real, mas só quando é realizado por imersão completa, como no Jordão",
+        "É sacramento e meio de graça: não salva automaticamente, mas também não é mero símbolo"
       ],
       "correta": 3,
-      "comentario": "O artigo permite o batismo por aspersão, efusão ou imersão. Essa flexibilidade reflete a herança metodista da denominação."
+      "comentario": "O artigo chama o batismo de sacramento ordenado por Cristo e meio de graça. A posição nazarena evita tanto o automatismo quanto o puro simbolismo."
+    },
+    {
+      "enunciado": "Um casal pergunta se pode batizar o bebê ou se precisa esperar que ele creia. Qual orientação está de acordo com o Artigo XII?",
+      "alternativas": [
+        "Precisam esperar a idade adulta, porque o batismo é exclusivo de quem já pode confessar a fé pessoalmente",
+        "Devem batizá-lo o quanto antes, porque sem o batismo a criança não pode ser salva",
+        "Só podem batizá-lo se ambos os pais forem membros plenos e ministros ordenados",
+        "Podem pedir o batismo como sinal da nova aliança, e a igreja se compromete com o ensino dele"
+      ],
+      "correta": 3,
+      "comentario": "O artigo permite batizar crianças pequenas a pedido dos pais ou responsáveis. Não é condição de salvação: a criança é alcançada pela graça, e o Manual oferece também a dedicação."
+    },
+    {
+      "enunciado": "Uma congregação quer batizar só por imersão e recusar quem foi batizado por aspersão. O que diz o Artigo XII?",
+      "alternativas": [
+        "Só a imersão é válida, por ser a forma descrita nos relatos do Novo Testamento",
+        "O batismo pode ser feito por aspersão, efusão ou imersão, todas válidas",
+        "Só a aspersão é válida, por ser a forma histórica usada pela igreja",
+        "A forma deve ser decidida pela superintendência do distrito, caso a caso"
+      ],
+      "correta": 1,
+      "comentario": "O artigo aceita as três formas. Essa flexibilidade reflete a herança metodista da denominação."
     },
     {
       "enunciado": "O que o batismo significa, segundo o Artigo XII?",
       "alternativas": [
-        "A inteira santificação do batizado",
-        "A remoção automática do pecado original",
-        "Apenas um compromisso com a igreja local",
-        "A aceitação dos benefícios da expiação e a inclusão no Corpo de Cristo"
-      ],
-      "correta": 3,
-      "comentario": "O batismo significa a aceitação dos benefícios da expiação e a inclusão no Corpo de Cristo. É meio de graça que proclama a fé em Jesus como Salvador."
-    },
-    {
-      "enunciado": "Como o Artigo XII trata o batismo de crianças pequenas?",
-      "alternativas": [
-        "Só é permitido se os dois pais forem membros",
-        "Podem ser batizadas a pedido dos pais ou responsáveis, e a igreja garante seu ensino cristão",
-        "É obrigatório para que sejam salvas",
-        "É proibido"
+        "A purificação do pecado original, que a criança herdou de Adão ao nascer",
+        "A aceitação dos benefícios da expiação e a inclusão no Corpo de Cristo",
+        "A entrada garantida no céu para quem recebe o rito com fé",
+        "A concessão do dom de línguas como sinal visível do Espírito"
       ],
       "correta": 1,
-      "comentario": "Crianças pequenas e os moralmente inocentes podem ser batizados a pedido dos pais ou responsáveis, como participantes da nova aliança. A igreja assume o compromisso de seu ensino cristão."
+      "comentario": "O batismo significa aceitação dos benefícios da expiação e inclusão no Corpo de Cristo. A purificação do pecado original é obra da inteira santificação (Artigo X)."
     },
     {
-      "enunciado": "Qual alternativa descreve melhor a visão nazarena do batismo?",
+      "enunciado": "Por que o batismo de crentes é chamado de sinal de \"propósito de obediência\"?",
       "alternativas": [
-        "É um mero símbolo sem nenhuma graça",
-        "É um sacramento e meio de graça, que não salva automaticamente nem é mero símbolo",
-        "É o ato que salva por si mesmo",
-        "É opcional e sem relação com Cristo"
+        "Porque prova que a pessoa já foi inteiramente santificada pela fé",
+        "Porque expressa o compromisso de viver em santidade e justiça",
+        "Porque substitui a necessidade de arrependimento",
+        "Porque obriga a pessoa a um cargo na igreja"
       ],
       "correta": 1,
-      "comentario": "O batismo foi ordenado por Cristo e é sacramento e meio de graça. Não salva automaticamente, mas também não é apenas um símbolo."
-    },
-    {
-      "enunciado": "A quem o batismo é administrado, segundo o Artigo XII, como sinal de propósito de obediência?",
-      "alternativas": [
-        "A qualquer pessoa, mesmo sem fé",
-        "Aos crentes",
-        "Somente a ministros ordenados",
-        "Somente a adultos acima de 18 anos"
-      ],
-      "correta": 1,
-      "comentario": "O batismo é administrado aos crentes como sinal de seu propósito de obediência em santidade e justiça. Crianças pequenas também podem ser batizadas a pedido dos responsáveis."
+      "comentario": "O artigo diz que o batismo é administrado a crentes como sinal de seu propósito de obediência em santidade e justiça. Não prova santificação completa nem substitui o arrependimento."
     }
   ]
 }

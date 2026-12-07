@@ -2,59 +2,59 @@
   "fonte": "Artigos de Fé, VI (Manual 2023, ¶6)",
   "questoes": [
     {
-      "enunciado": "Para quem a expiação de Cristo é suficiente, segundo o Artigo VI?",
+      "enunciado": "Um amigo calvinista afirma que Cristo morreu apenas pelos eleitos. Qual afirmação do Artigo VI responde a isso?",
       "alternativas": [
-        "Somente para os batizados",
-        "Apenas para Israel",
-        "Somente para os eleitos",
-        "Para cada pessoa da raça humana"
+        "A expiação foi feita pelo derramamento do sangue de Cristo",
+        "A expiação é eficaz para todos, quer creiam ou não",
+        "A expiação é a única base da salvação",
+        "A expiação é suficiente para cada pessoa da raça humana"
       ],
       "correta": 3,
-      "comentario": "O artigo ensina uma expiação universal: ela é suficiente para cada pessoa da raça humana. Cristo morreu por todos, e não apenas por um grupo de eleitos."
+      "comentario": "O ponto em disputa é o alcance: o artigo afirma que a expiação é suficiente para cada pessoa. Mas não diz que é eficaz para todos sem resposta: para os responsáveis, exige arrependimento e fé."
     },
     {
-      "enunciado": "Como a expiação se aplica às crianças na idade da inocência?",
+      "enunciado": "Se a expiação é suficiente para todos, por que nem todos são salvos, segundo o Artigo VI?",
       "alternativas": [
-        "É eficaz por graça para elas",
-        "Só se aplica se os pais forem crentes",
-        "Não se aplica até que sejam batizadas",
-        "Depende de uma decisão que tomarão na vida adulta"
+        "Para os moralmente responsáveis, ela só se torna eficaz quando se arrependem e creem",
+        "Porque Deus decidiu, antes da criação, aplicar a expiação apenas a alguns escolhidos",
+        "Porque o sangue de Cristo não foi suficiente para cobrir todos os pecados da humanidade",
+        "Porque alguns pecados graves ficaram de fora do que foi incluído na expiação"
       ],
       "correta": 0,
-      "comentario": "O artigo afirma que a expiação é eficaz por graça para as crianças na idade da inocência e para os que não podem assumir responsabilidade moral."
+      "comentario": "O artigo une alcance universal e responsabilidade humana. A limitação não está na obra de Cristo nem na vontade de Deus, mas na resposta de quem é responsável."
     },
     {
-      "enunciado": "Para as pessoas moralmente responsáveis, quando a expiação se torna eficaz?",
+      "enunciado": "Um professor ensina que, além da cruz, o crente precisa acumular méritos para completar sua salvação. Que ponto do Artigo VI ele contradiz?",
       "alternativas": [
-        "Quando se arrependem e creem",
-        "Quando completam boas obras suficientes",
-        "Automaticamente, para todos",
-        "Quando entram para a membresia da igreja"
+        "Que a expiação é a única base da salvação",
+        "Que Cristo sofreu e derramou seu sangue por todos",
+        "Que as crianças são salvas por graça",
+        "Que o arrependimento é necessário"
       ],
       "correta": 0,
-      "comentario": "O artigo une o alcance universal da cruz à responsabilidade humana: para os moralmente responsáveis, a expiação só é eficaz quando se arrependem e creem."
+      "comentario": "O artigo diz que a expiação é a única base da salvação. O arrependimento e a fé são resposta, não mérito que completa a obra de Cristo."
     },
     {
-      "enunciado": "Segundo o Artigo VI, a expiação de Cristo é:",
+      "enunciado": "Como o Artigo VI trata pessoas com deficiência intelectual severa, sem capacidade de responsabilidade moral?",
       "alternativas": [
-        "Um exemplo moral sem efeito objetivo",
-        "Complementada pelos méritos dos santos",
-        "Uma das várias bases possíveis da salvação",
-        "A única base da salvação"
+        "Só são salvas se forem batizadas",
+        "Precisam de um tutor que creia por elas",
+        "Ficam fora do alcance da expiação",
+        "A expiação é eficaz por graça para elas"
       ],
       "correta": 3,
-      "comentario": "A expiação é a única base da salvação. Não há salvação por outro caminho nem por mérito próprio."
+      "comentario": "O artigo afirma que a expiação é eficaz por graça para os que não podem assumir responsabilidade moral, assim como para as crianças na idade da inocência."
     },
     {
-      "enunciado": "Por quais meios Cristo fez a expiação, segundo o Artigo VI?",
+      "enunciado": "Qual equilíbrio o Artigo VI mantém?",
       "alternativas": [
-        "Pela vida exemplar, sem relação com a morte",
-        "Somente pela ressurreição",
-        "Somente por seu ensino",
-        "Por seus sofrimentos, pelo derramamento do seu sangue e pela morte na cruz"
+        "A eleição incondicional de alguns e a graça irresistível aplicada a eles",
+        "A salvação pelas obras da lei e a salvação pela fé, como caminhos paralelos",
+        "O perdão gratuito de Deus e a necessidade de penitências para completá-lo",
+        "O alcance universal da cruz e a resposta humana de arrependimento e fé"
       ],
       "correta": 3,
-      "comentario": "O artigo diz que Cristo, por seus sofrimentos, pelo derramamento do seu sangue e pela morte na cruz, fez expiação completa por todo o pecado humano."
+      "comentario": "O artigo une duas verdades: ninguém está fora do alcance do amor de Deus, e cada pessoa responsável precisa responder. Eleição incondicional e penitências meritórias não fazem parte do artigo."
     }
   ]
 }

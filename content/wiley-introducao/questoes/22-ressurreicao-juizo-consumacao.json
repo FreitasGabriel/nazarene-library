@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XXII",
   "questoes": [
     {
-      "enunciado": "Como será o corpo ressuscitado, segundo o capítulo?",
+      "enunciado": "Alguém pergunta se teremos o mesmo corpo na ressurreição. Qual é a resposta de Wiley?",
       "alternativas": [
-        "Um corpo totalmente novo, sem relação com o anterior",
-        "Idêntico ao atual, com as mesmas fraquezas",
-        "O mesmo em identidade, mas transformado: incorruptível, glorioso e espiritual",
-        "Não haverá corpo, apenas alma"
+        "Exatamente o mesmo corpo, com as mesmas fraquezas e limitações de antes",
+        "Um corpo totalmente novo, sem nenhuma relação com o anterior",
+        "O mesmo em identidade, mas transformado: incorruptível e glorioso",
+        "Nenhum corpo: a vida ressuscitada é só da alma, sem matéria"
       ],
       "correta": 2,
-      "comentario": "O corpo ressuscitado mantém a identidade, mas é transformado: incorruptível, glorioso e espiritual, adequado à vida no Espírito."
+      "comentario": "O corpo ressuscitado mantém a identidade, mas é transformado para a vida no Espírito."
     },
     {
-      "enunciado": "Quem será o Juiz no juízo final, segundo Wiley?",
+      "enunciado": "Uma pessoa que nunca ouviu falar de Cristo pergunta como será julgada. Qual princípio do juízo de Wiley se aplica?",
       "alternativas": [
-        "A Igreja reunida",
-        "Os apóstolos",
-        "Jesus Cristo, a quem o Pai confiou o julgamento",
-        "A consciência de cada pessoa"
+        "Será condenada automaticamente, porque não chegou a crer em Cristo",
+        "Será salva automaticamente, porque não teve a oportunidade de ouvir o Evangelho",
+        "Deus julgará com justiça perfeita, segundo as obras e a luz que cada um recebeu",
+        "Será julgada segundo a religião ou a denominação de seus pais"
       ],
       "correta": 2,
-      "comentario": "O Pai confiou o julgamento ao Filho. Cristo julgará com justiça perfeita, segundo as obras e a luz que cada um recebeu."
+      "comentario": "Wiley afirma que o juízo considera as obras e a luz recebida, revelando publicamente a justiça de Deus."
     },
     {
-      "enunciado": "Segundo quais princípios Deus julgará, de acordo com o capítulo?",
+      "enunciado": "Por que o Juiz no juízo final é Jesus Cristo?",
       "alternativas": [
-        "Com justiça perfeita, segundo as obras e a luz que cada um recebeu",
-        "Segundo a riqueza de cada um",
-        "Segundo a denominação a que pertenceu",
-        "Sem critério conhecido"
+        "Porque o Pai confiou a ele o julgamento",
+        "Porque o Pai não tem autoridade para julgar",
+        "Porque Cristo é o único que conhece as obras humanas",
+        "Porque o Espírito se recusa a julgar"
       ],
       "correta": 0,
-      "comentario": "O juízo será justo e levará em conta as obras e a luz recebida. Seu propósito é revelar publicamente a justiça de Deus e o destino de cada pessoa."
+      "comentario": "O Pai confiou o julgamento ao Filho, que viveu como ser humano e conhece nossa condição."
     },
     {
-      "enunciado": "O que significa dizer que o céu é lugar e estado?",
+      "enunciado": "Alguém imagina o céu como um lugar onde ficaremos parados para sempre. Como Wiley o descreve?",
       "alternativas": [
-        "Que é apenas um estado de espírito nesta vida",
-        "Que é uma metáfora sem realidade",
-        "Que é um lugar real e também uma condição de comunhão com Deus, sem pecado e sem dor",
-        "Que é apenas um lugar físico sem relação com Deus"
+        "Só um estado de espírito interior, sem realidade fora da pessoa",
+        "Um descanso eterno sem nenhuma atividade, serviço ou crescimento, só contemplação",
+        "Lugar e estado de comunhão com Deus, com adoração, serviço e crescimento",
+        "Um lugar físico de recompensa, sem relação pessoal com Deus"
       ],
       "correta": 2,
-      "comentario": "O céu é ao mesmo tempo lugar e estado. A alegria dos santos está na comunhão com Deus e com os redimidos, sem pecado e sem dor, com adoração, serviço e crescimento."
+      "comentario": "O céu é lugar e estado; a alegria está na comunhão com Deus e com os redimidos, e há ocupações: adoração, serviço e crescimento."
     },
     {
-      "enunciado": "Como termina a história segundo a consumação final descrita por Wiley?",
+      "enunciado": "Qual fio, segundo Wiley, costura todo o livro, da revelação à consumação?",
       "alternativas": [
-        "No caos e na destruição total",
-        "Com a vitória definitiva do mal",
-        "Num ciclo que recomeça",
-        "Na plenitude do reino de Deus, com novos céus e nova terra onde habita a justiça"
+        "A soberania de Deus que determina todas as coisas por decreto eterno",
+        "A razão humana, que descobre Deus a partir da observação da criação",
+        "A história da Igreja do Nazareno e de seus fundadores no movimento de santidade",
+        "O amor santo de Deus, que cria, redime, santifica e conduz tudo ao seu destino"
       ],
       "correta": 3,
-      "comentario": "Deus completará seus propósitos: haverá novos céus e nova terra. O fio do livro é o amor santo de Deus, que cria, redime, santifica e conduz a criação ao seu destino."
+      "comentario": "O livro termina mostrando que a história caminha para a plenitude do reino, e o fio de tudo é o amor santo de Deus."
     }
   ]
 }

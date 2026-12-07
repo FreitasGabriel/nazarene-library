@@ -2,59 +2,60 @@
   "fonte": "Manual 2023, Parte VIII, Sacramentos (¶700–702)",
   "questoes": [
     {
-      "enunciado": "Quem é convidado à Ceia do Senhor no ritual do ¶700?",
+      "enunciado": "No convite da Ceia, quem é chamado a participar?",
       "alternativas": [
-        "Somente os inteiramente santificados",
+        "Somente os que já foram inteiramente santificados",
         "Os verdadeiramente arrependidos, que abandonaram o pecado e creem em Cristo",
-        "Somente os membros da igreja local",
-        "Somente os ministros ordenados"
+        "Qualquer pessoa presente ao culto, sem nenhuma condição prévia de fé",
+        "Somente os membros arrolados da igreja local que celebra"
       ],
       "correta": 1,
-      "comentario": "O convite do ritual se dirige aos que estão verdadeiramente arrependidos, abandonaram o pecado e creem em Cristo para a salvação."
+      "comentario": "O convite do ¶700 foca arrependimento e fé, não membresia local."
     },
     {
-      "enunciado": "Com qual credo o candidato confessa a fé no ritual de batismo de crentes (¶701)?",
+      "enunciado": "O que significa batizar uma criança \"com base na graça preveniente\" (¶702)?",
       "alternativas": [
-        "Confissão de Westminster",
-        "Credo Atanasiano",
-        "Credo Apostólico",
-        "Declaração de Fé Convencionada"
+        "O batismo salva a criança automaticamente, sem depender de nenhuma fé futura",
+        "O batismo substitui a futura decisão de fé que ela teria de tomar",
+        "Deus a acolhe na comunidade da fé antes de sua confissão pessoal futura",
+        "A criança já é considerada inteiramente santificada pelo batismo"
       ],
       "correta": 2,
-      "comentario": "No ritual, o candidato confessa a fé com o Credo Apostólico e assume o compromisso de obediência."
+      "comentario": "O batismo infantil é sinal e selo da nova aliança e antecipa a confissão de fé, com compromisso dos pais e da congregação."
     },
     {
-      "enunciado": "Com base em quê a criança é acolhida na comunidade da fé no batismo infantil (¶702)?",
+      "enunciado": "No batismo de crentes (¶701), o que o candidato confessa e assume?",
       "alternativas": [
-        "Com base no mérito dos pais",
-        "Com base no batismo, que a regenera automaticamente",
-        "Com base na graça preveniente, antecipando sua confissão pessoal de fé no futuro",
-        "Com base na fé dos padrinhos, que a salva"
+        "A fidelidade pessoal à liderança da igreja local",
+        "Apenas o desejo sincero de ser membro da igreja",
+        "A fé, com o Credo Apostólico, e o compromisso de obediência",
+        "O compromisso solene de nunca mais pecar depois do batismo"
       ],
       "correta": 2,
-      "comentario": "O batismo infantil é sinal e selo da nova aliança. A criança é acolhida pela graça preveniente, e os pais e a congregação se comprometem a educá-la na fé."
+      "comentario": "O batismo significa participação na morte e ressurreição de Cristo e inclusão no seu corpo."
     },
     {
-      "enunciado": "O que a congregação confessa no ritual da Ceia do Senhor?",
+      "enunciado": "Um pastor celebra a Ceia só quando \"sente vontade\". O que o Manual orienta?",
       "alternativas": [
-        "Somos salvos pela Ceia",
-        "Cristo morreu, Cristo ressuscitou, Cristo virá novamente",
-        "O pão e o vinho tornaram-se corpo e sangue",
-        "Cremos em um só batismo para remissão de pecados"
+        "A frequência fica a critério de cada membro, que participa apenas quando se sentir preparado para isso",
+        "Celebrar ao menos uma vez por trimestre, incentivando mais frequência e levando-a aos que não saem",
+        "Celebrar uma vez por ano, para dar tempo à congregação de se examinar com cuidado",
+        "Celebrar só na Páscoa, para manter a solenidade e evitar que o rito se torne rotina"
       ],
       "correta": 1,
-      "comentario": "A congregação proclama o mistério da fé: Cristo morreu, Cristo ressuscitou, Cristo virá novamente."
+      "comentario": "O ¶124.4 fixa um mínimo trimestral e incentiva frequência maior.",
+      "fonte": "Manual 2023, ¶700 e ¶124.4"
     },
     {
-      "enunciado": "Como os nazarenos entendem os sacramentos, segundo o estudo dos rituais?",
+      "enunciado": "Por que os nazarenos chamam os sacramentos de \"meios da graça\"?",
       "alternativas": [
-        "Como ritos opcionais sem instituição de Cristo",
-        "Como meros símbolos sem graça",
-        "Como atos que salvam automaticamente",
-        "Como meios da graça pelos quais o Espírito alimenta a fé de quem participa com fé"
+        "Porque salvam por si mesmos, pela realização do rito, independentemente da fé",
+        "Porque são apenas símbolos sem efeito, que ajudam a congregação a lembrar da obra de Cristo",
+        "Porque substituem a oração pessoal como principal meio de comunhão com Deus",
+        "São canais pelos quais o Espírito alimenta a fé de quem participa, sem serem automáticos"
       ],
       "correta": 3,
-      "comentario": "Os sacramentos não são automáticos nem meros símbolos: são meios da graça pelos quais o Espírito alimenta a fé."
+      "comentario": "A posição nazarena evita os dois extremos."
     }
   ]
 }

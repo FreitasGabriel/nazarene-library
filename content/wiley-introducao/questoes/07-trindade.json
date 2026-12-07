@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. VII",
   "questoes": [
     {
-      "enunciado": "O que o sabelianismo (modalismo) ensina sobre a Trindade?",
+      "enunciado": "Um grupo ensina que Jesus é \"um deus\", o primeiro e mais elevado ser criado por Deus. A qual heresia histórica isso corresponde?",
       "alternativas": [
-        "Que existem três deuses",
-        "Que o Espírito Santo é uma força impessoal criada",
-        "Que Pai, Filho e Espírito seriam apenas modos ou máscaras de uma única pessoa",
-        "Que o Filho seria a mais elevada das criaturas"
-      ],
-      "correta": 2,
-      "comentario": "O sabelianismo nega a distinção real entre as pessoas. O arianismo, por sua vez, nega a divindade plena do Filho ao torná-lo criatura."
-    },
-    {
-      "enunciado": "Qual heresia ensinava que o Filho é a primeira e mais elevada criatura, mas não o Deus eterno?",
-      "alternativas": [
-        "Docetismo",
-        "Pelagianismo",
+        "Ebionismo",
+        "Sabelianismo",
         "Arianismo",
-        "Sabelianismo"
+        "Docetismo"
       ],
       "correta": 2,
-      "comentario": "O arianismo nega a divindade plena de Cristo. O sabelianismo nega a distinção das pessoas, e o docetismo nega a humanidade real de Jesus."
+      "comentario": "O arianismo fazia do Filho a mais elevada criatura, negando sua divindade eterna. O sabelianismo nega a distinção das pessoas; o docetismo, a humanidade real; o ebionismo via Jesus só como homem especial."
     },
     {
-      "enunciado": "Qual destas NÃO está entre as evidências da divindade de Cristo reunidas por Wiley?",
+      "enunciado": "Alguém diz: \"No Antigo Testamento Deus se mostrou como Pai, no Novo como Filho, e hoje como Espírito.\" Qual erro está presente?",
       "alternativas": [
-        "Recebe adoração, devida somente a Deus",
-        "Ter sido escolhido Filho no batismo por mérito próprio",
-        "Realiza obras divinas como perdoar pecados e julgar",
-        "Preexistência"
+        "Nenhum: é a doutrina ortodoxa da Trindade, como formulada em Niceia",
+        "Arianismo, que trata o Filho como a primeira e mais elevada criatura",
+        "Sabelianismo (modalismo), que trata as pessoas como modos de uma só pessoa",
+        "Triteísmo, que afirma três deuses distintos unidos apenas pela vontade e pelo propósito"
+      ],
+      "correta": 2,
+      "comentario": "A ideia de manifestações sucessivas nega a distinção real e simultânea das pessoas. No batismo de Jesus, por exemplo, Pai, Filho e Espírito aparecem juntos."
+    },
+    {
+      "enunciado": "Qual evidência da divindade de Cristo é mais forte num contexto judaico que só adorava a Deus?",
+      "alternativas": [
+        "Jesus foi chamado de mestre pelos seus discípulos",
+        "Jesus recebe adoração, algo devido somente a Deus",
+        "Jesus fez milagres, como fizeram os profetas antigos",
+        "Jesus ensinou com sabedoria e autoridade incomuns"
       ],
       "correta": 1,
-      "comentario": "Wiley cita preexistência, nomes e títulos divinos, atributos divinos, obras divinas e o fato de receber adoração. A ideia de que Jesus foi adotado como Filho é a heresia adocionista."
+      "comentario": "Profetas também fizeram milagres e ensinaram. Receber adoração, num monoteísmo estrito, só cabe a Deus. Wiley lista também preexistência, títulos, atributos e obras divinas."
     },
     {
-      "enunciado": "Como sabemos que o Espírito Santo é uma pessoa e não uma força impessoal, segundo o capítulo?",
+      "enunciado": "Uma pessoa diz que o Espírito Santo é \"a energia de Deus\". Qual evidência do capítulo mostra que ele é pessoa?",
       "alternativas": [
-        "Porque age apenas por meio dos sacramentos",
-        "Porque é chamado de vento",
-        "Porque aparece em forma de pomba",
-        "A Bíblia usa nomes e pronomes pessoais para ele, e ele ensina, guia, intercede e pode ser entristecido"
+        "Ele aparece em forma de vento e de fogo",
+        "Ele age com poder em todo o universo criado",
+        "Ele foi derramado sobre a Igreja no dia de Pentecostes",
+        "Ele ensina, guia, intercede e pode ser entristecido"
       ],
       "correta": 3,
-      "comentario": "O Espírito recebe nomes e pronomes pessoais, realiza atos pessoais e recebe tratamento pessoal ao lado do Pai e do Filho. Também recebe nomes, atributos e obras divinos."
+      "comentario": "Vento, fogo e ação universal combinam até com uma força. Atos pessoais, como ensinar e ser entristecido, mostram que ele é pessoa."
     },
     {
-      "enunciado": "Como a formulação ortodoxa (evangélica) da Trindade é resumida no capítulo?",
+      "enunciado": "Qual formulação evita ao mesmo tempo o triteísmo e o modalismo?",
       "alternativas": [
-        "Um Deus que se divide em três partes iguais",
-        "Três substâncias e uma pessoa",
-        "Três deuses em perfeita harmonia",
-        "Uma só substância ou essência e três pessoas distintas, cada uma plenamente Deus"
+        "Três substâncias divinas unidas por um mesmo propósito e vontade",
+        "Uma só pessoa divina que exerce três funções diferentes ao longo da história",
+        "Um Deus que se divide em três partes iguais, cada uma com um papel",
+        "Uma só substância em três pessoas distintas, cada uma plenamente Deus"
       ],
       "correta": 3,
-      "comentario": "As pessoas não são três deuses nem três partes de Deus: cada uma é plenamente Deus, e as três vivem em comunhão eterna de amor."
+      "comentario": "A fórmula ortodoxa afirma unidade de essência (contra o triteísmo) e distinção real de pessoas (contra o modalismo). As pessoas não são partes de Deus."
     }
   ]
 }

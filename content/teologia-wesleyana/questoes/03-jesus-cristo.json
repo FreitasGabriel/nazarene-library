@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, cap. 3",
   "questoes": [
     {
-      "enunciado": "Para Wesley, por que pregar só Cristo como sacerdote, sem Cristo como rei, seria pregar meio Cristo?",
+      "enunciado": "Uma igreja só prega o perdão e nunca fala de transformação. Por que Wesley diria que ela prega \"meio Cristo\"?",
       "alternativas": [
-        "Porque Cristo não é sacerdote",
-        "Porque a realeza de Cristo só vale após a segunda vinda",
-        "Porque o sacerdote trata da culpa do pecado e o rei trata do poder do pecado; o Evangelho traz perdão e transformação",
-        "Porque o ofício de rei é mais importante que o de sacerdote"
+        "Porque não fala da segunda vinda de Cristo nem da esperança futura",
+        "Porque esquece Cristo como profeta, que revela a vontade de Deus",
+        "Anuncia Cristo como sacerdote, que trata da culpa, e esquece o rei, que vence o pecado",
+        "Porque prega demais sobre a cruz e de menos sobre o exemplo moral de Jesus nos evangelhos"
       ],
       "correta": 2,
-      "comentario": "Como profeta Cristo vence a ignorância, como sacerdote a culpa e como rei o poder do pecado. Pregar só o perdão gera cristãos acomodados."
+      "comentario": "Os três ofícios atendem a necessidades diferentes: ignorância (profeta), culpa (sacerdote) e poder do pecado (rei)."
     },
     {
-      "enunciado": "Que necessidade humana o ofício profético de Cristo atende, segundo o esquema de Wesley?",
+      "enunciado": "Por que Wesley insistia que a justiça imputada vem acompanhada de justiça comunicada?",
+      "alternativas": [
+        "Porque entendia que a justiça comunicada ao crente substitui a necessidade de fé",
+        "Porque rejeitava completamente a ideia de justiça imputada, comum na Reforma",
+        "Porque cria que as obras do crente contribuem para a justificação diante de Deus",
+        "Para evitar o antinomianismo: a justiça de Cristo não dispensa a santidade real"
+      ],
+      "correta": 3,
+      "comentario": "Wesley aceitava a justiça de Cristo como causa meritória da justificação, mas insistia na santidade real."
+    },
+    {
+      "enunciado": "Um estudioso observa que Wesley às vezes minimiza as emoções e limitações de Jesus. Como ler Wesley nesse ponto?",
+      "alternativas": [
+        "Ignorando a observação, já que é secundária para a teologia wesleyana",
+        "Rejeitando toda a cristologia de Wesley, por causa desse desequilíbrio",
+        "Concluindo que Wesley negava a humanidade de Jesus e que por isso precisa ser corrigido",
+        "Afirmando a divindade de Cristo com ele, mas mantendo o equilíbrio sobre a humanidade plena"
+      ],
+      "correta": 3,
+      "comentario": "Wesley afirmava Niceia e Calcedônia. Estudiosos como Deschner notam sua ênfase forte na divindade."
+    },
+    {
+      "enunciado": "Que necessidade humana o ofício de rei de Cristo atende?",
       "alternativas": [
         "O poder do pecado",
         "A morte física",
-        "A culpa do pecado",
-        "A ignorância espiritual"
-      ],
-      "correta": 3,
-      "comentario": "Como profeta Cristo revela a vontade de Deus e ilumina, atendendo à ignorância espiritual."
-    },
-    {
-      "enunciado": "Por que Wesley insistia que a justiça imputada de Cristo vem acompanhada de justiça comunicada?",
-      "alternativas": [
-        "Porque achava que as obras justificam",
-        "Porque a justiça comunicada substitui a justificação",
-        "Porque rejeitava totalmente a justiça imputada",
-        "Porque temia que a justiça imputada servisse de desculpa para uma vida sem santidade (antinomianismo)"
-      ],
-      "correta": 3,
-      "comentario": "Wesley aceitava falar em justiça imputada como causa meritória da justificação, mas insistia que ela é sempre acompanhada de santidade real, para evitar o antinomianismo."
-    },
-    {
-      "enunciado": "Qual observação estudiosos como John Deschner fazem sobre a cristologia de Wesley?",
-      "alternativas": [
-        "Que Wesley enfatizava fortemente a divindade de Cristo e às vezes minimizava aspectos da sua humanidade",
-        "Que Wesley rejeitava Calcedônia",
-        "Que Wesley ignorava a cruz",
-        "Que Wesley negava a divindade de Cristo"
+        "A ignorância espiritual",
+        "A culpa do pecado"
       ],
       "correta": 0,
-      "comentario": "Wesley afirmava Niceia e Calcedônia, mas sua ênfase recaía na divindade. Deschner observa que ele às vezes minimiza emoções e limitações de Jesus, por isso vale lê-lo mantendo o equilíbrio bíblico."
+      "comentario": "Como rei, Cristo reina no coração, liberta e governa."
     },
     {
-      "enunciado": "Qual é o alcance da expiação, segundo Wesley?",
+      "enunciado": "O que a encarnação significa para a missão, segundo o capítulo?",
       "alternativas": [
-        "Limitado aos eleitos",
-        "Universal: Cristo morreu por todos",
-        "Limitado aos batizados",
-        "Limitado a Israel"
+        "Que o corpo não importa para a salvação, que diz respeito só à alma",
+        "Deus salva de dentro, assumindo nossa natureza, e o Evangelho alcança a pessoa inteira",
+        "Que Deus salva à distância, por decreto eterno, sem entrar de fato na história humana",
+        "Que só a alma é alcançada pela graça, enquanto a cultura fica de fora"
       ],
       "correta": 1,
-      "comentario": "Wesley via a expiação como substitutiva e universal no alcance: Cristo morreu por todos, não só pelos eleitos."
+      "comentario": "A encarnação valoriza o corpo, a cultura e a vida concreta."
     }
   ]
 }

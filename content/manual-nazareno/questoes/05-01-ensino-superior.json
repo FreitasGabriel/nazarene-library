@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Parte V, Ensino Superior (¶400–403)",
   "questoes": [
     {
-      "enunciado": "Como o Manual descreve a relação entre a instituição nazarena de ensino superior e a Igreja?",
+      "enunciado": "Alguém diz que uma universidade nazarena é \"só uma empresa de educação\". Como o Manual a descreve?",
       "alternativas": [
-        "Embora não seja uma congregação, é parte integrante da Igreja, uma expressão dela",
-        "É uma entidade totalmente independente da Igreja",
-        "É uma empresa privada sem vínculo espiritual",
-        "É uma congregação local como as outras"
+        "Embora não seja congregação, é parte integrante da Igreja, uma expressão dela",
+        "É uma empresa privada de ensino, sem vínculo espiritual com a igreja",
+        "É uma congregação local como as outras, com membros arrolados e pastor próprio",
+        "É um órgão do governo civil, que segue apenas as regras do Estado"
       ],
       "correta": 0,
-      "comentario": "A faculdade ou universidade não é uma congregação, mas é parte integrante da Igreja e uma expressão dela."
+      "comentario": "O Manual afirma que a instituição de ensino é expressão da Igreja."
     },
     {
-      "enunciado": "O que a igreja oferece às faculdades e universidades nazarenas, segundo o Manual?",
+      "enunciado": "Por que a relação entre igreja e instituição de ensino é chamada de \"mão dupla\"?",
       "alternativas": [
-        "Estudantes, liderança, professores e apoio financeiro e espiritual",
-        "Somente prédios",
-        "Apenas recursos financeiros",
-        "Nada; a relação é de mão única"
+        "A igreja dá estudantes, líderes, professores e apoio; a instituição forma e envia servos de Cristo",
+        "Só a igreja oferece algo, e a instituição apenas administra os recursos",
+        "Só a instituição oferece algo, e a igreja apenas recebe os formados por ela",
+        "Porque cada uma tem um reitor, que responde à outra parte pelo acordo"
       ],
       "correta": 0,
-      "comentario": "A relação é de mão dupla: a igreja oferece estudantes, liderança, professores e apoio; a instituição educa, orienta para a maturidade espiritual e envia ao mundo servos de Cristo."
+      "comentario": "A relação é recíproca: as duas se enriquecem mutuamente."
     },
     {
-      "enunciado": "Que tipo de pessoas a instituição nazarena de ensino deve enviar ao mundo, segundo o Manual?",
+      "enunciado": "Que tipo de pessoa a educação nazarena busca formar, segundo o Manual?",
       "alternativas": [
-        "Profissionais sem vínculo com a fé",
-        "Somente missionários transculturais",
+        "Apenas missionários para os campos transculturais",
+        "Apenas pastores para as igrejas locais do distrito",
         "Servos de Cristo que sabem pensar e amam o próximo",
-        "Apenas pastores ordenados"
+        "Profissionais competentes, sem relação necessária com a fé"
       ],
       "correta": 2,
-      "comentario": "O Manual fala em enviar ao mundo servos de Cristo que sabem pensar e amam o próximo, enriquecendo a igreja."
+      "comentario": "O Manual une formação intelectual e amor ao próximo."
     },
     {
-      "enunciado": "Qual órgão acompanha e certifica as instituições de ensino nazarenas em todas as regiões?",
+      "enunciado": "Como a educação nazarena se relaciona com o valor da vida humana?",
       "alternativas": [
-        "Junta Consultiva Distrital",
-        "Junta da Igreja local",
-        "Junta Internacional de Educação",
-        "Missões Nazarenas Internacionais"
+        "Foca apenas o desenvolvimento intelectual, deixando a fé à igreja local",
+        "Foca apenas a espiritualidade, sem preocupação com a excelência acadêmica ou a saúde",
+        "Um ambiente em que a pessoa seja redimida e enriquecida em espírito, mente e corpo",
+        "Não tem relação com esse tema, que fica a cargo da família do estudante"
       ],
       "correta": 2,
-      "comentario": "A Junta Internacional de Educação acompanha e certifica as instituições. Há também o Consórcio Global de Educação Nazarena."
+      "comentario": "A educação visa a pessoa inteira, \"preparada para toda boa obra\"."
     },
     {
-      "enunciado": "Quantas instituições nazarenas de ensino existem aproximadamente no mundo, segundo a Declaração Histórica?",
+      "enunciado": "O que as instituições nazarenas devem manter em suas declarações de missão?",
       "alternativas": [
-        "Cerca de 1.000",
-        "Cerca de 500",
-        "Cerca de 50",
-        "Cerca de 5"
+        "Neutralidade religiosa para atrair estudantes de todas as crenças",
+        "Foco exclusivo nas ciências e nas áreas profissionais",
+        "Coerência com a identidade cristã, wesleyana e de santidade",
+        "Independência total da igreja em suas decisões acadêmicas"
       ],
       "correta": 2,
-      "comentario": "Há cerca de 50 instituições, entre universidades, seminários, institutos bíblicos e escolas de enfermagem."
+      "comentario": "A relação igreja–instituição pede declarações de missão coerentes com a identidade da denominação."
     }
   ]
 }

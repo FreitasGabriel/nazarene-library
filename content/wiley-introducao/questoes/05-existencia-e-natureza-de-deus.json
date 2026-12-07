@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. V",
   "questoes": [
     {
-      "enunciado": "Qual argumento afirma que a ordem e o propósito do mundo apontam para uma inteligência que planeja?",
+      "enunciado": "Um ateu pergunta: \"Se seus argumentos não provam Deus de forma absoluta, por que você crê?\" Qual resposta se aproxima de Wiley?",
       "alternativas": [
-        "Teleológico",
+        "A ideia de Deus é intuitiva e revelada; os argumentos confirmam a fé, mas não a criam",
+        "A fé depende inteiramente da força dos argumentos, e cai se um deles for refutado",
+        "Os argumentos são inúteis para o cristão e devem ser abandonados pela teologia",
+        "Só a experiência mística direta justifica a fé, e os argumentos racionais não ajudam em nada"
+      ],
+      "correta": 0,
+      "comentario": "Wiley trata a consciência de Deus como intuitiva e lembra que a Bíblia não tenta provar sua existência. Os argumentos confirmam, mas não produzem a fé."
+    },
+    {
+      "enunciado": "Alguém observa que o universo teve um início e conclui que precisa haver uma causa fora dele. Qual argumento está usando?",
+      "alternativas": [
+        "Cosmológico",
         "Moral",
-        "Ontológico",
-        "Cosmológico"
-      ],
-      "correta": 0,
-      "comentario": "O argumento teleológico parte do propósito e da ordem. O cosmológico parte da causa do universo, o ontológico da ideia de um ser perfeito e o moral da consciência e do senso de dever."
-    },
-    {
-      "enunciado": "Qual é o papel dos argumentos racionais sobre a existência de Deus, segundo Wiley?",
-      "alternativas": [
-        "Confirmam a fé, mas não a criam",
-        "São inúteis e devem ser evitados",
-        "Substituem a revelação",
-        "Produzem a fé salvadora"
-      ],
-      "correta": 0,
-      "comentario": "A ideia de Deus é intuitiva e a Bíblia não tenta provar sua existência. Os argumentos racionais confirmam a fé, mas não a geram."
-    },
-    {
-      "enunciado": "Como a Bíblia trata a existência de Deus, segundo o capítulo?",
-      "alternativas": [
-        "Não tenta prová-la: começa afirmando que no princípio, Deus",
-        "Deixa a questão em aberto",
-        "Só a trata no Novo Testamento",
-        "Apresenta provas filosóficas logo no início"
-      ],
-      "correta": 0,
-      "comentario": "As Escrituras pressupõem a existência de Deus. Gênesis começa afirmando que no princípio Deus criou."
-    },
-    {
-      "enunciado": "Quais são as quatro afirmações do conceito cristão de Deus apresentadas no capítulo?",
-      "alternativas": [
-        "Deus é natureza, energia, destino e tempo",
-        "Deus é Pai, Rei, Juiz e Pastor",
-        "Deus é Espírito, e como Espírito é vida, luz e amor",
-        "Deus é poder, lei, juízo e ira"
-      ],
-      "correta": 2,
-      "comentario": "Deus é Espírito e, como Espírito, é vida, luz e amor. Essas ideias ecoam o Artigo I, que fala de um Deus que é amor santo e luz."
-    },
-    {
-      "enunciado": "Qual argumento sustenta que a consciência e o senso de dever apontam para um Legislador moral?",
-      "alternativas": [
         "Teleológico",
+        "Ontológico"
+      ],
+      "correta": 0,
+      "comentario": "O cosmológico parte de que tudo o que começa tem causa. O teleológico parte da ordem e do propósito; o ontológico, da ideia de ser perfeito; o moral, da consciência."
+    },
+    {
+      "enunciado": "Uma pessoa diz: \"O senso de dever que sinto aponta para alguém a quem devo prestar contas.\" Qual argumento está implícito?",
+      "alternativas": [
         "Moral",
+        "Cosmológico",
         "Histórico",
         "Religioso"
       ],
+      "correta": 0,
+      "comentario": "O argumento moral parte da consciência e do senso de dever para um Legislador moral. O histórico usa a crença universal, e o religioso, a experiência de comunhão com Deus."
+    },
+    {
+      "enunciado": "Como o conceito cristão de Deus apresentado por Wiley se relaciona com o Artigo I?",
+      "alternativas": [
+        "O Artigo I fala de Deus como Espírito, e Wiley nega essa definição na obra",
+        "Não há relação entre os dois, pois tratam de aspectos diferentes de Deus",
+        "Deus como Espírito que é vida, luz e amor ecoa o Deus de \"amor santo e luz\"",
+        "Wiley define Deus como poder impessoal que sustenta o mundo, ao contrário do Artigo I"
+      ],
+      "correta": 2,
+      "comentario": "Wiley resume o conceito cristão em quatro afirmações (Espírito, vida, luz e amor), que ecoam a linguagem do Artigo I."
+    },
+    {
+      "enunciado": "Por que Wiley diz que Deus deve ser conhecido não só com a mente, mas com adoração e amor?",
+      "alternativas": [
+        "Porque Deus não pode ser conhecido de forma alguma, nem mesmo pela revelação",
+        "Porque Deus se revela de modo verdadeiro, mas não exaustivo, e conhecê-lo envolve relação",
+        "Porque a razão é contrária à fé e precisa ser deixada de lado no estudo de Deus",
+        "Porque a doutrina de Deus é menos importante que as outras e pode ficar em aberto sem prejuízo"
+      ],
       "correta": 1,
-      "comentario": "O argumento moral parte da consciência humana. O histórico se apoia na crença universal em Deus, e o religioso na experiência de comunhão com Deus."
+      "comentario": "A doutrina de Deus é a pedra angular da teologia. O finito não abarca o infinito, mas o que Deus revela é verdadeiro, e conhecê-lo inclui adorá-lo e amá-lo."
     }
   ]
 }

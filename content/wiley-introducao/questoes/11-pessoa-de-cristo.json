@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XI",
   "questoes": [
     {
-      "enunciado": "Qual heresia ensinava que Jesus só parecia humano?",
+      "enunciado": "Um filme retrata Jesus como alguém que nunca sentiu dor de verdade, pois \"era Deus\". Qual heresia isso lembra?",
       "alternativas": [
-        "Docetismo",
-        "Monotelismo",
-        "Ebionismo",
-        "Nestorianismo"
+        "Docetismo, que dizia que Jesus só parecia humano",
+        "Arianismo, que dizia que o Filho era a primeira criatura",
+        "Nestorianismo, que separava as naturezas",
+        "Ebionismo, que dizia que Jesus era só homem"
       ],
       "correta": 0,
-      "comentario": "O docetismo negava a humanidade real de Jesus. O ebionismo dizia que ele era só um homem especial; o nestorianismo quase separava as naturezas em duas pessoas; o monotelismo afirmava uma só vontade."
+      "comentario": "O docetismo negava a humanidade real. Wiley insiste que Jesus sentiu fome, cansaço e tristeza, e que seus sofrimentos foram reais."
     },
     {
-      "enunciado": "O que o Concílio de Calcedônia afirmou sobre Cristo?",
+      "enunciado": "Alguém diz: \"Em Jesus, o divino e o humano se misturaram e viraram algo novo.\" Qual erro aparece aqui?",
       "alternativas": [
-        "Duas pessoas unidas por vontade comum",
-        "Uma só pessoa em duas naturezas, sem confusão, sem mudança, sem divisão e sem separação",
-        "Que Jesus foi adotado como Filho no batismo",
-        "Uma natureza resultante da mistura do divino e do humano"
+        "Nestorianismo, que separa as naturezas quase como duas pessoas",
+        "Eutiquianismo ou monofisismo, que funde as naturezas numa só",
+        "Docetismo, que nega a humanidade real",
+        "Adocionismo, que diz que Jesus foi adotado como Filho"
       ],
       "correta": 1,
-      "comentario": "Calcedônia é a declaração autorizada: verdadeiro Deus e verdadeiro homem, uma pessoa em duas naturezas. O Artigo II nazareno afirma o mesmo."
+      "comentario": "Calcedônia afirma duas naturezas sem confusão e sem mudança. Misturá-las numa terceira natureza é o eutiquianismo."
     },
     {
-      "enunciado": "Qual erro ensinava que as naturezas de Cristo se misturavam numa só?",
+      "enunciado": "Por que Calcedônia diz que as naturezas estão unidas \"sem divisão e sem separação\"?",
       "alternativas": [
-        "Arianismo",
-        "Socinianismo",
-        "Nestorianismo",
-        "Eutiquianismo ou monofisismo"
+        "Para negar a divindade de Cristo e afirmar só sua humanidade",
+        "Para rejeitar a ideia de que Cristo tinha um corpo humano real",
+        "Para afirmar que as duas naturezas se misturaram numa terceira natureza",
+        "Para rejeitar a ideia de duas pessoas em Cristo, como no nestorianismo"
       ],
       "correta": 3,
-      "comentario": "O eutiquianismo (monofisismo) fundia as naturezas. O nestorianismo fazia o erro oposto, separando-as quase como duas pessoas."
+      "comentario": "\"Sem confusão e sem mudança\" responde ao eutiquianismo; \"sem divisão e sem separação\" responde ao nestorianismo."
     },
     {
-      "enunciado": "Por que a humanidade real de Cristo é importante para a nossa salvação, segundo o capítulo?",
+      "enunciado": "Qual heresia ensinava que Cristo tinha apenas uma vontade?",
       "alternativas": [
-        "Porque, tentado em tudo mas sem pecado, ele é um Sumo Sacerdote que se compadece de nós",
-        "Porque prova que ele pecou como nós",
-        "Porque torna a cruz apenas simbólica",
-        "Porque mostra que ele não era Deus"
+        "Monotelismo",
+        "Ebionismo",
+        "Apolinarianismo",
+        "Socinianismo"
       ],
       "correta": 0,
-      "comentario": "Jesus teve corpo e alma humanos, sentiu fome, cansaço e tristeza, e foi tentado sem pecar. Seus sofrimentos reais o tornam um Sumo Sacerdote que se compadece de nós."
+      "comentario": "O monotelismo negava a vontade humana de Cristo. O apolinarianismo negava sua mente humana; o socinianismo e o ebionismo negavam sua divindade."
     },
     {
-      "enunciado": "Qual heresia afirmava que Jesus não tinha uma mente humana completa?",
+      "enunciado": "Um crente pergunta: \"Se Jesus era Deus, como pode me entender quando sou tentado?\" O que o cap. XI responde?",
       "alternativas": [
-        "Adocionismo",
-        "Apolinarianismo",
-        "Docetismo",
-        "Ebionismo"
+        "Ele nunca foi tentado de verdade, por ser Deus, mas conhece a tentação",
+        "Ele foi tentado em tudo, sem pecado, e por isso se compadece de nós",
+        "Ele foi tentado só na aparência, pois sua divindade o protegia",
+        "Ele entende apenas pela onisciência divina, sem experiência humana própria"
       ],
       "correta": 1,
-      "comentario": "O apolinarianismo negava a mente humana completa de Jesus. A fé ortodoxa afirma que ele é plenamente humano, com corpo e alma humanos."
+      "comentario": "A humanidade real de Cristo inclui tentação real. Isso fundamenta sua compaixão como Sumo Sacerdote."
     }
   ]
 }

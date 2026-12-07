@@ -2,59 +2,59 @@
   "fonte": "Collins, A Teologia de John Wesley, Introdução",
   "questoes": [
     {
-      "enunciado": "O que aconteceu com Wesley em 24 de maio de 1738, na Rua Aldersgate?",
+      "enunciado": "Um irmão diz: \"Ou a salvação é toda de Deus, ou depende de mim; não dá para ser as duas coisas.\" Como a leitura de Collins sobre Wesley responde?",
       "alternativas": [
-        "Escapou do incêndio da reitoria de Epworth",
-        "Sentiu o coração estranhamente aquecido e recebeu a certeza do perdão",
-        "Foi ordenado presbítero da Igreja da Inglaterra",
-        "Começou a pregar ao ar livre"
+        "Concorda: Wesley escolheu a soberania divina, sem nenhuma participação humana na salvação",
+        "Wesley é teólogo do \"e\": há graça livre, em que só Deus age, e graça cooperante, em que a pessoa responde",
+        "Diz que Wesley evitava o tema da graça e preferia tratar só da vida prática dos crentes",
+        "Concorda: Wesley escolheu a responsabilidade humana e deixou a soberania em segundo plano"
       ],
       "correta": 1,
-      "comentario": "Em Aldersgate Wesley sentiu o coração estranhamente aquecido e recebeu a certeza do perdão. O incêndio de Epworth foi em 1709, e a pregação ao ar livre começou em 1739."
+      "comentario": "Collins lê Wesley pelo amor santo de Deus e pela forma da graça. Perdão e novo nascimento são graça livre; usar os meios de graça e praticar o bem é graça cooperante."
     },
     {
-      "enunciado": "Quais são os dois eixos que Collins propõe para ler a teologia de Wesley?",
+      "enunciado": "Qual exemplo é de graça cooperante, e não de graça livre?",
       "alternativas": [
-        "O amor santo de Deus e a forma da graça",
-        "O batismo e a Ceia",
-        "A Escritura e a tradição",
-        "A predestinação e a perseverança"
+        "O crente usar os meios de graça e praticar o bem, capacitado por Deus",
+        "O perdão dos pecados, concedido gratuitamente por Deus na justificação",
+        "O novo nascimento, em que Deus comunica vida ao pecador",
+        "A purificação do coração no momento da inteira santificação"
       ],
       "correta": 0,
-      "comentario": "Collins lê Wesley a partir do amor santo de Deus (santidade e amor juntos) e da forma da graça (graça livre e graça cooperante)."
+      "comentario": "Perdão, novo nascimento e purificação são dons recebidos pela fé (graça livre). A cooperação aparece no uso dos meios e na prática do bem."
     },
     {
-      "enunciado": "Qual a diferença entre graça livre e graça cooperante, segundo Collins?",
+      "enunciado": "Por que Collins diz que Wesley nunca separa o perdão da transformação?",
       "alternativas": [
-        "São dois nomes para a mesma coisa",
-        "Na graça livre só Deus age (perdão, novo nascimento); na cooperante Deus capacita e a pessoa responde (meios de graça, prática do bem)",
-        "A graça livre é para todos e a cooperante só para os eleitos",
-        "A graça cooperante dispensa a ação de Deus"
+        "Porque Wesley ensinava a salvação pelas obras feitas depois da conversão",
+        "Porque em Deus santidade e amor não competem: o amor perdoa e a santidade transforma",
+        "Porque Wesley não cria de fato na justificação pela fé, mas só na santificação pelas obras",
+        "Porque Wesley achava o perdão menos importante que a vida transformada"
       ],
       "correta": 1,
-      "comentario": "Perdão, novo nascimento e purificação do coração são dons recebidos pela fé (graça livre). A graça preveniente restaura a capacidade de responder, e o crente coopera usando os meios de graça (graça cooperante)."
+      "comentario": "O primeiro eixo de Collins é o amor santo de Deus. Por isso a salvação inclui perdão e transformação."
     },
     {
-      "enunciado": "Por que Wesley é chamado de teólogo do e, e não do ou?",
+      "enunciado": "Alguém diz que o \"quadrilátero wesleyano\" coloca Bíblia, tradição, razão e experiência no mesmo nível. Como corrigir?",
       "alternativas": [
-        "Porque mantém juntos fé e obras, graça livre e resposta humana, crise instantânea e processo gradual",
-        "Porque aceitava todas as doutrinas igualmente",
-        "Porque escrevia textos longos",
-        "Porque evitava tomar posições"
+        "Wesley punha a Escritura em primeiro lugar, lida com tradição, razão e experiência; o termo é de Outler",
+        "Wesley rejeitava a tradição e a razão e usava só a Escritura e a experiência",
+        "Está correto: as quatro fontes têm o mesmo peso, e o próprio Wesley criou o termo",
+        "A experiência era a principal fonte de Wesley, e a Escritura servia apenas para confirmá-la depois"
       ],
       "correta": 0,
-      "comentario": "O equilíbrio é a chave de leitura de Wesley: em vez de escolher entre polos, ele os mantém unidos."
+      "comentario": "Wesley se dizia homem de um só livro. O nome \"quadrilátero\" é posterior e descreve seu método, sem nivelar as fontes."
     },
     {
-      "enunciado": "Sobre o chamado quadrilátero wesleyano, qual afirmação está correta?",
+      "enunciado": "O que a experiência de Aldersgate (1738) acrescentou à vida de Wesley, que já era clérigo e líder do Clube Santo?",
       "alternativas": [
-        "Foi criado pelo próprio Wesley em 1738",
-        "Exclui a Escritura como fonte",
-        "O termo foi criado depois, por Albert Outler, mas descreve bem o método de Wesley: Escritura em primeiro lugar, com tradição, razão e experiência",
-        "Coloca as quatro fontes no mesmo nível de autoridade"
+        "A ordenação como ministro da Igreja da Inglaterra",
+        "O início da pregação ao ar livre para os mineiros",
+        "A certeza do perdão, com o coração \"estranhamente aquecido\"",
+        "A decisão de fundar uma nova denominação metodista na América"
       ],
       "correta": 2,
-      "comentario": "Wesley se dizia homem de um só livro: a Escritura vem primeiro, lida com a tradição, a razão e a experiência. O nome quadrilátero é posterior, de Albert Outler."
+      "comentario": "Wesley já era clérigo e disciplinado, mas em Aldersgate recebeu a certeza do perdão. A pregação ao ar livre começou em 1739, e ele nunca quis fundar outra igreja."
     }
   ]
 }

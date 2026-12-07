@@ -2,60 +2,60 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XIV",
   "questoes": [
     {
-      "enunciado": "Qual a diferença entre o fruto e os dons do Espírito, segundo o capítulo?",
+      "enunciado": "Numa igreja, valoriza-se quem tem dons espetaculares, mesmo que viva sem amor. Segundo Wiley, o que está invertido?",
       "alternativas": [
-        "Os dons são o sinal principal da presença do Espírito",
-        "O fruto é o caráter de Cristo formado no crente e sinal principal da presença do Espírito; os dons são capacidades para edificar a Igreja e servir",
-        "São a mesma coisa",
-        "O fruto é para líderes e os dons para todos"
+        "Nada: os dons espirituais são a principal evidência da presença do Espírito",
+        "O fruto do Espírito é o sinal principal da sua presença; os dons servem para edificar",
+        "O fruto é reservado aos líderes, e os dons são distribuídos a toda a Igreja",
+        "Dons e fruto são a mesma coisa, apenas descritos com nomes diferentes nas cartas de Paulo"
       ],
       "correta": 1,
-      "comentario": "O fruto (amor, alegria, paz...) é o caráter de Cristo e o sinal principal da presença do Espírito. Os dons servem à edificação da Igreja."
+      "comentario": "O fruto é o caráter de Cristo formado no crente e sinal principal da presença do Espírito. Os dons capacitam para servir."
     },
     {
-      "enunciado": "O que marca o início da dispensação do Espírito?",
+      "enunciado": "Qual a principal diferença entre a ação do Espírito no Antigo Testamento e depois do Pentecostes?",
       "alternativas": [
-        "O Pentecostes, quando o Espírito é derramado sobre toda a Igreja",
-        "O batismo de Jesus",
-        "A Reforma Protestante",
-        "A criação do mundo"
+        "No AT ele capacitava pessoas específicas; no Pentecostes é derramado sobre a Igreja",
+        "No AT ele agia em todo o povo; hoje, age apenas nos líderes da Igreja",
+        "No AT o Espírito ainda não existia, e só passou a existir no Pentecostes",
+        "Depois do Pentecostes ele deixou de agir no mundo e passou a agir só dentro da Igreja"
       ],
       "correta": 0,
-      "comentario": "No Antigo Testamento o Espírito capacitava pessoas específicas. No Pentecostes ele é derramado sobre toda a Igreja, e começa a era do Espírito."
+      "comentario": "A revelação do Espírito é progressiva. No AT ele capacitava juízes, profetas e artesãos; no Pentecostes começa a era do Espírito sobre toda a Igreja."
     },
     {
-      "enunciado": "Qual obra o Espírito realiza no mundo, segundo o capítulo?",
+      "enunciado": "Uma sociedade sem igrejas ainda tem freios contra o mal e consciência de culpa. Que obra do Espírito no mundo isso pode indicar?",
       "alternativas": [
-        "Concede salvação automática a todos",
-        "Age apenas dentro dos templos",
-        "Convence do pecado, da justiça e do juízo, e restringe o mal",
-        "Substitui o governo civil"
+        "Ele realiza a inteira santificação da sociedade como um todo",
+        "Nenhuma: o Espírito só age dentro da Igreja, entre os que já creem",
+        "Ele convence do pecado, da justiça e do juízo, e restringe o mal",
+        "Ele produz a regeneração automática de todas as pessoas"
       ],
       "correta": 2,
-      "comentario": "No mundo o Espírito convence do pecado, da justiça e do juízo, e restringe o mal. Na Igreja forma o corpo de Cristo, vivifica o culto, guia e santifica."
+      "comentario": "Wiley distingue a obra do Espírito na Igreja (forma o corpo, vivifica o culto, santifica) e no mundo (convence e restringe o mal)."
     },
     {
-      "enunciado": "Como o Espírito agiu no regime preparatório do Antigo Testamento?",
+      "enunciado": "Por que o capítulo menciona o ¶926 do Manual?",
       "alternativas": [
-        "Não agiu de nenhuma forma",
-        "Agiu somente no templo de Jerusalém",
-        "Foi derramado sobre todo o povo de Israel",
-        "Agiu na criação, capacitou juízes, profetas e artesãos, e foi prometido para os últimos dias"
+        "Para afirmar que falar em línguas é obrigatório como sinal inicial do batismo com o Espírito",
+        "Para proibir o uso dos dons espirituais nos cultos das igrejas locais nazarenas",
+        "Para afirmar que o Espírito agiu de forma especial só no Pentecostes, e não depois",
+        "Para afirmar que a evidência do batismo com o Espírito é a pureza de coração, não as línguas"
       ],
       "correta": 3,
-      "comentario": "A revelação do Espírito é progressiva. No Antigo Testamento ele age na criação, capacita pessoas para tarefas específicas e é prometido para os últimos dias."
+      "comentario": "O ¶926 esclarece a posição nazarena e a distingue da pentecostal clássica.",
+      "fonte": "Wiley & Culbertson, cap. XIV; Manual 2023, ¶926"
     },
     {
-      "enunciado": "Segundo o Manual (¶926), citado no capítulo, qual é a evidência do batismo com o Espírito Santo?",
+      "enunciado": "Qual descrição da obra do Espírito na salvação está de acordo com o capítulo?",
       "alternativas": [
-        "Realizar milagres",
-        "A pureza de coração e o fruto do Espírito",
-        "Profetizar",
-        "Falar em línguas"
+        "Ele só consola os que já foram inteiramente santificados",
+        "Ele convence do pecado, regenera, testifica e santifica",
+        "Ele substitui a obra de Cristo depois da ascensão",
+        "Ele age apenas por meio dos sacramentos da Igreja"
       ],
       "correta": 1,
-      "comentario": "O Manual esclarece que a evidência do enchimento do Espírito é a pureza de coração e o fruto do Espírito, e não falar em línguas.",
-      "fonte": "Wiley & Culbertson, cap. XIV; Manual 2023, ¶926"
+      "comentario": "Wiley lista a obra salvadora do Espírito: convencer, regenerar, testificar e santificar, aplicando a obra de Cristo."
     }
   ]
 }

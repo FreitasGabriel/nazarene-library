@@ -2,59 +2,59 @@
   "fonte": "Manual 2023, Relação pastor e igreja (¶117–136)",
   "questoes": [
     {
-      "enunciado": "Quando ocorre a primeira revisão regular da relação igreja–pastor (¶133)?",
+      "enunciado": "Na revisão regular, a Junta e o superintendente chegam a consenso de que a relação deve continuar. O que acontece?",
       "alternativas": [
-        "Somente depois de dez anos",
-        "Nos 60 dias antes de completar dois anos; depois, a cada quatro anos",
-        "Todo ano",
-        "Somente se a igreja pedir"
+        "A igreja precisa votar de qualquer forma, por segurança jurídica",
+        "A relação continua, sem necessidade de voto da congregação",
+        "O pastor precisa ser chamado de novo pela igreja",
+        "O superintendente nomeia o pastor por mais um ano"
       ],
       "correta": 1,
-      "comentario": "A primeira revisão é aos dois anos; as seguintes, a cada quatro anos. A Junta busca consenso com o superintendente, sem voto formal."
+      "comentario": "A revisão busca consenso. Só se a Junta levar a questão à igreja (por dois terços) há votação, que exige dois terços para continuar."
     },
     {
-      "enunciado": "Numa revisão regular, o que acontece se a Junta não levar a questão à igreja?",
+      "enunciado": "Uma igreja com três anos de organizada e 25 membros votantes precisa de pastor. Como pode ser provido?",
       "alternativas": [
-        "A relação pastoral continua",
-        "O superintendente nomeia outro pastor",
-        "O pastor é automaticamente removido",
-        "A igreja vota de qualquer forma"
+        "O superintendente pode nomear o pastor, por um ou dois anos (¶119)",
+        "Só por chamada aprovada com dois terços dos votos da igreja",
+        "Pela Assembleia Geral, que designa os pastores das igrejas novas",
+        "Pela igreja organizada mais próxima, que cuida da nova"
       ],
       "correta": 0,
-      "comentario": "Se a Junta não levar a questão à igreja, a relação continua. Se levar (por dois terços), a igreja precisa de dois terços para que a relação continue."
+      "comentario": "A nomeação é possível em igrejas com menos de cinco anos, menos de 35 votantes ou que recebem ajuda distrital."
     },
     {
-      "enunciado": "Em quais igrejas o superintendente distrital pode nomear o pastor em vez de haver chamada (¶119)?",
+      "enunciado": "Entre revisões regulares, a maioria da Junta quer rever a relação pastoral. O que o Manual prevê?",
       "alternativas": [
-        "Qualquer igreja, a critério do superintendente",
-        "Nenhuma: a chamada é sempre obrigatória",
-        "Igrejas com menos de 5 anos de organizadas, com menos de 35 membros votantes ou que recebem ajuda financeira do distrito",
-        "Apenas igrejas com mais de 500 membros"
+        "Demitir o pastor por maioria simples dos membros da Junta da Igreja, em reunião extraordinária",
+        "Esperar obrigatoriamente a próxima revisão regular, sem outra saída",
+        "Uma revisão extraordinária, presidida pelo superintendente ou presbítero designado",
+        "Pedir à congregação um abaixo-assinado pedindo a saída do pastor"
       ],
       "correta": 2,
-      "comentario": "A nomeação, por um ou dois anos, é possível em igrejas novas, pequenas ou que dependem de ajuda distrital."
+      "comentario": "O ¶135 permite a revisão extraordinária; levar à igreja exige dois terços da Junta, e continuar exige dois terços da igreja."
     },
     {
-      "enunciado": "Em quanto tempo o ministro chamado deve aceitar a chamada (¶117.1)?",
+      "enunciado": "Um pastor decide sair. Qual procedimento o ¶122 pede?",
       "alternativas": [
-        "No mesmo dia",
-        "Em até 15 dias",
-        "Em até 90 dias",
-        "Em até um ano"
+        "Anunciar a saída no culto de domingo e deixar a igreja na mesma semana",
+        "Falar com o superintendente, renunciar por escrito à Junta com 30 dias e deixar o rol em dia",
+        "Avisar apenas a família e a liderança mais próxima antes de se mudar",
+        "Pedir à Junta que o demita, para que a saída fique formalmente registrada"
       ],
       "correta": 1,
-      "comentario": "O ministro aceita a chamada em até 15 dias. A igreja informa a remuneração proposta e assume as despesas de mudança."
+      "comentario": "O procedimento garante transição ordenada."
     },
     {
-      "enunciado": "Com quanta antecedência o pastor deve entregar a renúncia por escrito à Junta (¶122)?",
+      "enunciado": "Por que pastor e Junta registram por escrito alvos e expectativas?",
       "alternativas": [
-        "Pelo menos seis meses",
-        "Pelo menos 30 dias",
-        "Pelo menos uma semana",
-        "Não precisa de antecedência"
+        "Para criar um contrato trabalhista formal entre o pastor e a igreja local",
+        "Para dar clareza à relação e servir de base ao planejamento e às revisões",
+        "Para limitar a autoridade do pastor sobre as decisões da Junta",
+        "Por exigência da lei civil sobre ministros religiosos"
       ],
       "correta": 1,
-      "comentario": "O pastor conversa com o superintendente, entrega a renúncia com pelo menos 30 dias de antecedência, com cópia ao superintendente, e deixa a lista de membros atualizada."
+      "comentario": "O ¶117.2 pede o acordo, e o ¶132, uma sessão anual de planejamento."
     }
   ]
 }

@@ -2,59 +2,59 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. II",
   "questoes": [
     {
-      "enunciado": "Segundo Wiley e o Artigo IV, qual é a fonte primária e a norma final da teologia cristã?",
+      "enunciado": "Um irmão diz ter tido uma experiência espiritual que contradiz um ensino claro da Bíblia. Segundo Wiley, como avaliar isso?",
       "alternativas": [
-        "A experiência cristã",
-        "Os credos",
-        "A Bíblia",
-        "A tradição da Igreja"
+        "A experiência pessoal prevalece, porque é mais recente e mais próxima da vida do crente",
+        "Experiência e Bíblia têm a mesma autoridade, então as duas valem e devem ser conciliadas",
+        "A experiência é fonte secundária e deve ser submetida à Escritura, que é a norma final",
+        "A Igreja local deve decidir em assembleia qual das duas está certa em cada caso"
       ],
       "correta": 2,
-      "comentario": "A Bíblia é a fonte primária e a norma final: tudo o que a teologia afirma precisa ser provado por ela ou estar de acordo com ela. Credos, experiência e tradição são fontes secundárias."
+      "comentario": "A tradição wesleyana valoriza muito a experiência, mas sempre submetida à Bíblia, fonte primária e norma final da teologia."
     },
     {
-      "enunciado": "Qual é a posição protestante sobre Escritura e Tradição apresentada no capítulo?",
+      "enunciado": "Qual afirmação distingue corretamente a visão católica romana da protestante sobre a autoridade?",
       "alternativas": [
-        "A tradição deve ser totalmente desprezada",
-        "Escritura e Tradição têm a mesma autoridade, e a Igreja é a intérprete autorizada",
-        "A Igreja tem autoridade acima da Escritura",
-        "A Escritura está acima da tradição e da Igreja; a tradição tem valor, mas é julgada pela Escritura"
+        "A católica rejeita a tradição em favor da Bíblia; a protestante coloca a tradição acima da Bíblia",
+        "As duas concordam que a Igreja é a intérprete final da Bíblia, e só divergem sobre os credos",
+        "A protestante despreza totalmente os credos e a tradição, enquanto a católica os põe acima da Bíblia",
+        "A católica põe Escritura e Tradição lado a lado, interpretadas pela Igreja; a protestante põe a Escritura acima"
       ],
       "correta": 3,
-      "comentario": "Na visão protestante a Escritura julga a tradição. A visão católica romana, ao contrário, coloca Escritura e Tradição lado a lado, com a Igreja como intérprete autorizada."
+      "comentario": "Para os protestantes a tradição tem valor, mas é julgada pela Escritura. A Igreja não está acima da Bíblia."
     },
     {
-      "enunciado": "Como a tradição wesleyana trata a experiência cristã como fonte da teologia?",
+      "enunciado": "Por que os credos (Apostólico, Niceno, Atanasiano) continuam úteis, segundo Wiley?",
       "alternativas": [
-        "Valoriza muito a experiência, mas sempre submetida à Escritura",
-        "Rejeita a experiência como fonte",
-        "Coloca a experiência acima da Escritura",
-        "Considera a experiência a única fonte confiável"
+        "Resumem a fé comum da Igreja e servem de guia e proteção contra erros",
+        "Porque têm autoridade igual à da Bíblia em matéria de doutrina",
+        "Porque substituem o estudo das Escrituras para quem não tem formação teológica",
+        "Porque foram escritos pelos próprios apóstolos no primeiro século"
       ],
       "correta": 0,
-      "comentario": "A experiência confirma e ilumina a verdade bíblica. A tradição wesleyana lhe dá grande valor, mas como fonte secundária, submetida à Bíblia."
+      "comentario": "Os credos são fontes secundárias: guiam e protegem, mas não governam a teologia nem substituem a Escritura."
     },
     {
-      "enunciado": "Quais credos o capítulo cita como resumos da fé comum da Igreja?",
+      "enunciado": "Em qual período histórico a teologia foi organizada com o auxílio da filosofia, na escolástica?",
       "alternativas": [
-        "Apostólico, Niceno e Atanasiano",
-        "Westminster, Heidelberg e Augsburgo",
-        "Credo de Wesley e Credo de Bresee",
-        "Tridentino e Vaticano II"
-      ],
-      "correta": 0,
-      "comentario": "O Credo Apostólico, o Niceno e o Atanasiano resumem a fé comum da Igreja e servem de guia e proteção contra erros."
-    },
-    {
-      "enunciado": "Em qual período do desenvolvimento histórico da teologia surge o avivamento wesleyano, que dá origem à tradição de santidade?",
-      "alternativas": [
-        "Confessional",
         "Medieval",
         "Primitivo",
+        "Reforma",
         "Moderno"
       ],
+      "correta": 0,
+      "comentario": "No período medieval a escolástica organizou a teologia com a filosofia. O primitivo formulou Trindade e cristologia; a Reforma voltou às Escrituras e à justificação pela fé; o moderno trouxe novas questões e o avivamento wesleyano."
+    },
+    {
+      "enunciado": "Por que a natureza é considerada fonte secundária, e não primária, da teologia?",
+      "alternativas": [
+        "Porque não revela nada sobre Deus, sendo apenas matéria em movimento",
+        "Porque o que ela mostra é contrário ao que a Bíblia ensina sobre o caráter de Deus",
+        "Porque só os cientistas têm preparo para interpretá-la corretamente",
+        "Porque revela o poder e a sabedoria de Deus, mas não mostra o caminho da redenção"
+      ],
       "correta": 3,
-      "comentario": "O livro percorre cinco períodos: primitivo, medieval, Reforma, confessional e moderno. No período moderno surgem novas questões e o avivamento wesleyano."
+      "comentario": "A criação revela algo de Deus, mas de forma limitada. A Bíblia é a fonte primária porque revela a redenção."
     }
   ]
 }

@@ -2,60 +2,60 @@
   "fonte": "Wiley & Culbertson, Introdução à Teologia Cristã, cap. XIX",
   "questoes": [
     {
-      "enunciado": "O que Wiley quer dizer com lei da liberdade na ética cristã?",
+      "enunciado": "Um crente obedece às regras da igreja só por medo de punição. Qual princípio ético de Wiley mostra que algo está faltando?",
       "alternativas": [
-        "Cada pessoa define sua própria lei",
-        "A lei só vale para quem não é cristão",
-        "O cristão obedece não por medo, mas porque foi libertado para amar",
-        "O cristão está livre de qualquer lei moral"
+        "A lei da tradição, que vale por si mesma por ter sido recebida dos antigos pais da Igreja",
+        "A lei da consciência, que guia o cristão por dentro e dispensa a Bíblia",
+        "A lei da liberdade: o cristão obedece porque foi libertado para amar, não por medo",
+        "A lei do Estado, que exige obediência de todos e pune quem a descumpre"
       ],
       "correta": 2,
-      "comentario": "A lei da liberdade não abole a obediência: ela muda sua motivação. O cristão obedece movido pelo amor, e não pelo medo."
+      "comentario": "A lei da liberdade muda a motivação da obediência. O amor perfeito é a raiz de uma vida reta."
     },
     {
-      "enunciado": "Quais são os três grupos de deveres apresentados no capítulo?",
+      "enunciado": "Uma pessoa diz: \"Minha consciência está tranquila, então estou certo.\" Como Wiley trata a consciência?",
       "alternativas": [
-        "Para com a igreja, o pastor e o distrito",
-        "Para com Deus, para consigo mesmo e para com o próximo",
-        "Para com os anjos, os homens e a natureza",
-        "Para com o Estado, a escola e o trabalho"
+        "Ela é infalível e deve ser seguida em qualquer situação da vida",
+        "Ela deve ser educada pela Palavra para regular a conduta",
+        "Ela não tem nenhum papel na ética cristã segundo Wiley",
+        "Ela substitui a Bíblia como guia para o cristão maduro"
       ],
       "correta": 1,
-      "comentario": "Wiley organiza a ética em deveres para com Deus (fé, reverência, oração, adoração), para consigo mesmo (corpo, mente, vida espiritual) e para com o próximo (amor fraterno, direitos, família, Estado)."
+      "comentario": "A consciência regula a conduta, mas pode estar mal formada. Por isso precisa ser educada pela Palavra."
     },
     {
-      "enunciado": "Qual destes é apresentado como dever para consigo mesmo?",
+      "enunciado": "Um cristão dedicado à oração descuida totalmente da saúde e nunca estuda. Que deveres Wiley diria que ele negligencia?",
       "alternativas": [
-        "Cumprir os deveres entre esposos",
-        "Cultivar a mente, pois estudar e pensar bem é parte da mordomia",
-        "Respeitar a autoridade civil",
-        "Evitar a calúnia contra o próximo"
+        "Deveres para com Deus: adoração, oração e guarda do dia do Senhor",
+        "Deveres para consigo mesmo: santidade do corpo e cultivo da mente",
+        "Deveres para com o Estado: obediência às leis e serviço civil",
+        "Deveres para com a família: cuidado do lar e educação dos filhos"
       ],
       "correta": 1,
-      "comentario": "Os deveres para consigo mesmo incluem a santidade do corpo, o cultivo da mente e o desenvolvimento da vida espiritual. Os demais itens são deveres para com o próximo."
+      "comentario": "Wiley inclui nos deveres para consigo o corpo (templo do Espírito), a mente (mordomia) e a vida espiritual."
     },
     {
-      "enunciado": "Qual papel a consciência tem na ética cristã, segundo Wiley?",
+      "enunciado": "Qual afirmação descreve a postura do cristão diante do Estado, segundo o capítulo?",
       "alternativas": [
-        "Não tem papel algum",
-        "Deve ser educada pela Palavra para regular a conduta",
-        "É infalível e dispensa a Bíblia",
-        "Substitui a lei do amor"
+        "Afastar-se de toda participação civil para preservar a pureza da fé",
+        "Ser cidadão responsável, respeitar a autoridade e buscar o bem comum",
+        "Obedecer ao Estado em tudo, mesmo quando ele contraria a vontade de Deus",
+        "Usar o poder do Estado para impor a fé cristã a toda a sociedade"
       ],
       "correta": 1,
-      "comentario": "A consciência regula a conduta, mas precisa ser educada pela Palavra. Ela não é autoridade independente da Escritura."
+      "comentario": "Entre os deveres para com o próximo está o dever para com o Estado, como cidadão responsável que busca o bem comum."
     },
     {
-      "enunciado": "Como o Manual traduz em compromissos práticos a ética deste capítulo?",
+      "enunciado": "Como o Manual transforma os princípios do cap. XIX em compromissos práticos?",
       "alternativas": [
-        "Pelo regimento da Assembleia Geral",
-        "Pelos Artigos de Fé I a IV",
-        "Pelos rituais de ordenação",
+        "Pelos rituais de ordenação e de recepção de membros",
+        "Pelo regimento interno aprovado pela Assembleia Geral",
+        "Pelos Artigos de Fé I a IV, que tratam de Deus e das Escrituras",
         "Pelo Pacto de Caráter Cristão e pelo Pacto de Conduta Cristã"
       ],
       "correta": 3,
-      "comentario": "O Pacto de Caráter Cristão (fazer o bem, evitar o mal, permanecer em comunhão) e o Pacto de Conduta Cristã (vida cristã, santidade, sexualidade, mordomia) aplicam essa ética.",
-      "fonte": "Wiley & Culbertson, cap. XIX; Manual 2023, Pactos"
+      "comentario": "Os Pactos aplicam a ética de Wiley: fazer o bem, evitar o mal, permanecer em comunhão, e orientações sobre vida cristã, santidade da vida, sexualidade e mordomia.",
+      "fonte": "Wiley & Culbertson, cap. XIX; Manual 2023, ¶21 e ¶28–35"
     }
   ]
 }
