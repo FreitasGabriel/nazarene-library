@@ -28,7 +28,9 @@ npm run dev
 
 Abra http://localhost:3000 e entre com o e-mail e a senha de admin do `.env`.
 
-O seed cria seu usuário administrador, as disciplinas e temas iniciais (Artigos de Fé, Teologia Wesleyana, Teologia Sistemática, Bíblia, Governo e vida da Igreja), as fontes, dois materiais de exemplo e algumas questões publicadas. Rodar o seed de novo não duplica conteúdo.
+O seed cria seu usuário administrador, as disciplinas e temas iniciais (Artigos de Fé, Teologia Wesleyana, Teologia Sistemática, Bíblia, Governo e vida da Igreja), as fontes, dois materiais de exemplo e algumas questões publicadas. Ele também importa os materiais de leitura da pasta `content/` (Wiley & Culbertson, Manual 2023 e um estudo por Artigo de Fé). Rodar o seed de novo não duplica conteúdo.
+
+Se o banco já existe, importe só os materiais com `npm run content:import` (veja `content/README.md`).
 
 ## Como usar
 

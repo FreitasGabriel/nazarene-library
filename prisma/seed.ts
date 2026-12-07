@@ -1,5 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import { importContent } from "./content";
 
 const db = new PrismaClient();
 
@@ -183,10 +184,17 @@ async function main() {
   console.log(`Usuário admin: ${email}`);
 
   if ((await db.discipline.count()) > 0) {
-    console.log("Conteúdo já existe; seed de conteúdo pulado.");
-    return;
+    console.log("Conteúdo de exemplo já existe; pulado.");
+  } else {
+    await seedExamples();
   }
 
+  // Materiais em content/ (Wiley & Culbertson, Manual, Artigos de Fé). Só cria o que falta.
+  const s = await importContent(db);
+  console.log(`Materiais de content/: ${s.criados} criado(s), ${s.mantidos} já existiam.`);
+}
+
+async function seedExamples() {
   for (const [i, d] of CATALOG.entries()) {
     await db.discipline.create({
       data: { name: d.name, description: d.description, order: i + 1, topics: { create: d.topics.map((name, j) => ({ name, order: j + 1 })) } },

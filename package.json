@@ -10,6 +10,7 @@
     "db:migrate": "prisma migrate dev",
     "db:seed": "prisma db seed",
     "db:reset": "prisma migrate reset",
+    "content:import": "tsx prisma/import-content.ts",
     "typecheck": "tsc --noEmit",
     "postinstall": "prisma generate"
   },

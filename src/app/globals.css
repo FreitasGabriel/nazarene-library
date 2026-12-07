@@ -98,3 +98,7 @@ body {
 .prose-leitura blockquote { border-left: 3px solid #54a0ba; padding-left: 1.25rem; font-style: italic; margin: 0 0 1.5rem; }
 .prose-leitura a { color: var(--color-roxo-700); text-decoration: underline; }
 .prose-leitura sup { color: var(--color-roxo-700); font-weight: 700; }
+.prose-leitura table { width: 100%; border-collapse: collapse; margin: 0 0 1.5rem; font-size: 0.9em; line-height: 1.5; }
+.prose-leitura th, .prose-leitura td { text-align: left; vertical-align: top; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-cinza-300); }
+.prose-leitura th { font-weight: 700; background: var(--color-roxo-50); }
+.prose-leitura li { margin-bottom: 0.35rem; }
