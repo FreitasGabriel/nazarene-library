@@ -3,6 +3,7 @@
  *
  * Estrutura:
  *   content/<pasta>/disciplina.json  -> { name, description, order, topics: [nomes em ordem] }
+ *   (a ordem dos temas é sempre sincronizada com a lista em topics)
  *   content/<pasta>/*.md             -> um material por arquivo, com front matter:
  *       ---
  *       topico: Nome exato de um dos topics
@@ -99,6 +100,9 @@ export async function importContent(db: PrismaClient, opts: { root?: string; upd
       if (!topic) {
         topic = await db.topic.create({ data: { disciplineId: discipline.id, name, order: i + 1 } });
         stats.temas++;
+      } else if (topic.order !== i + 1) {
+        // A ordem dos temas segue o disciplina.json, inclusive para temas que já existiam.
+        await db.topic.update({ where: { id: topic.id }, data: { order: i + 1 } });
       }
       topicIds.set(name, topic.id);
     }
