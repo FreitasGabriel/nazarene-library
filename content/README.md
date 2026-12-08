@@ -17,7 +17,7 @@ Os textos são resumos com palavras próprias, com referências às páginas e p
 
 ## Banco de questões
 
-Cada disciplina tem uma pasta `questoes/` com um arquivo `.json` por material, com o mesmo nome do `.md` (por exemplo `artigos-de-fe/questoes/01-deus-trino.json`). São **395 questões**, 5 por material, de múltipla escolha com 4 alternativas, gabarito, comentário da correção e a fonte (obra, capítulo ou ¶ do Manual) mostrada na correção do simulado. A questão herda o tema do material.
+Cada disciplina tem uma pasta `questoes/` com um arquivo `.json` por material, com o mesmo nome do `.md` (por exemplo `artigos-de-fe/questoes/01-deus-trino.json`). São **395 questões**, 5 por material, de múltipla escolha com 4 alternativas, gabarito, comentário da correção e a fonte (obra, capítulo ou ¶ do Manual) mostrada na correção do simulado. A questão herda o tema do material e fica ligada a ele, para o plano de estudos juntar a leitura às questões dela.
 
 ```json
 {

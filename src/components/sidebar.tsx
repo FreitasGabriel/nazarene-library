@@ -8,6 +8,7 @@ import { logout } from "@/app/login/actions";
 
 const main = [
   { href: "/", label: "Início" },
+  { href: "/plano", label: "Plano de estudos" },
   { href: "/disciplinas", label: "Disciplinas" },
   { href: "/simulados", label: "Simulados" },
   { href: "/erros", label: "Revisar erros" },

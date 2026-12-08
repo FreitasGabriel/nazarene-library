@@ -21,6 +21,7 @@ export default async function ResultadoPage({
   const exam = await db.exam.findFirst({
     where: { id, userId: user.id },
     include: {
+      planItem: { select: { id: true } },
       answers: {
         orderBy: { order: "asc" },
         include: {
@@ -72,7 +73,11 @@ export default async function ResultadoPage({
                 <button type="submit" className="btn btn-primary w-full">{wrongCount === 1 ? "Refazer só o erro" : `Refazer só os ${wrongCount} erros`}</button>
               </form>
             )}
-            <Link href="/simulados/novo" className="btn btn-outline">Novo simulado</Link>
+            {exam.planItem ? (
+              <Link href="/plano" className="btn btn-outline">Voltar ao plano</Link>
+            ) : (
+              <Link href="/simulados/novo" className="btn btn-outline">Novo simulado</Link>
+            )}
           </div>
         </div>
       </header>
