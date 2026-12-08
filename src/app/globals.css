@@ -19,6 +19,7 @@
   --color-azul-500: #54a0ba;
   --color-azul-50: #f2f7f9;
   --color-verde-900: #265039;
+  --color-verde-500: #4daf7c;
   --color-verde-50: #eef6f1;
   --color-vermelho-700: #c72d27;
   --color-vermelho-50: #fdf1f0;
@@ -73,6 +74,15 @@ body {
   color: white;
   box-shadow: inset 0 0 0 1px var(--color-roxo-700), inset 0 0 0 4px white;
   &:hover { background: var(--color-roxo-900); }
+}
+
+/* Botão branco para usar sobre os degradês */
+@utility btn-claro {
+  padding-inline: 1.75rem;
+  background: white;
+  color: var(--color-roxo-900);
+  box-shadow: 0 0 0 4px rgb(255 255 255 / 0.35);
+  &:hover { background: var(--color-roxo-50); }
 }
 
 @utility btn-outline {

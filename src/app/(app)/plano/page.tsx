@@ -3,8 +3,10 @@ import { requireUser } from "@/lib/auth";
 import { getPlan, type PlanItem } from "@/lib/plan";
 import { addDays, formatDay, weekdayOf, weekStart, WEEKDAYS } from "@/lib/plan-schedule";
 import { plural } from "@/lib/titles";
-import { PlanAction, planItemDetail } from "@/components/plan-item";
-import { EmptyState, PageHeader, ProgressBar, SectionTitle, TaggedBox, pct } from "@/components/ui";
+import { planItemDetail } from "@/components/plan-item";
+import { ActivityTable, calendarMonth, DisciplineCards, PlanCalendar, ProfileCard, Reminders, WelcomeCard } from "@/components/plan-dashboard";
+import { EmptyState, PageHeader } from "@/components/ui";
+import { disciplineTones } from "@/lib/tones";
 import { deletePlan } from "./actions";
 
 function ItemRow({ item, showDate = false, action }: { item: PlanItem; showDate?: boolean; action?: React.ReactNode }) {
@@ -41,14 +43,16 @@ function DayList({ items }: { items: PlanItem[] }) {
   ));
 }
 
-export default async function PlanoPage() {
-  const user = await requireUser();
-  const plan = await getPlan(user.id);
+export default async function PlanoPage({ searchParams }: { searchParams: Promise<{ mes?: string }> }) {
+  const [user, { mes }] = await Promise.all([requireUser(), searchParams]);
+  const [plan, tones] = await Promise.all([getPlan(user.id), disciplineTones()]);
+  const todayLabel = new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Sao_Paulo" }).format(new Date());
+  const kicker = todayLabel.charAt(0).toUpperCase() + todayLabel.slice(1);
 
   if (!plan || plan.items.length === 0) {
     return (
       <>
-        <PageHeader light="Plano de" bold="estudos" />
+        <PageHeader kicker={kicker} light="Plano de" bold="estudos" />
         <EmptyState
           text="Escolha as disciplinas, os dias da semana e o ritmo. O plano divide as leituras e as questões pelos dias e termina cada semana com uma revisão dos seus erros."
           href="/plano/novo"
@@ -59,85 +63,62 @@ export default async function PlanoPage() {
   }
 
   const finished = plan.done.length === plan.items.length;
-  const todayDone = plan.dueToday.every((i) => i.step === "concluido");
-  // Mostra esta semana e a próxima; o resto fica recolhido.
-  const limit = addDays(weekStart(plan.today), 14);
-  const soon = plan.upcoming.filter((i) => i.date < limit);
+  // A tabela mostra o que está atrasado e esta semana; o resto fica recolhido.
+  const week = weekStart(plan.today);
+  const limit = addDays(week, 7);
+  const current = plan.items.filter((i) => i.date < limit && (i.date >= week || i.step !== "concluido"));
   const later = plan.upcoming.filter((i) => i.date >= limit);
   const days = plan.weekdays.length === 7 ? "todos os dias" : plan.weekdays.map((d) => WEEKDAYS[d].toLowerCase()).join(", ");
   const summaryClass = "link cursor-pointer w-fit text-[15px] font-bold min-h-11 flex items-center";
+  const firstName = user.name.split(" ")[0];
 
   return (
     <>
-      <PageHeader light="Plano de" bold="estudos" action={<Link href="/plano/novo" className="btn btn-outline">{finished ? "Montar novo plano" : "Refazer plano"}</Link>} />
+      <PageHeader
+        kicker={kicker}
+        light="Plano de"
+        bold="estudos"
+        action={<Link href="/plano/novo" className="btn btn-outline">{finished ? "Montar novo plano" : "Refazer plano"}</Link>}
+      />
 
-      <div className="flex flex-col gap-3 mb-14">
-        <p className="text-[17px] leading-[26px]">
-          <strong>{plan.done.length} de {plan.items.length}</strong> atividades concluídas
-        </p>
-        <ProgressBar value={pct(plan.done.length, plan.items.length)} label="Atividades concluídas no plano" className="max-w-120" />
-        <p className="text-[15px] leading-[22px] text-cinza-800">
-          {plan.perDay ? `${plural(plan.perDay, "estudo", "estudos")} por dia` : `Meta: terminar até ${formatDay(plan.until!, { dateStyle: "long" })}`}
-          {`. Dias de estudo: ${days}. Última atividade em ${formatDay(plan.end!, { dateStyle: "long" })}.`}
-        </p>
-      </div>
+      <div className="grid gap-12 xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-10">
+        <div className="flex flex-col gap-12 min-w-0">
+          <WelcomeCard plan={plan} firstName={firstName} />
+          <DisciplineCards plan={plan} tones={tones} />
+          <ActivityTable id="atividades" title={["Atividades", "da semana"]} items={current} today={plan.today} />
 
-      <div className="flex flex-col gap-14">
-        {finished ? (
-          <p className="text-lg text-cinza-800">Você concluiu todo o plano.</p>
-        ) : (
-          <TaggedBox tag="Hoje" tone="bg-roxo-700">
-            {plan.dueToday.length === 0 ? (
-              <p className="text-base leading-6 text-cinza-800">Nenhuma atividade marcada para hoje.</p>
-            ) : (
-              <>
-                {todayDone && <p className="text-base leading-6 text-cinza-800 pb-2">Você concluiu tudo o que estava marcado para hoje.</p>}
-                <ul>
-                  {plan.dueToday.map((i) => (
-                    <ItemRow key={i.id} item={i} action={i.step === "concluido" ? doneLabel : <PlanAction item={i} className="btn btn-primary" />} />
-                  ))}
-                </ul>
-              </>
-            )}
-          </TaggedBox>
-        )}
-
-        {plan.late.length > 0 && (
-          <TaggedBox tag={plural(plan.late.length, "atrasado", "atrasados")} tone="bg-vermelho-700">
-            <ul>
-              {plan.late.map((i) => <ItemRow key={i.id} item={i} showDate action={<PlanAction item={i} className="btn btn-outline" />} />)}
-            </ul>
-          </TaggedBox>
-        )}
-
-        {plan.upcoming.length > 0 && (
-          <section aria-labelledby="proximos">
-            <SectionTitle id="proximos" light="Próximos" bold="dias" />
-            <DayList items={soon} />
+          <div className="flex flex-col gap-2 -mt-6">
+            <p className="text-[15px] leading-[22px] text-cinza-800 pb-2">
+              {plan.perDay ? `${plural(plan.perDay, "estudo", "estudos")} por dia` : `Meta: terminar até ${formatDay(plan.until!, { dateStyle: "long" })}`}
+              {`. Dias de estudo: ${days}. Última atividade em ${formatDay(plan.end!, { dateStyle: "long" })}.`}
+            </p>
             {later.length > 0 && (
-              <details className="pt-4" open={soon.length === 0}>
+              <details>
                 <summary className={summaryClass}>Ver o restante do plano ({plural(later.length, "atividade", "atividades")})</summary>
                 <DayList items={later} />
               </details>
             )}
-          </section>
-        )}
-
-        <div className="flex flex-col gap-2">
-          {plan.done.length > 0 && (
+            {plan.done.length > 0 && (
+              <details>
+                <summary className={summaryClass}>Ver o que já foi concluído ({plan.done.length})</summary>
+                <ul className="border-t border-cinza-300">{plan.done.map((i) => <ItemRow key={i.id} item={i} action={doneLabel} />)}</ul>
+              </details>
+            )}
             <details>
-              <summary className={summaryClass}>Ver o que já foi concluído ({plan.done.length})</summary>
-              <ul className="border-t border-cinza-300">{plan.done.map((i) => <ItemRow key={i.id} item={i} action={doneLabel} />)}</ul>
+              <summary className={summaryClass}>Excluir plano</summary>
+              <form action={deletePlan} className="flex flex-col items-start gap-3 pt-2">
+                <p className="text-base leading-6 text-cinza-800">O cronograma é apagado. Suas leituras, simulados e estatísticas continuam guardados.</p>
+                <button type="submit" className="link-perigo font-bold text-[15px] min-h-11">Excluir o cronograma</button>
+              </form>
             </details>
-          )}
-          <details>
-            <summary className={summaryClass}>Excluir plano</summary>
-            <form action={deletePlan} className="flex flex-col items-start gap-3 pt-2">
-              <p className="text-base leading-6 text-cinza-800">O cronograma é apagado. Suas leituras, simulados e estatísticas continuam guardados.</p>
-              <button type="submit" className="link-perigo font-bold text-[15px] min-h-11">Excluir o cronograma</button>
-            </form>
-          </details>
+          </div>
         </div>
+
+        <aside aria-label="Resumo do plano" className="flex flex-col gap-10 md:grid md:grid-cols-2 md:gap-x-10 xl:flex xl:border-l xl:border-cinza-200 xl:pl-10">
+          <div className="md:col-span-2 xl:col-span-1"><ProfileCard plan={plan} name={user.name} isAdmin={user.role === "ADMIN"} /></div>
+          <PlanCalendar plan={plan} month={calendarMonth(mes, plan.today)} />
+          <Reminders plan={plan} />
+        </aside>
       </div>
     </>
   );
