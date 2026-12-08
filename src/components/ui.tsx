@@ -46,7 +46,8 @@ export function SectionTitle({ id, light, bold, action }: { id?: string; light?:
   );
 }
 
-const TONES = [
+/** Degradês da marca com a cor de texto que cada um pede. */
+export const TONES = [
   "brand-gradient text-white [--contorno:rgb(255_255_255/0.7)]",
   "brand-gradient-azul text-roxo-900 [--contorno:rgb(51_41_64/0.55)]",
   "brand-gradient-verde text-roxo-900 [--contorno:rgb(51_41_64/0.55)]",
