@@ -12,6 +12,7 @@
     "db:reset": "prisma migrate reset",
     "content:import": "tsx prisma/import-content.ts",
     "questoes:validar": "tsx scripts/questoes-validar.ts",
+    "test": "node --import tsx --test src/lib/plan-schedule.test.ts",
     "typecheck": "tsc --noEmit",
     "postinstall": "prisma generate",
     "manual:extrair": "tsx scripts/manual-extrair.ts"

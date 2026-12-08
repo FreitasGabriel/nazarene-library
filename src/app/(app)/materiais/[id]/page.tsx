@@ -8,7 +8,9 @@ import { parseMaterial, plural, readingMinutes, splitTitle } from "@/lib/titles"
 import { disciplineTones } from "@/lib/tones";
 import { Breadcrumb, Cover, TaggedBox } from "@/components/ui";
 import { ManualRef, ManualRefsProvider } from "@/components/manual-ref";
+import { PlanAction } from "@/components/plan-item";
 import { manualExcerptsFor } from "@/lib/manual";
+import { getPlan } from "@/lib/plan";
 import { splitManualRefs } from "@/lib/manual-refs";
 import { remarkManualRefs } from "@/lib/remark-manual-refs";
 import { toggleRead } from "./actions";
@@ -48,7 +50,7 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
   });
   if (!material) notFound();
 
-  const [read, tones, siblings] = await Promise.all([
+  const [read, tones, siblings, plan] = await Promise.all([
     db.readingProgress.findUnique({ where: { userId_materialId: { userId: user.id, materialId: material.id } } }),
     disciplineTones(),
     db.material.findMany({
@@ -56,8 +58,11 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
       orderBy: [{ topic: { order: "asc" } }, { order: "asc" }],
       select: { id: true, title: true, topic: { select: { name: true, order: true } } },
     }),
+    getPlan(user.id),
   ]);
   const next = siblings[siblings.findIndex((m) => m.id === material.id) + 1];
+  // Depois da leitura, o próximo passo do plano são as questões deste material.
+  const planItem = plan?.items.find((i) => i.material?.id === material.id && i.step === "questoes");
   const refs = parseRefs(material.references);
   const info = parseMaterial(material.title, material.topic);
   const [light, bold] = splitTitle(info.title);
@@ -124,7 +129,8 @@ export default async function MaterialPage({ params }: { params: Promise<{ id: s
               {read ? "Lido (desmarcar)" : "Marcar como lido"}
             </button>
           </form>
-          {questions > 0 && (
+          {planItem && <PlanAction item={planItem} className="btn btn-primary" />}
+          {questions > 0 && !planItem && (
             <Link href={`/simulados/novo?tema=${material.topicId}`} className="btn btn-outline">
               Praticar este tema ({plural(questions, "questão", "questões")})
             </Link>

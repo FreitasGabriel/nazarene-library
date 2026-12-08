@@ -23,7 +23,7 @@
  * Por isso questões novas devem entrar no FIM do arquivo; não reordene nem apague do meio
  * (para tirar uma questão de circulação, descarte-a no admin).
  *
- * A questão herda o tema (topico) do material correspondente.
+ * A questão herda o tema (topico) do material correspondente e fica ligada a ele.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -124,6 +124,7 @@ export async function importQuestions(
   const status = opts.status ?? "PUBLICADA";
   const stats = { criadas: 0, atualizadas: 0, mantidas: 0 };
   const topicCache = new Map<string, string>();
+  const materialCache = new Map<string, string | null>();
 
   for (const q of readQuestions(root)) {
     const key = `${q.discipline}\u0000${q.topic}`;
@@ -135,16 +136,30 @@ export async function importQuestions(
       topicCache.set(key, topicId);
     }
 
+    const materialKey = `${topicId}\u0000${q.material}`;
+    let materialId = materialCache.get(materialKey);
+    if (materialId === undefined) {
+      const material = await db.material.findFirst({ where: { topicId, title: q.material }, select: { id: true } });
+      materialId = material?.id ?? null;
+      materialCache.set(materialKey, materialId);
+    }
+
     const data = { topicId, statement: q.statement, explanation: q.explanation, sourceRef: q.sourceRef };
     const existing = await db.question.findUnique({
       where: { code: q.code },
       include: { alternatives: { orderBy: { order: "asc" } } },
     });
 
+    // A ligação com o material não é editável no admin, então é preenchida mesmo sem { update: true }.
+    if (existing && materialId && existing.materialId !== materialId) {
+      await db.question.update({ where: { id: existing.id }, data: { materialId } });
+    }
+
     if (!existing) {
       await db.question.create({
         data: {
           ...data,
+          materialId,
           code: q.code,
           status,
           origin: "MANUAL",

@@ -32,6 +32,7 @@ model User {
   createdAt    DateTime  @default(now())
   exams        Exam[]
   reads        ReadingProgress[]
+  plan         StudyPlan?
 }
 
 model Discipline {
@@ -83,6 +84,8 @@ model Material {
   createdAt   DateTime          @default(now())
   updatedAt   DateTime          @updatedAt
   progress    ReadingProgress[]
+  questions   Question[]
+  planItems   StudyPlanItem[]
 }
 
 model ReadingProgress {
@@ -103,6 +106,9 @@ model Question {
   code         String?        @unique
   topicId      String
   topic        Topic          @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  /// Material de que a questão foi tirada (preenchido pela importação de content/).
+  materialId   String?
+  material     Material?      @relation(fields: [materialId], references: [id], onDelete: SetNull)
   statement    String
   explanation  String
   status       QuestionStatus @default(RASCUNHO)
@@ -114,6 +120,8 @@ model Question {
   answers      ExamAnswer[]
   createdAt    DateTime       @default(now())
   updatedAt    DateTime       @updatedAt
+
+  @@index([materialId])
 }
 
 model Alternative {
@@ -137,6 +145,7 @@ model Exam {
   correct    Int?
   total      Int
   answers    ExamAnswer[]
+  planItem   StudyPlanItem?
 }
 
 model ExamAnswer {
@@ -151,4 +160,42 @@ model ExamAnswer {
   order         Int
 
   @@unique([examId, questionId])
+}
+
+enum StudyItemKind {
+  ESTUDO
+  REVISAO
+}
+
+/// Plano de estudos do aluno (um por vez). As datas dos itens são fixas: o que passa do dia fica atrasado.
+model StudyPlan {
+  id        String          @id @default(cuid())
+  userId    String          @unique
+  user      User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Dias de estudo: 0 = domingo a 6 = sábado.
+  weekdays  Int[]
+  /// Ritmo escolhido: estudos por dia ou data final (só um dos dois é preenchido).
+  perDay    Int?
+  until     DateTime?       @db.Date
+  createdAt DateTime        @default(now())
+  items     StudyPlanItem[]
+}
+
+model StudyPlanItem {
+  id         String        @id @default(cuid())
+  planId     String
+  plan       StudyPlan     @relation(fields: [planId], references: [id], onDelete: Cascade)
+  kind       StudyItemKind
+  date       DateTime      @db.Date
+  order      Int
+  /// Só em ESTUDO.
+  materialId String?
+  material   Material?     @relation(fields: [materialId], references: [id], onDelete: Cascade)
+  /// Simulado com as questões do material ou com os erros a revisar, criado quando o aluno começa.
+  examId     String?       @unique
+  exam       Exam?         @relation(fields: [examId], references: [id], onDelete: SetNull)
+  /// Só em REVISAO: concluída sem simulado, porque não havia erros pendentes.
+  clearedAt  DateTime?
+
+  @@unique([planId, order])
 }

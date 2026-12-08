@@ -3,16 +3,18 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { hasBrandFiles } from "@/lib/brand";
 import { db } from "@/lib/db";
+import { getPlan } from "@/lib/plan";
 import { topicStats } from "@/lib/stats";
 import { parseMaterial, parseTopic, readingMinutes, splitTitle } from "@/lib/titles";
 import { disciplineTones } from "@/lib/tones";
+import { PlanToday } from "@/components/plan-today";
 import { Cover, EmptyState, PageHeader, ProgressBar, ScoreBar, SectionTitle, pct } from "@/components/ui";
 
 export default async function HomePage() {
   const user = await requireUser();
   const firstName = user.name.split(" ")[0];
 
-  const [materials, done, stats, exams, tones] = await Promise.all([
+  const [materials, done, stats, exams, tones, plan] = await Promise.all([
     db.material.findMany({
       orderBy: [{ topic: { discipline: { order: "asc" } } }, { topic: { order: "asc" } }, { order: "asc" }],
       include: { topic: { include: { discipline: true } } },
@@ -21,7 +23,9 @@ export default async function HomePage() {
     topicStats(user.id),
     db.exam.findMany({ where: { userId: user.id }, orderBy: { createdAt: "desc" }, take: 5 }),
     disciplineTones(),
+    getPlan(user.id),
   ]);
+  const activePlan = plan && plan.done.length < plan.items.length ? plan : null;
 
   const doneIds = new Set(done.map((d) => d.materialId));
   const next = materials.find((m) => !doneIds.has(m.id));
@@ -45,7 +49,9 @@ export default async function HomePage() {
         {hasBrandFiles() && (
           <Image src="/marca/mapa-cinza.svg" alt="" width={1109} height={588} loading="eager" className="hidden xl:block absolute right-0 top-10 w-[380px]" />
         )}
-        {next && info ? (
+        {activePlan ? (
+          <PlanToday plan={activePlan} tones={tones} />
+        ) : next && info ? (
           <div className="relative flex flex-col gap-5 md:flex-row md:items-center md:gap-14">
             <div className="hidden md:block"><Cover label={info.label} number={info.number} tone={tones.get(next.topic.disciplineId)} size="lg" /></div>
             <div className="flex flex-col items-start gap-5 min-w-0 xl:max-w-[430px]">
@@ -67,6 +73,7 @@ export default async function HomePage() {
                   <ProgressBar value={pct(doneIds.size, materials.length)} label="Materiais lidos" />
                 </div>
               </div>
+              <Link href="/plano/novo" className="link text-[15px]">Montar um plano de estudos</Link>
             </div>
           </div>
         ) : (

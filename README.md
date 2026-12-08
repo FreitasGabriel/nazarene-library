@@ -49,6 +49,7 @@ Isso grava `data/manual-2023.json` (ignorado pelo git). Sem o arquivo, as refer�
 - **Disciplinas**: temas, materiais de leitura e progresso.
 - **Leitura**: texto com as referências das fontes na margem; marque como lido.
 - **Simulados**: escolha temas e quantidade. Sem tempo limite; dá para pausar e continuar. No fim: nota, correção comentada com a fonte e acertos por tema.
+- **Plano de estudos**: escolha as disciplinas, os dias da semana e o ritmo (estudos por dia ou data final). Cada estudo é uma leitura com as questões dela, e cada semana termina com uma revisão dos erros. As datas são fixas: o que passa do dia aparece como atrasado, e **Refazer plano** redistribui o que falta. A tela inicial mostra o estudo do dia e o andamento da semana.
 - **Revisar erros**: refaz as questões que você errou da última vez.
 - **Estatísticas**: acerto por tema e histórico de notas.
 
@@ -76,6 +77,6 @@ Sem eles o app funciona normalmente e mostra só o nome. Antes de abrir para o p
 ## Roadmap
 
 1. **MVP (este)**: login, disciplinas, fontes, materiais, banco de questões com IA, simulados e estatísticas.
-2. Plano de estudos montado pelo aluno, metas e lembretes.
+2. Plano de estudos montado pelo aluno e metas (feito). Falta: lembretes fora do app.
 3. Abrir para outras pessoas: cadastro, recuperação de senha, limites de uso.
 4. Cursos.
