@@ -76,7 +76,7 @@ export function NewPlanForm({
         <legend className={legend}>Dias da semana</legend>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-7">
           {WEEKDAYS.map((name, d) => (
-            <label key={d} className="flex items-center gap-3 min-h-13 px-4 border border-cinza-300 cursor-pointer hover:border-roxo-700 has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-50 has-[:checked]:font-bold">
+            <label key={d} className="flex items-center gap-3 min-h-13 px-4 rounded-controle border border-cinza-300 cursor-pointer hover:border-roxo-700 has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-50 has-[:checked]:font-bold">
               <input type="checkbox" name="weekdays" value={d} checked={weekdays.has(d)} onChange={() => setWeekdays(toggle(weekdays, d))} className="marcador" />
               <span className="text-base">{name}</span>
             </label>

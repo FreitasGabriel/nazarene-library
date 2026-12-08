@@ -28,7 +28,7 @@ export function QuestionForm({
     <form action={action} onSubmit={keepValuesOnSubmit(action)} className="flex flex-col gap-8">
       {question && <input type="hidden" name="id" value={question.id} />}
       {excerpt && (
-        <div className="border-l-4 border-azul-500 bg-azul-50 px-6 py-5 flex flex-col gap-1.5">
+        <div className="rounded-r-controle border-l-4 border-azul-500 bg-azul-50 px-6 py-5 flex flex-col gap-1.5">
           <span className="font-bold text-azul-900">Trecho usado pela IA: {excerpt.reference}</span>
           <p className="text-base leading-[26px] whitespace-pre-line">{excerpt.text}</p>
         </div>

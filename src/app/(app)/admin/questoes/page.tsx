@@ -55,7 +55,7 @@ export default async function AdminQuestoesPage({
               key={t.status}
               href={`?status=${t.status}${sp.tema ? `&tema=${sp.tema}` : ""}`}
               aria-current={t.status === status ? "page" : undefined}
-              className={`flex items-center min-h-[50px] px-5 text-[15px] no-underline border sm:[&+a]:-ml-px max-sm:[&+a]:-mt-px ${t.status === status ? "relative bg-cinza-800 border-cinza-800 font-bold text-white" : "border-cinza-300 text-cinza-900 hover:bg-papel"}`}
+              className={`flex items-center min-h-[50px] px-5 text-[15px] no-underline border sm:[&+a]:-ml-px max-sm:[&+a]:-mt-px sm:first:rounded-l-controle sm:last:rounded-r-controle max-sm:first:rounded-t-controle max-sm:last:rounded-b-controle ${t.status === status ? "relative bg-cinza-800 border-cinza-800 font-bold text-white" : "border-cinza-300 text-cinza-900 hover:bg-papel"}`}
             >
               {t.label} ({countOf(t.status)})
             </Link>

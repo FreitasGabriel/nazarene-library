@@ -54,7 +54,7 @@ export function Sidebar({ name, isAdmin, showLogo }: { name: string; isAdmin: bo
       <div className="flex items-center justify-between h-24 px-6 lg:h-auto lg:px-8">
         <Link href="/" onClick={() => setOpen(false)} className="flex items-center gap-4 text-cinza-900 no-underline lg:flex-col lg:items-start lg:gap-7">
           {showLogo && (
-            <span className="grid place-items-center bg-cinza-800 size-24 lg:w-36 lg:h-34">
+            <span className="grid place-items-center rounded-caixa bg-cinza-800 size-24 lg:w-36 lg:h-34">
               <Image src="/marca/logo-1-branco.svg" alt="Igreja do Nazareno" width={453} height={357} loading="eager" className="w-[70px] lg:w-[102px] h-auto" />
             </span>
           )}
@@ -65,7 +65,7 @@ export function Sidebar({ name, isAdmin, showLogo }: { name: string; isAdmin: bo
         </Link>
         <button
           type="button"
-          className="lg:hidden border border-cinza-300 h-11 px-4 text-[15px] font-bold text-cinza-800 cursor-pointer"
+          className="lg:hidden rounded-controle border border-cinza-300 h-11 px-4 text-[15px] font-bold text-cinza-800 cursor-pointer"
           aria-expanded={open}
           aria-controls="menu-principal"
           onClick={() => setOpen((v) => !v)}
