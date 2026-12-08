@@ -77,8 +77,8 @@ export function Cover({
   const s = COVER_SIZES[size];
   const text = <span className={`font-titulo font-semibold uppercase leading-tight ${s.label}`}>{label}</span>;
   return (
-    <div aria-hidden="true" className={`flex shrink-0 ${TONES[tone % TONES.length]} ${s.box}`}>
-      <div className="flex flex-1 flex-col items-center justify-center gap-2 border border-(--contorno)">
+    <div aria-hidden="true" className={`flex shrink-0 rounded-caixa ${TONES[tone % TONES.length]} ${s.box}`}>
+      <div className="flex flex-1 flex-col items-center justify-center gap-2 rounded-caixa-interna border border-(--contorno)">
         {!labelBelow && text}
         <span className={`font-titulo font-light leading-none ${number.length > 3 ? s.long : s.number}`}>{number}</span>
         {labelBelow ? text : <span className="h-0.5 w-10 bg-current" />}
@@ -102,7 +102,7 @@ export function TaggedBox({
   children: React.ReactNode;
 }) {
   return (
-    <Tag className={`relative border border-cinza-300 px-5 pt-10 pb-6 md:px-8 ${className}`}>
+    <Tag className={`relative rounded-caixa border border-cinza-300 px-5 pt-10 pb-6 md:px-8 ${className}`}>
       <span className={`etiqueta absolute -top-[15px] left-5 md:left-8 ${tone}`}>{tag}</span>
       {children}
     </Tag>
@@ -112,8 +112,8 @@ export function TaggedBox({
 export function ProgressBar({ value, label, className = "" }: { value: number; label: string; className?: string }) {
   const p = Math.max(0, Math.min(100, Math.round(value)));
   return (
-    <div role="progressbar" aria-valuenow={p} aria-valuemin={0} aria-valuemax={100} aria-label={label} className={`h-1 w-full bg-cinza-200 ${className}`}>
-      <div className="h-full bg-roxo-700" style={{ width: `${p}%` }} />
+    <div role="progressbar" aria-valuenow={p} aria-valuemin={0} aria-valuemax={100} aria-label={label} className={`h-1 w-full overflow-hidden rounded-full bg-cinza-200 ${className}`}>
+      <div className="h-full rounded-full bg-roxo-700" style={{ width: `${p}%` }} />
     </div>
   );
 }
@@ -121,15 +121,15 @@ export function ProgressBar({ value, label, className = "" }: { value: number; l
 /** Barra de acertos: laranja abaixo de 60%. Decorativa, o número vem ao lado. */
 export function ScoreBar({ value }: { value: number }) {
   return (
-    <div aria-hidden="true" className="h-2 w-full bg-cinza-100">
-      <div className={`h-full ${value < 60 ? "bg-laranja-600" : "brand-gradient"}`} style={{ width: `${value}%` }} />
+    <div aria-hidden="true" className="h-2 w-full overflow-hidden rounded-full bg-cinza-100">
+      <div className={`h-full rounded-full ${value < 60 ? "bg-laranja-600" : "brand-gradient"}`} style={{ width: `${value}%` }} />
     </div>
   );
 }
 
 export function Notice({ tone = "info", children }: { tone?: "info" | "erro"; children: React.ReactNode }) {
   return (
-    <div role="status" className={`mb-8 border-l-4 px-6 py-4 ${tone === "erro" ? "border-vermelho-700 bg-vermelho-50 text-vermelho-700 font-bold" : "border-azul-500 bg-azul-50 text-azul-900"}`}>
+    <div role="status" className={`mb-8 rounded-r-controle border-l-4 px-6 py-4 ${tone === "erro" ? "border-vermelho-700 bg-vermelho-50 text-vermelho-700 font-bold" : "border-azul-500 bg-azul-50 text-azul-900"}`}>
       {children}
     </div>
   );
@@ -137,7 +137,7 @@ export function Notice({ tone = "info", children }: { tone?: "info" | "erro"; ch
 
 export function EmptyState({ text, href, cta }: { text: string; href?: string; cta?: string }) {
   return (
-    <div className="border border-cinza-300 p-6 md:p-8 flex flex-col items-start gap-5">
+    <div className="rounded-caixa border border-cinza-300 p-6 md:p-8 flex flex-col items-start gap-5">
       <p className="text-base leading-6 text-cinza-800">{text}</p>
       {href && cta && (
         <Link href={href} className="btn btn-primary">

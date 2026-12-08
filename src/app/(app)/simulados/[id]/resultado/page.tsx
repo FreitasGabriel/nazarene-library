@@ -51,7 +51,7 @@ export default async function ResultadoPage({
   const shown = onlyWrong ? exam.answers.filter((a) => !a.isCorrect) : exam.answers;
 
   const tab = (active: boolean) =>
-    `flex items-center min-h-11 px-5 text-[15px] no-underline border ${active ? "bg-cinza-800 border-cinza-800 text-white font-bold" : "bg-white border-cinza-300 text-cinza-900 hover:bg-papel"}`;
+    `flex items-center min-h-11 px-5 text-[15px] no-underline border first:rounded-l-controle last:rounded-r-controle ${active ? "bg-cinza-800 border-cinza-800 text-white font-bold" : "bg-white border-cinza-300 text-cinza-900 hover:bg-papel"}`;
 
   return (
     <>

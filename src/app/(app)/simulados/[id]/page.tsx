@@ -57,7 +57,7 @@ export default async function ExamPage({
           className={`flex ${exam.total > 20 ? "gap-px" : "gap-1"}`}
         >
           {exam.answers.map((a) => (
-            <div key={a.order} className={`h-1.5 flex-1 ${a.order === position ? "bg-roxo-700" : a.alternativeId ? "bg-roxo-300" : "bg-cinza-200"}`} />
+            <div key={a.order} className={`h-1.5 flex-1 rounded-full ${a.order === position ? "bg-roxo-700" : a.alternativeId ? "bg-roxo-300" : "bg-cinza-200"}`} />
           ))}
         </div>
       </header>
@@ -71,7 +71,7 @@ export default async function ExamPage({
               {question.alternatives.map((alt, i) => (
                 <label
                   key={alt.id}
-                  className="group flex items-center gap-5 min-h-16 border border-cinza-300 bg-white px-5 py-4 cursor-pointer hover:border-roxo-700 has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-700 has-[:checked]:text-white has-[:checked]:shadow-[inset_0_0_0_3px_white] has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-roxo-700"
+                  className="group flex items-center gap-5 min-h-16 rounded-controle border border-cinza-300 bg-white px-5 py-4 cursor-pointer hover:border-roxo-700 has-[:checked]:border-roxo-700 has-[:checked]:bg-roxo-700 has-[:checked]:text-white has-[:checked]:shadow-[inset_0_0_0_3px_white] has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-roxo-700"
                 >
                   <input type="radio" name="alternative" value={alt.id} defaultChecked={answer.alternativeId === alt.id} className="sr-only" />
                   <span className="w-6 shrink-0 font-titulo font-semibold text-xl leading-7 text-roxo-700 group-has-[:checked]:text-white">{LETTERS[i]}</span>

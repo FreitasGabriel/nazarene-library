@@ -60,8 +60,8 @@ export function WelcomeCard({ plan, firstName }: { plan: Plan; firstName: string
         .join(" ");
 
   return (
-    <section aria-labelledby="boas-vindas" className="brand-gradient text-white p-[9px]">
-      <div className="border border-white/60 px-6 py-7 md:px-9 md:py-9 flex flex-col-reverse gap-6 sm:flex-row sm:items-center sm:justify-between">
+    <section aria-labelledby="boas-vindas" className="brand-gradient rounded-caixa text-white p-[9px]">
+      <div className="rounded-caixa-interna border border-white/60 px-6 py-7 md:px-9 md:py-9 flex flex-col-reverse gap-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-col items-start gap-4 min-w-0">
           <h2 id="boas-vindas" className="font-titulo text-[28px] leading-9 md:text-[34px] md:leading-[42px]">
             <span className="font-light">Bom estudo, </span>
@@ -115,8 +115,8 @@ export function DisciplineCards({ plan, tones }: { plan: Plan; tones: Map<string
           const p = pct(d.done, d.total);
           return (
             <li key={d.id}>
-              <Link href={`/disciplinas/${d.id}`} className={`group flex h-full p-[7px] no-underline ${TONES[(tones.get(d.id) ?? 0) % TONES.length]}`}>
-                <div className="flex flex-1 flex-col gap-3 border border-(--contorno) px-4 py-4">
+              <Link href={`/disciplinas/${d.id}`} className={`group flex h-full rounded-caixa p-[7px] no-underline ${TONES[(tones.get(d.id) ?? 0) % TONES.length]}`}>
+                <div className="flex flex-1 flex-col gap-3 rounded-caixa-interna border border-(--contorno) px-4 py-4">
                   <span className="font-titulo uppercase tracking-[0.14em] text-[11px] font-semibold opacity-90">Disciplina</span>
                   <span className="font-titulo font-semibold text-xl leading-6 group-hover:underline">{d.name}</span>
                   <div className="mt-auto flex flex-col gap-2 pt-2">
@@ -190,7 +190,7 @@ export function ActivityTable({ items, today, title, id }: { items: PlanItem[]; 
         <p className="text-base leading-6 text-cinza-800">Nenhuma atividade neste período.</p>
       ) : (
         <>
-          <div className="hidden md:block border border-cinza-200">
+          <div className="hidden md:block overflow-hidden rounded-caixa border border-cinza-200">
             <table className="w-full text-left text-[15px] leading-[22px]">
               <thead className="bg-papel">
                 <tr className="font-titulo uppercase tracking-[0.1em] text-xs text-cinza-900">
@@ -227,7 +227,7 @@ export function ActivityTable({ items, today, title, id }: { items: PlanItem[]; 
             {items.map((i) => {
               const status = statusOf(i, today);
               return (
-                <li key={i.id} className={`border border-cinza-200 p-4 flex flex-col gap-3 ${status === "hoje" ? "bg-roxo-50/60" : ""}`}>
+                <li key={i.id} className={`rounded-caixa border border-cinza-200 p-4 flex flex-col gap-3 ${status === "hoje" ? "bg-roxo-50/60" : ""}`}>
                   <div className="flex items-center justify-between gap-3 text-sm text-cinza-800">
                     <span>{shortDay(i.date)}</span>
                     <StatusLabel status={status} />
@@ -356,7 +356,7 @@ export function PlanCalendar({ plan, month }: { plan: Plan; month: string }) {
                   <td key={d} className="p-0.5">
                     <span
                       aria-label={label}
-                      className={`mx-auto grid place-items-center size-9 text-[14px] ${!inMonth ? "text-cinza-300" : mark ? DAY_MARK[mark].cell : "text-cinza-900"} ${isToday ? "bg-roxo-700! text-white! font-bold" : ""}`}
+                      className={`mx-auto grid place-items-center size-9 rounded-full text-[14px] ${!inMonth ? "text-cinza-300" : mark ? DAY_MARK[mark].cell : "text-cinza-900"} ${isToday ? "bg-roxo-700! text-white! font-bold" : ""}`}
                     >
                       {Number(d.slice(8))}
                     </span>
@@ -368,10 +368,10 @@ export function PlanCalendar({ plan, month }: { plan: Plan; month: string }) {
         </tbody>
       </table>
       <ul className="mt-3 flex flex-wrap gap-x-3.5 gap-y-1.5 text-xs text-cinza-800">
-        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 bg-roxo-700" />Hoje</li>
-        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 bg-roxo-50 border border-roxo-300" />Marcado</li>
-        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 bg-verde-50 border border-verde-500" />Concluído</li>
-        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 bg-vermelho-50 border border-vermelho-700" />Atrasado</li>
+        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 rounded-full bg-roxo-700" />Hoje</li>
+        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 rounded-full bg-roxo-50 border border-roxo-300" />Marcado</li>
+        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 rounded-full bg-verde-50 border border-verde-500" />Concluído</li>
+        <li className="flex items-center gap-1.5"><span aria-hidden="true" className="size-2.5 shrink-0 rounded-full bg-vermelho-50 border border-vermelho-700" />Atrasado</li>
       </ul>
     </section>
   );
@@ -407,7 +407,7 @@ export function Reminders({ plan, limit = 5 }: { plan: Plan; limit?: number }) {
                   : `${WEEKDAYS[weekdayOf(i.date)]}, ${formatDay(i.date)}`;
             return (
               <li key={i.id} className="flex items-start gap-3">
-                <span className={`grid place-items-center size-10 shrink-0 ${late ? "bg-vermelho-50 text-vermelho-700" : "bg-roxo-50 text-roxo-700"}`}>
+                <span className={`grid place-items-center size-10 shrink-0 rounded-controle ${late ? "bg-vermelho-50 text-vermelho-700" : "bg-roxo-50 text-roxo-700"}`}>
                   <BellIcon />
                 </span>
                 <div className="flex flex-col min-w-0">

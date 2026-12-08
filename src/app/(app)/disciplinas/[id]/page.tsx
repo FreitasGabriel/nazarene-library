@@ -67,7 +67,7 @@ export default async function DisciplinaPage({ params }: { params: Promise<{ id:
           const merged = only && parseMaterial(only.title, t).title.toLowerCase() === topic.name.toLowerCase() ? only : undefined;
           const highlight = merged && merged.id === nextId;
           return (
-            <li key={t.id} className={`grid grid-cols-[52px_1fr] md:grid-cols-[80px_1fr] border-b border-cinza-200 py-5 ${highlight ? "bg-roxo-50 -mx-4 px-4" : ""}`}>
+            <li key={t.id} className={`grid grid-cols-[52px_1fr] md:grid-cols-[80px_1fr] border-b border-cinza-200 py-5 ${highlight ? "rounded-controle bg-roxo-50 -mx-4 px-4" : ""}`}>
               <span className="font-titulo font-semibold text-xl leading-6 text-roxo-700">{topic.number}</span>
               <div className="flex flex-col gap-2 min-w-0">
                 <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
@@ -85,7 +85,7 @@ export default async function DisciplinaPage({ params }: { params: Promise<{ id:
                 {!merged && t.materials.length > 0 && (
                   <ul className="flex flex-col">
                     {t.materials.map((m) => (
-                      <li key={m.id} className={`flex items-baseline justify-between gap-4 py-1.5 ${m.id === nextId ? "bg-roxo-50 -mx-3 px-3" : ""}`}>
+                      <li key={m.id} className={`flex items-baseline justify-between gap-4 py-1.5 ${m.id === nextId ? "rounded-controle bg-roxo-50 -mx-3 px-3" : ""}`}>
                         <Link href={`/materiais/${m.id}`} className={`text-base leading-6 text-cinza-900 no-underline hover:underline ${m.id === nextId ? "font-bold" : ""}`}>{m.title}</Link>
                         {status(m.id)}
                       </li>
